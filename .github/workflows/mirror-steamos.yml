@@ -1,0 +1,45 @@
+name: Mirror SteamOS archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: steamos-archive-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository with Git LFS
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          fetch-depth: 0
+
+      - name: Install mirror tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget git-lfs
+          git lfs install
+
+      - name: Download upstream SteamOS archive
+        run: bash ./mirror-steamos.sh ./steamos-mirror
+
+      - name: Commit and push mirror
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "Mirror SteamOS upstream archive"
+          git push
