@@ -1,0 +1,2323 @@
+Package: amd-clinfo
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 526
+Depends: libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), ocl-icd-libopencl1 | amd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | amd-libopencl1 | libopencl-1.2-1, ocl-icd-libopencl1 (>= 1.0) | amd-libopencl1 | libopencl-1.1-1
+Recommends: amd-opencl-icd | opencl-icd
+Homepage: http://developer.amd.com/resources/heterogeneous-computing/opencl-zone/
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/amd-clinfo_14.9+ga14.201-2+bsos1_i386.deb
+Size: 218168
+SHA256: 973f52b1642c485a290e4e02c02dccc1ca2ab79b912d1c06774d36be899cbda6
+SHA1: 1e5eaa8b08444d334bf57046c04e2c4563a65b17
+MD5sum: d63fa8056a4902ffc4a7966b0244bb69
+Description: AMD OpenCL info utility
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This package contains the clinfo utility provided by AMD. It reports status
+ information for all ICDs (installable client drivers) that are installed in
+ the system.
+
+Package: amd-libopencl1
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 122
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~)
+Recommends: amd-opencl-icd | opencl-icd
+Conflicts: amd-app, libopencl1
+Breaks: amd-opencl-dev (<< 1:13.4-4~)
+Replaces: libopencl1
+Provides: libopencl-1.1-1, libopencl-1.2-1, libopencl-2.0-1, libopencl1
+Multi-Arch: same
+Homepage: http://developer.amd.com/resources/heterogeneous-computing/opencl-zone/
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/amd-libopencl1_14.9+ga14.201-2+bsos1_i386.deb
+Size: 47462
+SHA256: c1dc303ae8ee1804eae49cc944fc3fda23f4908166f57e8fd2c3a1385310a852
+SHA1: 4cc1e4c723a4896dfbc3c2d7a7b98201aded1123
+MD5sum: b55d03e56aa1a821987b7584c0682f32
+Description: AMD OpenCL ICD Loader library
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ The OpenCL installable client driver loader (ICD Loader) acts as a dispatcher
+ between an OpenCL application and one (or more) installable client drivers
+ (ICD) that can be from any vendor. At least one ICD (and the corresponding
+ hardware) is required to run OpenCL applications.
+ .
+ This package contains the ICD Loader library provided by AMD.
+
+Package: amd-opencl-dev
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 95
+Depends: amd-libopencl1 (= 1:14.9+ga14.201-2+bsos1), opencl-headers (>= 1.2)
+Recommends: libgl1-mesa-dev | libgl-dev
+Conflicts: opencl-dev
+Breaks: amd-libopencl1 (<< 1:13.4-4~), nvidia-libopencl1 (<< 304.88-7~), ocl-icd-libopencl1 (<< 2.1.3-5~)
+Replaces: amd-libopencl1 (<< 1:13.4-4~), nvidia-libopencl1 (<< 304.88-7~), ocl-icd-libopencl1 (<< 2.1.3-5~), opencl-dev
+Provides: opencl-dev
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/amd-opencl-dev_14.9+ga14.201-2+bsos1_i386.deb
+Size: 38744
+SHA256: 5375a66d0a6a38ebcb98ec4fad686fa08e00917a1d03a6c14ca8450443d8bb5e
+SHA1: 038e9c9f8d55c9e71156d810c83f13736b45f709
+MD5sum: f1d0dd24bbf7461de04bd7387203e3c5
+Description: AMD OpenCL development files
+ OpenCL (Open Computing Language) is a multi-vendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This metapackage provides the development files: headers and libraries.
+
+Package: amd-opencl-icd
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 39900
+Pre-Depends: multiarch-support
+Depends: ocl-icd-libopencl1 | amd-libopencl1 | libopencl1, libc6 (>= 2.3.6-6~)
+Enhances: libopencl1
+Conflicts: amd-app, amd-opencl-icd-ia32, amd-opencl-icd-virtual
+Replaces: amd-opencl-icd-virtual
+Provides: amd-opencl-icd-virtual, opencl-icd
+Multi-Arch: same
+Homepage: http://developer.amd.com/resources/heterogeneous-computing/opencl-zone/
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/amd-opencl-icd_14.9+ga14.201-2+bsos1_i386.deb
+Size: 14929042
+SHA256: 9da65f7b1a3dfc2bb809d5b92e684a0bd262a250c32b0b5a42cecb7167b8275e
+SHA1: dcb13af4129ec701cb187df02f149ac34d8b59e1
+MD5sum: 19aded0cc3732437656cceb74869f514
+Description: non-free AMD OpenCL ICD Loaders
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ This package provides the AMD installable client driver (ICD) for OpenCL
+ which supports AMD GPUs (requires the fglrx driver) as well as CPUs (from
+ any vendor, no driver required).
+ .
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+
+Package: broadcom-sta-common
+Source: broadcom-sta
+Version: 6.30.223.141-1+steamos1+bsos1
+Architecture: all
+Maintainer: Cyril Lacoux <clacoux@easter-eggs.com>
+Installed-Size: 53
+Recommends: broadcom-sta-source, module-assistant
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-common_6.30.223.141-1+steamos1+bsos1_all.deb
+Size: 13070
+SHA256: 23d93087b9952f3831154a945b0053da488f75dec748a8c5b84519ebb7e7357d
+SHA1: 7399631c5de698ea1cd67e1654363962d623b6ba
+MD5sum: 01bd5c8c09fd0b24ec2837a7885e8f50
+Description: Common files for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43224-, BCM43225-, BCM43227-, and BCM43228-based
+ hardware.
+ .
+ This package contains the common files.
+
+Package: broadcom-sta-dkms
+Source: broadcom-sta
+Version: 6.30.223.141-1+steamos1+bsos1
+Architecture: all
+Maintainer: Cyril Lacoux <clacoux@easter-eggs.com>
+Installed-Size: 9821
+Depends: dkms (>= 2.1.0.0)
+Recommends: wireless-tools
+Breaks: broadcom-sta-common, broadcom-sta-modules (<< 5.100.82.112-6~), broadcom-sta-source
+Replaces: broadcom-sta-common, broadcom-sta-modules (<< 5.100.82.112-6~), broadcom-sta-source
+Provides: broadcom-sta-modules
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-dkms_6.30.223.141-1+steamos1+bsos1_all.deb
+Size: 3394912
+SHA256: 32e647d3d9f6af33803d5fad986154f885d19ab46b4fd4869096d1d494c5dc89
+SHA1: fd70054e5b91374a5a60cfb5e877ab7d0c52b0b6
+MD5sum: 28280b63748c7e60e7059d0d0bc7374c
+Description: dkms source for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43224-, BCM43225-, BCM43227-, and BCM43228-based
+ hardware.
+ .
+ This package provides the source code for the wl kernel modules. The
+ wireless-tools package is also required in order to make use of these modules.
+ Kernel source or headers are required to compile these modules.
+
+Package: broadcom-sta-source
+Source: broadcom-sta
+Version: 6.30.223.141-1+steamos1+bsos1
+Architecture: all
+Maintainer: Cyril Lacoux <clacoux@easter-eggs.com>
+Installed-Size: 3112
+Depends: debhelper (>= 8), bzip2, make
+Recommends: module-assistant
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-source_6.30.223.141-1+steamos1+bsos1_all.deb
+Size: 3149196
+SHA256: c7d0a8c64d2b1278dde980aaf11d8f8358c3d167eb8fddadf52ca6893f112368
+SHA1: fcabb5c10181223370cbe4514990351ed484229d
+MD5sum: d5724fe5eaf25e9060e695fbde831676
+Description: Source for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43224-, BCM43225-, BCM43227-, and BCM43228-based
+ hardware.
+ .
+ This package provides the source code for the wl kernel modules. The
+ wireless-tools package is also required in order to make use of these modules.
+ Kernel source or headers are required to compile these modules.
+
+Package: fglrx-atieventsd
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 385
+Depends: lsb-base, glx-alternative-fglrx, libc6 (>= 2.2.3), libgl1-mesa-glx | libgl1, libx11-6, libxext6, libxrandr2, libxrender1
+Recommends: fglrx-driver (= 1:14.9+ga14.201-2+bsos1), acpid
+Conflicts: fglrx-atieventsd-virtual
+Replaces: fglrx-atieventsd-virtual
+Provides: fglrx-atieventsd-virtual
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/fglrx-atieventsd_14.9+ga14.201-2+bsos1_i386.deb
+Size: 163264
+SHA256: d9f31d7bd948035a3dbba790721f5a32d52156607cae297f3216c698f90a5eb3
+SHA1: 113cf51da1c682055488aa0129fe49aef7f6741f
+MD5sum: 3826a5cd4d235834ec28d6a0c56bf8b7
+Description: events daemon for the non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ The ATI External Events Daemon atieventsd is a user-level application
+ that monitors various system events such as ACPI or hotplug, then
+ notifies the driver via the X extensions interface that the event has
+ occured.
+ .
+ This package provides the atieventsd daemon.
+
+Package: fglrx-control
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 6923
+Depends: fglrx-driver (= 1:14.9+ga14.201-2+bsos1), libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), libgl1-mesa-glx | libgl1, libqtcore4 (>= 4:4.7.0~beta1), libqtgui4 (>= 4:4.5.3), libstdc++6 (>= 4.4.0), libx11-6, libxext6, libxinerama1, libxrandr2
+Conflicts: fglrx-control-virtual
+Replaces: fglrx-control-virtual
+Provides: fglrx-control-virtual
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/fglrx-control_14.9+ga14.201-2+bsos1_i386.deb
+Size: 4640234
+SHA256: e4ca78c7aaa0f9a7fa7d9138e98f68758f95fc8e2d362ee40912408fd4507b42
+SHA1: 41e294000cb241400b38a96b3e680fe13a28c8fa
+MD5sum: 22765d3349c369f3993d519a9f833e69
+Description: control panel for the non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ Control panel for the ATI/AMD RadeonHD and FireGL graphics cards.
+ .
+ The control panel shows detailed information on your display adapter
+ and allows you to set dual screen options, adjust gamma correction
+ and set TV out options.
+
+Package: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 27594
+Depends: libfglrx (= 1:14.9+ga14.201-2+bsos1), xorg-video-abi-18 | xorg-video-abi-15 | xorg-video-abi-14 | xorg-video-abi-13 | xorg-video-abi-12 | xorg-video-abi-11 | xorg-video-abi-10 | xorg-video-abi-8 | xorg-video-abi-6.0, xserver-xorg-core, glx-alternative-fglrx (>= 0.4.1~), libc6 (>= 2.3.6-6~), libgl1-mesa-glx | libgl1, libx11-6, libxext6, libxrandr2, libxrender1, debconf (>= 0.5) | debconf-2.0
+Recommends: fglrx-modules-dkms (= 1:14.9+ga14.201-2+bsos1) | fglrx-kernel-14.9+ga14.201, libgl1-fglrx-glx (= 1:14.9+ga14.201-2+bsos1), fglrx-atieventsd
+Suggests: fglrx-control, xvba-va-driver, amd-opencl-icd
+Conflicts: xserver-xorg-video-fglrx
+Breaks: libgl1-fglrx-glx (<< 1:14.9+ga14.201-2+bsos1)
+Replaces: xserver-xorg-video-fglrx
+Provides: xorg-driver-video, xserver-xorg-video-fglrx
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/fglrx-driver_14.9+ga14.201-2+bsos1_i386.deb
+Size: 9954592
+SHA256: 91487cdefd05f682dea4c80de3df5b6ef65ec309d126685c995fe4cd52f56962
+SHA1: 3a9713bfbb028ac6425891c6c98c99b6cf41709f
+MD5sum: d475f757a6b1275ad9a1a90b8943e302
+Description: non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ This package provides display drivers and hardware accelerated OpenGL for
+ X.Org. For 3D acceleration to work, you will need to compile the fglrx kernel
+ module for your kernel: see the fglrx-modules-dkms
+ package. Note that the driver will work without the kernel module, but 3D
+ acceleration will be disabled.
+ .
+ The driver can work with plain MESA libGL, but some applications may require
+ the proprietary libGL. This library is shipped in the
+ libgl1-fglrx-glx package.
+
+Package: fglrx-modules-dkms
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 9861
+Depends: dkms (>= 2.1.0.0)
+Suggests: fglrx-driver
+Conflicts: fglrx-kernel-dkms
+Replaces: fglrx-kernel-dkms
+Provides: fglrx-kernel-14.9+ga14.201, fglrx-kernel-dkms
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/kernel
+Filename: pool/non-free/f/fglrx-driver/fglrx-modules-dkms_14.9+ga14.201-2+bsos1_i386.deb
+Size: 3336590
+SHA256: 91059df400985bca201c6921dae9d8f03f6609d16bc1a956e5f6772e0490cf0f
+SHA1: edf3d0be69bb3b6792b0ab7b66e92de04e44fb81
+MD5sum: 5872823d757e64cb54fc7ca39760c0bf
+Description: dkms module source for the non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ This package provides the kernel build environment and the fglrx modules,
+ which are necessary to have accelerated 3D support within the ATI/AMD
+ proprietary display driver.
+ .
+ This package contains the source for the fglrx kernel module, packaged with
+ appropriate configuration for DKMS to build new modules dynamically.
+
+Package: fglrx-source
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 2834
+Depends: debhelper (>= 8), make, bzip2
+Recommends: module-assistant | kernel-package
+Suggests: fglrx-driver
+Conflicts: fglrx-kernel-src
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/kernel
+Filename: pool/non-free/f/fglrx-driver/fglrx-source_14.9+ga14.201-2+bsos1_i386.deb
+Size: 2843808
+SHA256: 9e6e70132b938e85f8fc459c2d1695212ef01232307fb78598642b11a50f5e31
+SHA1: 2ce6bf9318b2670b655252a24949efaa59718885
+MD5sum: b177e8793f7e503cfeda1804d352d733
+Description: kernel module source for the non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ This package provides the kernel build environment and the fglrx modules,
+ which are necessary to have accelerated 3D support within the ATI/AMD
+ proprietary display driver.
+ .
+ This package contains the source for the fglrx kernel module for use with
+ module-assistant or make-kpkg or other manual build methods.
+
+Package: firmware-adi
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 510
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-adi_0.40+steamos4+bsos1_all.deb
+Size: 225974
+SHA256: b29f4d218c5e9ea51c0d68d455538e96b2968b774a20f1fdf56dbca056c59443
+SHA1: 451eb0e59da04a51a2f7770faf9630517b09e415
+MD5sum: e64bafa4929e4851c6d1e5df84666f36
+Description: Binary firmware for Analog Devices Inc. DSL modem chips
+ This package contains the binary firmware for USB DSL modems with the
+ Analog Devices Inc.  Eagle IV chip, supported by the ueagle-atm driver.
+ .
+ Contents:
+  * Eagle IV ADSL configuration, generic (ueagle-atm/CMV4p.bin.v2)
+  * Eagle IV ADSL DSP firmware (ueagle-atm/DSP4p.bin)
+  * Eagle IV firmware (ueagle-atm/eagleIV.fw)
+
+Package: firmware-atheros
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1760
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-atheros_0.40+steamos4+bsos1_all.deb
+Size: 1211314
+SHA256: 9d976263c5128b1e5bbfe48368dc7111964879b703405f7044662914aba0d400
+SHA1: 022c440a34497ea02123f0ff6f42863cb6fa5402
+MD5sum: 59c67f85ab86600dbe594d79b50045b3
+Description: Binary firmware for Atheros wireless cards
+ This package contains the binary firmware for USB wireless network and
+ Bluetooth cards supported by the ar5523, ar9170, ath3k, ath6kl_sdio,
+ ath6kl_usb or ath9k_htc drivers.
+ .
+ Contents:
+  * Atheros AR3012 rev 01020001 patch (ar3k/AthrBT_0x01020001.dfu)
+  * Atheros AR3012 rev 01020200 patch (ar3k/AthrBT_0x01020200.dfu)
+  * Atheros AR3012 rev 01020201 patch (ar3k/AthrBT_0x01020201.dfu)
+  * Atheros AR3012 rev 11020000 patch (ar3k/AthrBT_0x11020000.dfu)
+  * Atheros AR3012 rev 31010000 patch (ar3k/AthrBT_0x31010000.dfu)
+  * Atheros AR3012 rev 41020000 patch (ar3k/AthrBT_0x41020000.dfu)
+  * Atheros AR3012 rev 01020001 config (ar3k/ramps_0x01020001_26.dfu)
+  * Atheros AR3012 rev 01020200 26 MHz config (ar3k/ramps_0x01020200_26.dfu)
+  * Atheros AR3012 rev 01020200 40 MHz config (ar3k/ramps_0x01020200_40.dfu)
+  * Atheros AR3012 rev 01020201 26 MHz config (ar3k/ramps_0x01020201_26.dfu)
+  * Atheros AR3012 rev 01020201 40 MHz config (ar3k/ramps_0x01020201_40.dfu)
+  * Atheros AR3012 rev 11020000 config (ar3k/ramps_0x11020000_40.dfu)
+  * Atheros AR3012 rev 31010000 config (ar3k/ramps_0x31010000_40.dfu)
+  * Atheros AR3012 rev 41020000 config (ar3k/ramps_0x41020000_40.dfu)
+  * Atheros AR5523 firmware (ar5523.bin)
+  * Atheros AR7010 rev 1.0 firmware (ar7010.fw)
+  * Atheros AR7010 rev 1.1 firmware (ar7010_1_1.fw)
+  * Atheros AR9170 firmware (ar9170.fw)
+  * Atheros AR9271 firmware (ar9271.fw)
+  * Atheros AR3011 firmware (ath3k-1.fw)
+  * ath6k/AR6003.1/hw2.1.1/athwlan.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.SD31.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.SD32.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.WB31.bin
+  * ath6k/AR6003.1/hw2.1.1/data.patch.bin
+  * ath6k/AR6003.1/hw2.1.1/endpointping.bin
+  * ath6k/AR6003.1/hw2.1.1/otp.bin
+  * ath6k/AR6003/hw1.0/athwlan.bin.z77
+  * ath6k/AR6003/hw1.0/bdata.SD31.bin
+  * ath6k/AR6003/hw1.0/bdata.SD32.bin
+  * ath6k/AR6003/hw1.0/bdata.WB31.bin
+  * ath6k/AR6003/hw1.0/data.patch.bin
+  * ath6k/AR6003/hw1.0/otp.bin.z77
+  * ath6k/AR6003/hw2.0/athwlan.bin.z77
+  * ath6k/AR6003/hw2.0/bdata.SD31.bin
+  * ath6k/AR6003/hw2.0/bdata.SD32.bin
+  * ath6k/AR6003/hw2.0/bdata.WB31.bin
+  * ath6k/AR6003/hw2.0/data.patch.bin
+  * ath6k/AR6003/hw2.0/otp.bin.z77
+  * ath6k/AR6003/hw2.1.1/athwlan.bin
+  * ath6k/AR6003/hw2.1.1/bdata.SD31.bin
+  * ath6k/AR6003/hw2.1.1/bdata.SD32.bin
+  * ath6k/AR6003/hw2.1.1/bdata.WB31.bin
+  * ath6k/AR6003/hw2.1.1/data.patch.bin
+  * ath6k/AR6003/hw2.1.1/endpointping.bin
+  * ath6k/AR6003/hw2.1.1/fw-2.bin
+  * ath6k/AR6003/hw2.1.1/fw-3.bin
+  * ath6k/AR6003/hw2.1.1/otp.bin
+  * ath6k/AR6004/hw1.2/bdata.bin
+  * ath6k/AR6004/hw1.2/fw-2.bin
+  * ath6k/AR6004/hw1.3/bdata.bin
+  * ath6k/AR6004/hw1.3/fw-3.bin
+  * Atheros AR7010 firmware, version 1.3 (htc_7010.fw)
+  * Atheros AR9271 firmware, version 1.3 (htc_9271.fw)
+
+Package: firmware-bnx2
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 661
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-bnx2_0.40+steamos4+bsos1_all.deb
+Size: 319224
+SHA256: 7821be98fecf554d220f8bfe4f088d5bd54a8189bcbf529823058d1ffba92743
+SHA1: 01126959d98a934a5d0cb7e1e0737df831dd08e1
+MD5sum: a4d29980295bd26fa4e0d6991a687aaa
+Description: Binary firmware for Broadcom NetXtremeII
+ This package contains the binary firmware for Broadcom NetXtremeII network
+ adapters supported by the bnx2 driver.
+ .
+ Contents:
+  * Broadcom NetXtremeII 5706/5708 firmware (mips), version Linux 2.6.32 (bnx2/bnx2-mips-06-5.0.0.j3.fw)
+  * Broadcom NetXtremeII 5706/5708 firmware (rv2p), version Linux 2.6.32 (bnx2/bnx2-rv2p-06-5.0.0.j3.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (mips), version Linux 2.6.32 (bnx2/bnx2-mips-09-5.0.0.j3.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (rv2p), version Linux 2.6.32 (bnx2/bnx2-rv2p-09-5.0.0.j3.fw)
+  * Broadcom NetXtremeII 5709 A0/A1 firmware (rv2p), version Linux 2.6.32 (bnx2/bnx2-rv2p-09ax-5.0.0.j3.fw)
+  * bnx2/bnx2-rv2p-06-6.0.15.fw
+  * Broadcom NetXtremeII 5709/5716 firmware (rv2p), version Linux 2.6.37 (bnx2/bnx2-rv2p-09-6.0.17.fw)
+  * Broadcom NetXtremeII 5709 A0/A1 firmware (rv2p), version Linux 2.6.37 (bnx2/bnx2-rv2p-09ax-6.0.17.fw)
+  * Broadcom NetXtremeII 5706/5708 firmware (mips), version Linux 2.6.38 (bnx2/bnx2-mips-06-6.2.1.fw)
+  * Broadcom NetXtremeII 5706/5708 firmware (mips), version Linux 3.3 (bnx2/bnx2-mips-06-6.2.3.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (mips), version Linux 2.6.39 (bnx2/bnx2-mips-09-6.2.1a.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (mips), version Linux 3.3 (bnx2/bnx2-mips-09-6.2.1b.fw)
+
+Package: firmware-bnx2x
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 2273
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-bnx2x_0.40+steamos4+bsos1_all.deb
+Size: 2062498
+SHA256: 546f37b3ba1a6a2ebab005219b6293d6e6e9538fe5e2c337c2bf12f954112c4f
+SHA1: 0ff8e579da19e4c16766843d5c37ae435c303eb4
+MD5sum: 2470afcb80948d5c36133196d99916ea
+Description: Binary firmware for Broadcom NetXtreme II 10Gb
+ This package contains the binary firmware for Broadcom NetXtreme II 10Gb
+ network adapters supported by the bnx2x driver.
+ .
+ Contents:
+  * Broadcom NetXtreme II 10Gb 57710, version 5.0.21.0 (bnx2x-e1-5.0.21.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 5.0.21.0 (bnx2x-e1h-5.0.21.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.0.29.0 (bnx2x/bnx2x-e1-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.0.29.0 (bnx2x/bnx2x-e2-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.0.29.0 (bnx2x/bnx2x-e1h-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.8.2.0 (bnx2x/bnx2x-e1-7.8.2.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.8.2.0 (bnx2x/bnx2x-e2-7.8.2.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.8.2.0 (bnx2x/bnx2x-e1h-7.8.2.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.8.17.0 (bnx2x/bnx2x-e1-7.8.17.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.8.17.0 (bnx2x/bnx2x-e2-7.8.17.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.8.17.0 (bnx2x/bnx2x-e1h-7.8.17.0.fw)
+
+Package: firmware-brcm80211
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 157
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-brcm80211_0.40+steamos4+bsos1_all.deb
+Size: 56600
+SHA256: ff4bb74db8f31faa12f6a4b0ccafd9a3d98e2974093e7cbf62832d7ca995775e
+SHA1: bfda50c3fee464c59e0a601f8fbee3c8eafa7242
+MD5sum: a4c9eba094b1270d2a22078877fc55af
+Description: Binary firmware for Broadcom 802.11 wireless cards
+ This package contains the binary firmware for wireless network cards with
+ the Broadcom BCM4313, BCM43224 or BCM43225 chip, supported by the
+ brcm80211 driver.
+ .
+ Contents:
+  * Broadcom 802.11 firmware, version 610.812 (brcm/bcm43xx-0.fw)
+  * Broadcom 802.11 firmware header, version 610.812 (brcm/bcm43xx_hdr-0.fw)
+
+Package: firmware-intelwimax
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 4071
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-intelwimax_0.40+steamos4+bsos1_all.deb
+Size: 2355794
+SHA256: aa4f0553fa3ec1b402a42bdcb33baaa26e11691b15750fd2548411d28bca9f5b
+SHA1: c69c248011bf0fd126e0dddeb311c884dbbfb89d
+MD5sum: 96e31b2cd93a2105206d5145c51c0f9d
+Description: Binary firmware for Intel WiMAX Connection
+ This package contains the binary firmware for Intel WiMAX Connection
+ devices supported by the i2400m-usb driver.
+ .
+ Contents:
+  * Intel WiMAX Connection 2400 USB firmware, version 1.4 (i2400m-fw-usb-1.4.sbcf)
+  * Intel WiMAX Connection 2400 USB firmware, version 1.5 (i2400m-fw-usb-1.5.sbcf)
+  * Intel WiMAX/WiFi Link 6050 USB firmware, version 1.5 (i6050-fw-usb-1.5.sbcf)
+
+Package: firmware-ipw2x00
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1217
+Pre-Depends: debconf | debconf-2.0
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://ipw2100.sourceforge.net/firmware.php, http://ipw2200.sourceforge.net/firmware.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ipw2x00_0.40+steamos4+bsos1_all.deb
+Size: 525918
+SHA256: 8ecc10b04ed5a096cf4771ac21be921ea1147f93e5eb585c088fc147cd3e6c1e
+SHA1: cf6bc4da1f32c025f772b725744f19a4e956a566
+MD5sum: e05894d75dd6300b65e04b0b10e7757a
+Description: Binary firmware for Intel Pro Wireless 2100, 2200 and 2915
+ This package contains the binary firmware for Intel Pro Wireless 2100,
+ 2200 and 2915 cards supported by the ipw2100 and ipw2200 drivers.
+ .
+ Contents:
+  * Intel Pro Wireless 2100 firmware (bootstrap), version 1.3 (ipw2100-1.3.fw)
+  * Intel Pro Wireless 2100 firmware (ibss mode), version 1.3 (ipw2100-1.3-i.fw)
+  * Intel Pro Wireless 2100 firmware (monitor mode), version 1.3 (ipw2100-1.3-p.fw)
+  * Intel Pro Wireless 2200/2915 firmware (bss), version 3.1 (ipw2200-bss.fw)
+  * Intel Pro Wireless 2200/2915 firmware (ibss), version 3.1 (ipw2200-ibss.fw)
+  * Intel Pro Wireless 2200/2915 firmware (snf), version 3.1 (ipw2200-sniffer.fw)
+ .
+ This firmware is covered by the Intel Pro Wireless 2100 and 2200/2915
+ License.  You must agree to the terms of this license before it is
+ installed.
+
+Package: firmware-ivtv
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 857
+Pre-Depends: debconf | debconf-2.0
+Recommends: firmware-linux-nonfree (>= 0.38~)
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://dl.ivtvdriver.org/ivtv/firmware/
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ivtv_0.40+steamos4+bsos1_all.deb
+Size: 131408
+SHA256: 85a1bb67631b2d28883c17649901d48fb9f9c19ab87816e04bbbcc801397d10b
+SHA1: 9b103c0b073a6aab5d03c2457b6fd87decf0855a
+MD5sum: d161f9a1f7f66787feb8bc832d3118ec
+Description: Binary firmware for iTVC15-family MPEG codecs (ivtv and pvrusb2 drivers)
+ This package contains the binary firmware for TV cards with Conexant
+ iTVC15-family MPEG codecs, supported by the ivtv and pvrusb2 drivers.
+ .
+ Contents:
+  * Conexant CX23415/CX23416 MPEG codec (decoder) (v4l-cx2341x-dec.fw)
+  * Conexant CX23415/CX23416 MPEG codec (encoder) (v4l-cx2341x-enc.fw)
+  * Conexant CX23415/CX23416 MPEG codec (initialization) (v4l-cx2341x-init.mpg)
+  * Hauppauge PVR USB2 24xxx models (v4l-pvrusb2-24xxx-01.fw)
+  * Hauppauge PVR USB2 29xxx models (v4l-pvrusb2-29xxx-01.fw)
+ .
+ This firmware is covered by the Hauppauge End-User Firmware License
+ Agreement.  You must agree to the terms of this license before it is
+ installed.
+
+Package: firmware-iwlwifi
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 9902
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-iwlwifi_0.40+steamos4+bsos1_all.deb
+Size: 4933102
+SHA256: 30c9fc0c413c72b24b47ca9ec70ea622c2139f5c9fd8bdbf7fc3e7ef8559ad05
+SHA1: f9d0368ffddd5b1ebf2944d28707148f37072b3d
+MD5sum: 2e3de7199b450c3b2355a4604067350d
+Description: Binary firmware for Intel Wireless cards
+ This package contains the binary firmware for Intel Wireless cards
+ supported by the iwlegacy/iwl3945 and iwlwifi/iwlagn drivers.
+ .
+ Contents:
+  * Intel Wireless 7260 rev 10 Bluetooth firmware 1.80.2.3.d patch (intel/ibt-hw-37.7.10-fw-1.80.2.3.d.bseq)
+  * Intel Wireless 7260 Bluetooth firmware generic patch (intel/ibt-hw-37.7.bseq)
+  * Intel Wireless 100 firmware, version 39.31.5.1 (iwlwifi-100-5.ucode)
+  * Intel Wireless 105 firmware, version 18.168.6.1 (iwlwifi-105-6.ucode)
+  * Intel Wireless 135 firmware, version 18.168.6.1 (iwlwifi-135-6.ucode)
+  * Intel Wireless 1000 firmware, version 39.31.5.1 (iwlwifi-1000-5.ucode)
+  * Intel Wireless 2200 firmware, version 18.168.6.1 (iwlwifi-2000-6.ucode)
+  * Intel Wireless 2230 firmware, version 18.168.6.1 (iwlwifi-2030-6.ucode)
+  * Intel Wireless 3160 firmware, version 22.0.7.0 (iwlwifi-3160-7.ucode)
+  * Intel Wireless 3945 firmware, version 15.32.2.9 (iwlwifi-3945-2.ucode)
+  * Intel Wireless 4965 firmware, version 228.61.2.24 (iwlwifi-4965-2.ucode)
+  * Intel Wireless 5100, 5300 and 5350 firmware, version 8.24.2.12 (iwlwifi-5000-2.ucode)
+  * Intel Wireless 5100, 5300 and 5350 firmware, version 8.83.5.1 (iwlwifi-5000-5.ucode)
+  * Intel Wireless 5150 firmware, version 8.24.2.2 (iwlwifi-5150-2.ucode)
+  * Intel Wireless 6000 firmware, version 9.221.4.1 (iwlwifi-6000-4.ucode)
+  * Intel Wireless 6005/6205 firmware, version 17.168.5.3 (iwlwifi-6000g2a-5.ucode)
+  * Intel Wireless 6005/6205 firmware, version 18.168.6.1 (iwlwifi-6000g2a-6.ucode)
+  * Intel Wireless 6030 firmware, version 18.168.6.1 (iwlwifi-6000g2b-6.ucode)
+  * Intel Wireless 6250 firmware, version 9.201.4.1 (iwlwifi-6050-4.ucode)
+  * Intel Wireless 6250 firmware, version 41.28.5.1 (iwlwifi-6050-5.ucode)
+  * Intel Wireless 7260 firmware, version 22.0.7.0 (iwlwifi-7260-7.ucode)
+  * Intel Wireless 7265 firmware, version 22.24.8.0 (iwlwifi-7265-8.ucode)
+
+Package: firmware-libertas
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 4085
+Suggests: initramfs-tools, linux-image
+Conflicts: libertas-firmware (<< 9.70.7.p0.0-2)
+Replaces: libertas-firmware
+Provides: libertas-firmware
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-libertas_0.40+steamos4+bsos1_all.deb
+Size: 2948972
+SHA256: 68971ae79a81e95187cc1113b5ddee7551261f6a1da08f46fae873b916c0d7db
+SHA1: 5e9bab9619641153c88234fcb296a6fde37dd48b
+MD5sum: ce47c95e080663f8af21a1ca6a6af086
+Description: Binary firmware for Marvell Libertas 8xxx wireless cards
+ This package contains the binary firmware for wireless network cards with
+ Marvell Libertas 8xxx chips supported by the libertas_cs, libertas_sdio,
+ libertas_spi, libertas_tf_usb, mwifiex_sdio, mwifiex_usb, mwl8k and
+ usb8xxx drivers.
+ .
+ Contents:
+  * USB8388 'Thinfirm' firmware (lbtf_usb.bin)
+  * CF8381 main code (libertas/cf8381.bin)
+  * CF8381 boot code (libertas/cf8381_helper.bin)
+  * CF8385 main code (libertas/cf8385.bin, libertas_cs.fw)
+  * CF8385 boot code (libertas/cf8385_helper.bin, libertas_cs_helper.fw)
+  * GSPI8686 main code, version 9.x (libertas/gspi8686_v9.bin, libertas/gspi8686.bin)
+  * GSPI8686 boot code, version 9.x (libertas/gspi8686_v9_helper.bin, libertas/gspi8686_hlp.bin)
+  * GSPI8688 main code (libertas/gspi8688.bin)
+  * GSPI8688 boot code (libertas/gspi8688_helper.bin)
+  * SD8385 main code (libertas/sd8385.bin, sd8385.bin)
+  * SD8385 boot code (libertas/sd8385_helper.bin, sd8385_helper.bin)
+  * SD8686 main code, version 8.x (libertas/sd8686_v8.bin, sd8686.bin)
+  * SD8686 boot code, version 8.x (libertas/sd8686_v8_helper.bin, sd8686_helper.bin)
+  * SD8686 main code, version 9.x (libertas/sd8686_v9.bin)
+  * SD8686 boot code, version 9.x (libertas/sd8686_v9_helper.bin)
+  * USB8388 OLPC firmware, version 5.110.22.p23 (libertas/usb8388_olpc.bin)
+  * USB8388 firmware, version 5.x (libertas/usb8388_v5.bin, usb8388.bin)
+  * USB8388 firmware, version 9.x (libertas/usb8388_v9.bin)
+  * USB8682 firmware (libertas/usb8682.bin)
+  * PCIE8897 firmware, version 15.69.201.p52 (mrvl/pcie8897_uapsta.bin)
+  * SD8688 main code (mrvl/sd8688.bin, sd8688.bin, libertas/sd8688.bin)
+  * SD8688 boot code (mrvl/sd8688_helper.bin, sd8688_helper.bin, libertas/sd8688_helper.bin)
+  * SD8787 firmware, version 14.66.9.p96 (mrvl/sd8787_uapsta.bin)
+  * SD8797 firmware, version 14.66.11.p151 (mrvl/sd8797_uapsta.bin)
+  * USB8797 firmware, version 14.69.11.p179 (mrvl/usb8797_uapsta.bin)
+  * MWL8366 main code (mwl8k/fmimage_8366.fw)
+  * MWL8366 AP-mode main code (mwl8k/fmimage_8366_ap-2.fw)
+  * MWL8366 AP-mode main code, version 5.2.8.16 (mwl8k/fmimage_8366_ap-3.fw)
+  * MWL8687 main code (mwl8k/fmimage_8687.fw)
+  * MWL8764 AP-mode firmware, version 7.4.0.9 (mwl8k/fmimage_8764_ap-1.fw)
+  * MWL8366 boot code (mwl8k/helper_8366.fw)
+  * MWL8687 boot code (mwl8k/helper_8687.fw)
+
+Package: firmware-linux
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 41
+Depends: firmware-linux-free, firmware-linux-nonfree (= 0.40+steamos4+bsos1)
+Recommends: intel-microcode, amd64-microcode
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-linux_0.40+steamos4+bsos1_all.deb
+Size: 9224
+SHA256: 1998ba1533bc0d151e6f849c9198211efd1600c30631471b6c0019331d4911b9
+SHA1: 61256cf634ba3920a2dfeb43a442fe094a9ea42d
+MD5sum: 0bd14ade03b639700d682cf7efb2fcc5
+Description: Binary firmware for various drivers in the Linux kernel (meta-package)
+ This package depends on both free and non-free firmware which may be used
+ with drivers in the Linux kernel.
+
+Package: firmware-linux-nonfree
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 3733
+Suggests: initramfs-tools, linux-image
+Conflicts: firmware-ivtv (<< 0.38~), firmware-linux (<< 0.19)
+Replaces: firmware-ivtv (<< 0.38~), firmware-linux (<< 0.19)
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-linux-nonfree_0.40+steamos4+bsos1_all.deb
+Size: 1912442
+SHA256: b86bff4e169626e1ef134eacbb4e35492e5dfc7ab6e8177f7f96d6804a567cef
+SHA1: 31249aa0e834b297caf8dd233232488eff22558e
+MD5sum: 4cd2aaa34a6e7c1a915c5e95efe09f91
+Description: Binary firmware for various drivers in the Linux kernel
+ This package contains the binary firmware for  various drivers in the
+ Linux kernel.  This is a collection of firmware blobs which are not
+ individually large enough to warrant a standalone package.
+ .
+ Contents:
+  * 3Com Typhoon firmware, version 03.001.008 (3com/typhoon.bin)
+  * AdvanSys ASC-3550 firmware (advansys/3550.bin)
+  * AdvanSys ASC-38C0800 firmware (advansys/38C0800.bin)
+  * AdvanSys ASC-38C1600 firmware (advansys/38C1600.bin)
+  * AdvanSys SCSI controller microcode (advansys/mcode.bin)
+  * Agere/Prism/Symbol Orinoco firmware (AP mode), version 9.48 Hermes I (agere_ap_fw.bin)
+  * Agere/Prism/Symbol Orinoco firmware (STA mode), version 9.48 Hermes I (agere_sta_fw.bin)
+  * Chelsio T3 optical EDC firmware (AEL2005 PHY) (cxgb3/ael2005_opt_edc.bin)
+  * Chelsio T3 twinax EDC firmware (AEL2005 PHY) (cxgb3/ael2005_twx_edc.bin)
+  * Chelsio T3 twinax EDC firmware (AEL2020 PHY) (cxgb3/ael2020_twx_edc.bin)
+  * Chelsio T3B protocol engine firmware, version 1.1.0 (cxgb3/t3b_psram-1.1.0.bin)
+  * Chelsio T3C protocol engine firmware, version 1.1.0 (cxgb3/t3c_psram-1.1.0.bin)
+  * Chelsio T3 main firmware, version 7.4.0 (cxgb3/t3fw-7.4.0.bin)
+  * Chelsio T3 main firmware, version 7.10.0 (cxgb3/t3fw-7.10.0.bin)
+  * Chelsio T3 main firmware, version 7.12.0 (cxgb3/t3fw-7.12.0.bin)
+  * Chelsio T4 firmware, version 1.6.2.0 (cxgb4/t4fw-1.6.2.0.bin, cxgb4/t4fw.bin)
+  * DAB-USB FPGA bitfile (dabusb/bitstream.bin)
+  * DAB-USB firmware (dabusb/firmware.fw)
+  * Xceive 5000 tuner firmware, version 1.6.114 (dvb-fe-xc5000-1.6.114.fw)
+  * DiBcom dib0700 USB DVB bridge firmware, version 1.20 (dvb-usb-dib0700-1.20.fw)
+  * Intel 82559 D101M microcode (e100/d101m_ucode.bin)
+  * Intel 82559 D101S microcode (e100/d101s_ucode.bin)
+  * Intel 82551-F and 82551-10 microcode (e100/d102e_ucode.bin)
+  * ENE UB6250 MS Pro read/write firmware (ene-ub6250/msp_rdwr.bin)
+  * ENE UB6250 MS init firmware (ene-ub6250/ms_init.bin)
+  * ENE UB6250 MS read/write firmware (ene-ub6250/ms_rdwr.bin)
+  * ENE UB6250 SD init stage 1 firmware (ene-ub6250/sd_init1.bin)
+  * ENE UB6250 SD init stage 2 firmware (ene-ub6250/sd_init2.bin)
+  * ENE UB6250 SD read/write firmware (ene-ub6250/sd_rdwr.bin)
+  * kaweth/new_code.bin
+  * kaweth/new_code_fix.bin
+  * kaweth/trigger_code.bin
+  * kaweth/trigger_code_fix.bin
+  * Matrox G200 WARP engine microcode (matrox/g200_warp.fw)
+  * Matrox G400/G550 WARP engine microcode (matrox/g400_warp.fw)
+  * Multi-Tech USB CDMA modem firmware (mts_cdma.fw)
+  * Multi-Tech USB EDGE modem firmware (mts_edge.fw)
+  * Multi-Tech USB GPRS modem firmware (mts_gsm.fw)
+  * Rage 128 CCE microcode (r128/r128_cce.bin)
+  * Radeon HD IGP 7500/7600 series ME microcode (radeon/ARUBA_me.bin)
+  * Radeon HD IGP 7500/7600 series PFP microcode (radeon/ARUBA_pfp.bin)
+  * Radeon HD IGP 7500/7600 series RLC microcode (radeon/ARUBA_rlc.bin)
+  * Radeon HD 6800 series MC microcode (radeon/BARTS_mc.bin)
+  * Radeon HD 6800 series ME microcode (radeon/BARTS_me.bin)
+  * Radeon HD 6800 series PFP microcode (radeon/BARTS_pfp.bin)
+  * Radeon HD 6800 series SMC microcode (radeon/BARTS_smc.bin)
+  * Radeon HD 7790/8770/8950 CE microcode (radeon/BONAIRE_ce.bin)
+  * Radeon HD 7790/8770/8950 MC microcode (radeon/BONAIRE_mc.bin)
+  * Radeon HD 7790/8770/8950 ME microcode (radeon/BONAIRE_me.bin)
+  * Radeon HD 7790/8770/8950 MEC microcode (radeon/BONAIRE_mec.bin)
+  * Radeon HD 7790/8770/8950 PFP microcode (radeon/BONAIRE_pfp.bin)
+  * Radeon HD 7790/8770/8950 RLC microcode (radeon/BONAIRE_rlc.bin)
+  * Radeon HD 7790/8770/8950 SDMA microcode (radeon/BONAIRE_sdma.bin)
+  * Radeon HD 7790/8770/8950 and 8100/8200/8300/8400 series UVD microcode (radeon/BONAIRE_uvd.bin)
+  * Radeon HD 6300/6500/6800 series RLC microcode (radeon/BTC_rlc.bin)
+  * Radeon HD 6300 series MC microcode (radeon/CAICOS_mc.bin)
+  * Radeon HD 6300 series ME microcode (radeon/CAICOS_me.bin)
+  * Radeon HD 6300 series PFP microcode (radeon/CAICOS_pfp.bin)
+  * Radeon HD 6300 series SMC microcode (radeon/CAICOS_smc.bin)
+  * Radeon HD 6900 series MC microcode (radeon/CAYMAN_mc.bin)
+  * Radeon HD 6900 series ME microcode (radeon/CAYMAN_me.bin)
+  * Radeon HD 6900 series PFP microcode (radeon/CAYMAN_pfp.bin)
+  * Radeon HD 6900 series RLC microcode (radeon/CAYMAN_rlc.bin)
+  * Radeon HD 6900 series SMC microcode (radeon/CAYMAN_smc.bin)
+  * Radeon HD 5400 series ME microcode (radeon/CEDAR_me.bin)
+  * Radeon HD 5400 series PFP microcode (radeon/CEDAR_pfp.bin)
+  * Radeon HD 5400 series RLC microcode (radeon/CEDAR_rlc.bin)
+  * Radeon HD 5400 series SMC microcode (radeon/CEDAR_smc.bin)
+  * Radeon HD 5800/5900 series ME microcode (radeon/CYPRESS_me.bin)
+  * Radeon HD 5800/5900 series PFP microcode (radeon/CYPRESS_pfp.bin)
+  * Radeon HD 5800/5900 series RLC microcode (radeon/CYPRESS_rlc.bin)
+  * Radeon HD 5800/5900 series SMC microcode (radeon/CYPRESS_smc.bin)
+  * Radeon HD 5x00 series UVD microcode (radeon/CYPRESS_uvd.bin)
+  * Radeon HD 8500M series and R5 M200 CE microcode (radeon/HAINAN_ce.bin)
+  * Radeon HD 8500M series and R5 M200 MC microcode (radeon/HAINAN_mc.bin)
+  * Radeon HD 8500M series and R5 M200 ME microcode (radeon/HAINAN_me.bin)
+  * Radeon HD 8500M series and R5 M200 PFP microcode (radeon/HAINAN_pfp.bin)
+  * Radeon HD 8500M series and R5 M200 RLC microcode (radeon/HAINAN_rlc.bin)
+  * Radeon HD 8500M series and R5 M200 SMC microcode (radeon/HAINAN_smc.bin)
+  * Radeon HD 5700 series ME microcode (radeon/JUNIPER_me.bin)
+  * Radeon HD 5700 series PFP microcode (radeon/JUNIPER_pfp.bin)
+  * Radeon HD 5700 series RLC microcode (radeon/JUNIPER_rlc.bin)
+  * Radeon HD 5700 series SMC microcode (radeon/JUNIPER_smc.bin)
+  * Radeon HD 8100/8200/8300/8400 series CE microcode (radeon/KABINI_ce.bin)
+  * Radeon HD 8100/8200/8300/8400 series ME microcode (radeon/KABINI_me.bin)
+  * Radeon HD 8100/8200/8300/8400 series MEC microcode (radeon/KABINI_mec.bin)
+  * Radeon HD 8100/8200/8300/8400 series PFP microcode (radeon/KABINI_pfp.bin)
+  * Radeon HD 8100/8200/8300/8400 series RLC microcode (radeon/KABINI_rlc.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA microcode (radeon/KABINI_sdma.bin)
+  * Radeon HD 8500/8600/8700 series CE microcode (radeon/OLAND_ce.bin)
+  * Radeon HD 8500/8600/8700 series MC microcode (radeon/OLAND_mc.bin)
+  * Radeon HD 8500/8600/8700 series ME microcode (radeon/OLAND_me.bin)
+  * Radeon HD 8500/8600/8700 series PFP microcode (radeon/OLAND_pfp.bin)
+  * Radeon HD 8500/8600/8700 series RLC microcode (radeon/OLAND_rlc.bin)
+  * Radeon HD 8500/8600/8700 series SMC microcode (radeon/OLAND_smc.bin)
+  * Radeon HD IGP 6200/6300/7300 series ME microcode (radeon/PALM_me.bin)
+  * Radeon HD IGP 6200/6300/7300 series PFP microcode (radeon/PALM_pfp.bin)
+  * Radeon HD 7800 series CE microcode (radeon/PITCAIRN_ce.bin)
+  * Radeon HD 7800 series MC microcode (radeon/PITCAIRN_mc.bin)
+  * Radeon HD 7800 series ME microcode (radeon/PITCAIRN_me.bin)
+  * Radeon HD 7800 series PFP microcode (radeon/PITCAIRN_pfp.bin)
+  * Radeon HD 7800 series RLC microcode (radeon/PITCAIRN_rlc.bin)
+  * Radeon HD 7800 series SMC microcode (radeon/PITCAIRN_smc.bin)
+  * Radeon R100-family CP microcode (radeon/R100_cp.bin)
+  * Radeon R200-family CP microcode (radeon/R200_cp.bin)
+  * Radeon R300-family CP microcode (radeon/R300_cp.bin)
+  * Radeon R400-family CP microcode (radeon/R420_cp.bin)
+  * Radeon R500-family CP microcode (radeon/R520_cp.bin)
+  * Radeon R600 ME microcode (radeon/R600_me.bin)
+  * Radeon R600 PFP microcode (radeon/R600_pfp.bin)
+  * Radeon R600-family RLC microcode (radeon/R600_rlc.bin)
+  * Radeon R700-family RLC microcode (radeon/R700_rlc.bin)
+  * Radeon HD 5500/5600 series ME microcode (radeon/REDWOOD_me.bin)
+  * Radeon HD 5500/5600 series PFP microcode (radeon/REDWOOD_pfp.bin)
+  * Radeon HD 5500/5600 series RLC microcode (radeon/REDWOOD_rlc.bin)
+  * Radeon HD 5500/5600 series SMC microcode (radeon/REDWOOD_smc.bin)
+  * Radeon RS600 CP microcode (radeon/RS600_cp.bin)
+  * Radeon RS690 CP microcode (radeon/RS690_cp.bin)
+  * Radeon RS780 ME microcode (radeon/RS780_me.bin)
+  * Radeon RS780 PFP microcode (radeon/RS780_pfp.bin)
+  * Radeon RV610 ME microcode (radeon/RV610_me.bin)
+  * Radeon RV610 PFP microcode (radeon/RV610_pfp.bin)
+  * Radeon RV620 ME microcode (radeon/RV620_me.bin)
+  * Radeon RV620 PFP microcode (radeon/RV620_pfp.bin)
+  * Radeon RV630 ME microcode (radeon/RV630_me.bin)
+  * Radeon RV630 PFP microcode (radeon/RV630_pfp.bin)
+  * Radeon RV635 ME microcode (radeon/RV635_me.bin)
+  * Radeon RV635 PFP microcode (radeon/RV635_pfp.bin)
+  * Radeon RV670 ME microcode (radeon/RV670_me.bin)
+  * Radeon RV670 PFP microcode (radeon/RV670_pfp.bin)
+  * Radeon RV710 ME microcode (radeon/RV710_me.bin)
+  * Radeon RV710 PFP microcode (radeon/RV710_pfp.bin)
+  * Radeon RV710 SMC microcode (radeon/RV710_smc.bin)
+  * Radeon RV710/RV730/RV740 UVD microcode (radeon/RV710_uvd.bin)
+  * Radeon RV730/RV740 ME microcode (radeon/RV730_me.bin)
+  * Radeon RV730/RV740 PFP microcode (radeon/RV730_pfp.bin)
+  * Radeon RV730 SMC microcode (radeon/RV730_smc.bin)
+  * Radeon RV740 SMC microcode (radeon/RV740_smc.bin)
+  * Radeon RV770 ME microcode (radeon/RV770_me.bin)
+  * Radeon RV770 PFP microcode (radeon/RV770_pfp.bin)
+  * Radeon RV770 SMC microcode (radeon/RV770_smc.bin)
+  * Radeon HD IGP 6400/6500/6600 series ME microcode (radeon/SUMO_me.bin)
+  * Radeon HD IGP 6400/6500/6600 series PFP microcode (radeon/SUMO_pfp.bin)
+  * Radeon HD IGP 6200/6300/6400/6500/6600/7300 series RLC microcode (radeon/SUMO_rlc.bin)
+  * Radeon HD 6x00/7500 series and IGP 6x00/7300 series UVD microcode (radeon/SUMO_uvd.bin)
+  * Radeon HD 6370D/6380G/6410D ME microcode (radeon/SUMO2_me.bin)
+  * Radeon HD 6370D/6380G/6410D PFP microcode (radeon/SUMO2_pfp.bin)
+  * Radeon HD 7900 series CE microcode (radeon/TAHITI_ce.bin)
+  * Radeon HD 7900 series MC microcode (radeon/TAHITI_mc.bin)
+  * Radeon HD 7900 series ME microcode (radeon/TAHITI_me.bin)
+  * Radeon HD 7900 series PFP microcode (radeon/TAHITI_pfp.bin)
+  * Radeon HD 7900 series RLC microcode (radeon/TAHITI_rlc.bin)
+  * Radeon HD 7900 series SMC microcode (radeon/TAHITI_smc.bin)
+  * Radeon HD 7900 series UVD microcode (radeon/TAHITI_uvd.bin)
+  * Radeon HD 6500/6600/7500 series MC microcode (radeon/TURKS_mc.bin)
+  * Radeon HD 6500/6600/7500 series ME microcode (radeon/TURKS_me.bin)
+  * Radeon HD 6500/6600/7500 series PFP microcode (radeon/TURKS_pfp.bin)
+  * Radeon HD 6500/6600/7500 series SMC microcode (radeon/TURKS_smc.bin)
+  * Radeon HD 7700 series CE microcode (radeon/VERDE_ce.bin)
+  * Radeon HD 7700 series MC microcode (radeon/VERDE_mc.bin)
+  * Radeon HD 7700 series ME microcode (radeon/VERDE_me.bin)
+  * Radeon HD 7700 series PFP microcode (radeon/VERDE_pfp.bin)
+  * Radeon HD 7700 series RLC microcode (radeon/VERDE_rlc.bin)
+  * Radeon HD 7700 series SMC microcode (radeon/VERDE_smc.bin)
+  * Tehuti network card firmware (tehuti/bdx.bin)
+  * Broadcom BCM5703/BCM5704 TSO firmware (tigon/tg3_tso.bin)
+  * Broadcom BCM5701A0 firmware (tigon/tg3.bin)
+  * Broadcom BCM5705 TSO firmware (tigon/tg3_tso5.bin)
+  * Broadcom BCM57766 firmware (tigon/tg357766.bin)
+  * Conexant CX231xx core firmware (v4l-cx231xx-avcore-01.fw)
+  * Conexant CX23418 APU firmware (v4l-cx23418-apu.fw)
+  * Conexant CX23418 CPU firmware (v4l-cx23418-cpu.fw)
+  * Conexant CX23418 ADEC firmware (v4l-cx23418-dig.fw)
+  * Conexant CX25840 firmware (v4l-cx25840.fw)
+  * Conexant CX23885 core firmware (v4l-cx23885-avcore-01.fw)
+  * VIA VT6656 firmware (vntwusb.fw)
+
+Package: firmware-myricom
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1868
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-myricom_0.40+steamos4+bsos1_all.deb
+Size: 551340
+SHA256: 0c6339cb3ec998e4a4fdb97b36d686123391c75843a4a979212f66f12a7ed59a
+SHA1: e3ecf41ac41fbcb386680ec0341e1d921f42116f
+MD5sum: 4f2248a808d929342dfb889acf24f797
+Description: Binary firmware for Myri-10G Ethernet adapters
+ This package contains the binary firmware for Myricom Myri-10G Ethernet
+ adapters supported by the myri10ge driver.
+ .
+ Contents:
+  * Myri-10G firmware (unaligned), version 1.4.52 (myri10ge_ethp_z8e.dat)
+  * Myri-10G firmware (aligned), version 1.4.52 (myri10ge_eth_z8e.dat)
+  * Myri-10G firmware (unaligned, RSS), version 1.4.52 (myri10ge_rss_ethp_z8e.dat)
+  * Myri-10G firmware (aligned, RSS), version 1.4.52 (myri10ge_rss_eth_z8e.dat)
+
+Package: firmware-netxen
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1852
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-netxen_0.40+steamos4+bsos1_all.deb
+Size: 1426872
+SHA256: c6b28c2997257b08990ecd68bfd85e7f7b11a10584d84b1a15dbab1936e83047
+SHA1: 92bc11d29c1c25a1025a2f8e188148487b5d84ce
+MD5sum: cf7bb4cbeabd1a196746a91e3fc76ea5
+Description: Binary firmware for QLogic Intelligent Ethernet (3000 and 3100 Series)
+ This package contains the binary firmware for QLogic (formerly NetXen)
+ Intelligent network adapters supported by the netxen_nic and qlcnic
+ drivers.
+ .
+ Contents:
+  * phanfw.bin
+
+Package: firmware-qlogic
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1074
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-qlogic_0.40+steamos4+bsos1_all.deb
+Size: 534326
+SHA256: e88877f4456176900f63f8c6aac6bbb9452df7d1ca159faee2a8388d1f78e081
+SHA1: 94a9aec8a6fd97ad5f0bb10d51bad2d82cc15022
+MD5sum: 68451d9e9d0ced313a9d6f665807efd8
+Description: Binary firmware for QLogic IBA7220, QLA1xxx, ISP2xxx and SP2x2
+ This package contains the binary firmware for QLogic IBA7220 (Infiniband),
+ QLA1xxx (SCSI), ISP2xxx- and SP2x2-based (Fibre Channel/FCoE) host
+ adapters supported by the ip_iband, qla1280 and qla2xxx drivers.
+ .
+ Contents:
+  * QLogic QLA1040 firmware, version 7.65.06 (qlogic/1040.bin)
+  * QLogic QLA1080, 1240, 1280 firmware, version 8.15.11 (qlogic/1280.bin)
+  * QLogic QLA10160, 12160 firmware, version 10.04.42 (qlogic/12160.bin)
+  * QLogic IBA7220 serdes firmware (qlogic/sd7220.fw)
+  * QLogic QLA2100 firmware, version 1.19.38 (ql2100_fw.bin)
+  * QLogic QLA2200 firmware, version 2.02.08 (ql2200_fw.bin)
+  * QLogic QLA2300, ISP2312, SP202 firmware, version 3.03.28 (ql2300_fw.bin)
+  * QLogic ISP2322, SP212 firmware, version 3.03.28 (ql2322_fw.bin)
+  * QLogic ISP2422, ISP2432[M], SP222, SP232 firmware, version 5.08.00 (ql2400_fw.bin)
+  * QLogic ISP2532 firmware, version 5.08.00 (ql2500_fw.bin)
+
+Package: firmware-ralink
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 100
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ralink_0.40+steamos4+bsos1_all.deb
+Size: 26208
+SHA256: 2be0c3cfc6b31466f910874241f72e273563b41d324bd50131491d26fa660a83
+SHA1: 1972e1d0ab6a2ad492ba97047f09329e1fb15be4
+MD5sum: 7e2bf2ef0ac85e1db9a7b202e765d5ff
+Description: Binary firmware for Ralink wireless cards
+ This package contains the binary firmware for wireless network cards with
+ the Ralink RT2501 [Turbo], RT2600, RT5201 [Turbo], RT5600, RT5201USB,
+ RT2800P[D], RT2700P[D], RT2700E[D], RT2800E[D], RT2800U[D] or RT3000E[D]
+ chipsets or RT3070/RT3071/RT3072 chips, supported by the rt61/rt61pci,
+ rt73/rt73usb, rt2860sta, rt2870sta/rt2870, rt3070sta or rt3090sta drivers.
+ .
+ Contents:
+  * Ralink RT2561 (RT2501/RT5201 chipset) firmware, version 1.2 (rt2561.bin)
+  * Ralink RT2561S (RT2501 Turbo/RT5201 Turbo chipset) firmware, version 1.2 (rt2561s.bin)
+  * Ralink RT2661 (RT2600/RT5600 chipset) firmware, version 1.2 (rt2661.bin)
+  * Ralink RT2760/RT2790/RT2860/RT2890/RT3090 (RT2700P[D]/RT2700E[D]/RT2800P[D]/RT2800E[D]/RT3000E[D] chipset) firmware, version 34 (rt2860.bin, rt3090.bin)
+  * Ralink RT2870/RT3070/RT3071/RT3072 (RT2800U[D] chipset) firmware, version 29 (rt2870.bin, rt3070.bin)
+  * Ralink RT3071/RT3072 firmware, version 29 (rt3071.bin)
+  * Ralink RT3290 firmware, version 1 (rt3290.bin)
+  * Ralink RT2571W/RT2671 (RT2501USB/RT5201USB chipset) firmware, version 1.8 (rt73.bin)
+
+Package: firmware-realtek
+Source: firmware-nonfree
+Version: 0.40+steamos4+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 587
+Suggests: initramfs-tools, linux-image
+Multi-Arch: foreign
+Homepage: http://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-realtek_0.40+steamos4+bsos1_all.deb
+Size: 264942
+SHA256: 842337d284ab08349147815f51bb55db59e09f07205bc224872891c8a36488a8
+SHA1: b295704ae3ff4eb1db28c5669e986e87bb85f218
+MD5sum: cdb15a00416268575bcb3ac87469bf09
+Description: Binary firmware for Realtek wired and wireless network adapters
+ This package contains the binary firmware for some Ethernet adapters with
+ the RTL8111/RTL8168 chips supported by the r8169 driver; and wireless
+ network cards with the RTL8188, RTL8192, RTL8712 and RTL8723 chips
+ supported by the r8192_pci, r8192s_usb, r8712u, rtl8192ce, rtl8192cu,
+ rtl8192de, rtl8192se and rtl8723ae drivers.
+ .
+ Contents:
+  * Realtek RTL8192E boot code (RTL8192E/boot.img)
+  * Realtek RTL8192E init data (RTL8192E/data.img)
+  * Realtek RTL8192E main code (RTL8192E/main.img)
+  * Realtek RTL8192SU firmware, version 902B (RTL8192SU/rtl8192sfw.bin)
+  * Realtek RTL8105E-1 firmware (rtl_nic/rtl8105e-1.fw)
+  * Realtek RTL8106E-1 firmware, version 0.0.1 (rtl_nic/rtl8106e-1.fw)
+  * Realtek RTL8106E-2 firmware, version 0.0.1 (rtl_nic/rtl8106e-2.fw)
+  * Realtek RTL8111D-1/RTL8168D-1 firmware (rtl_nic/rtl8168d-1.fw)
+  * Realtek RTL8111D-2/RTL8168D-2 firmware (rtl_nic/rtl8168d-2.fw)
+  * Realtek RTL8168E-1 firmware (rtl_nic/rtl8168e-1.fw)
+  * Realtek RTL8168E-2 firmware (rtl_nic/rtl8168e-2.fw)
+  * Realtek RTL8168E-3 firmware, version 0.0.4 (rtl_nic/rtl8168e-3.fw)
+  * Realtek RTL8168F-1 firmware, version 0.0.5 (rtl_nic/rtl8168f-1.fw)
+  * Realtek RTL8168F-2 firmware, version 0.0.4 (rtl_nic/rtl8168f-2.fw)
+  * Realtek RTL8168G-1 firmware, version 0.0.3 (rtl_nic/rtl8168g-1.fw)
+  * Realtek RTL8168G-2 firmware, version 0.0.1 (rtl_nic/rtl8168g-2.fw)
+  * Realtek RTL8168G-3 firmware, version 0.0.1 (rtl_nic/rtl8168g-3.fw)
+  * Realtek RTL8402-1 firmware, version 0.0.1 (rtl_nic/rtl8402-1.fw)
+  * Realtek RTL8411-1 firmware, version 0.0.3 (rtl_nic/rtl8411-1.fw)
+  * Realtek RTL8411-2 firmware, version 0.0.1 (rtl_nic/rtl8411-2.fw)
+  * Realtek RTL8188EE firmware (rtlwifi/rtl8188efw.bin)
+  * Realtek RTL8192CE/RTL8188CE firmware, version 4.816.2011 (rtlwifi/rtl8192cfw.bin)
+  * Realtek RTL8192CE/RTL8188CE B-cut firmware, version 4.816.2011 (rtlwifi/rtl8192cfwU_B.bin)
+  * Realtek RTL8188CE A-cut firmware, version 4.816.2011 (rtlwifi/rtl8192cfwU.bin)
+  * Realtek RTL8192CU/RTL8188CU firmware (rtlwifi/rtl8192cufw.bin)
+  * Realtek RTL8192DE firmware, version 4.816.2011 (rtlwifi/rtl8192defw.bin)
+  * Realtek RTL8192SE/RTL8191SE firmware, version 4.816.2011 (rtlwifi/rtl8192sefw.bin)
+  * Realtek RTL8192SU/RTL8712U firmware (rtlwifi/rtl8712u.bin)
+  * Realtek RTL8723AE rev B firmware (rtlwifi/rtl8723fw_B.bin)
+  * Realtek RTL8723AE rev A firmware (rtlwifi/rtl8723fw.bin)
+  * Realtek RTL8821AE firmware (rtlwifi/rtl8821aefw.bin)
+  * Realtek RTL8821AE WoWLAN firmware (rtlwifi/rtl8821aefw_wowlan.bin)
+
+Package: libcuda1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 13019
+Pre-Depends: multiarch-support
+Depends: nvidia-support, libc6 (>= 2.3.6-6~)
+Recommends: nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35, nvidia-smi
+Suggests: nvidia-cuda-mps, nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Conflicts: libcuda1-ia32, nvidia-cuda-proxy
+Replaces: libcuda1-ia32
+Provides: libcuda-5.0-1, libcuda-5.0-1-i386, libcuda-5.5-1, libcuda-5.5-1-i386, libcuda-6.0-1, libcuda-6.0-1-i386, libcuda-6.5-1, libcuda-6.5-1-i386
+Multi-Arch: same
+Homepage: http://www.nvidia.com/CUDA
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libcuda1_346.35-1+bsos1_i386.deb
+Size: 5246978
+SHA256: 9c40b0f493305ef0c746218c2471025585be155b212db92d9a6bac99f760705f
+SHA1: 3f571d8d5ebd94654005400f7af1453fbe813dcd
+MD5sum: 59f0307280ad7450df8a4409786a6646
+Description: NVIDIA CUDA Driver Library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ This package contains the CUDA Driver API library for low-level CUDA
+ programming.
+ .
+ Supported NVIDIA devices include GPUs starting from GeForce 8 and Quadro FX
+ series, as well as the Tesla computing processors.
+ .
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-346.35.
+
+Package: libcuda1-i386
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 170
+Depends: libcuda1
+Multi-Arch: foreign
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libcuda1-i386_346.35-1+bsos1_i386.deb
+Size: 135074
+SHA256: 5173971e73e6da98d71f141a566e3248c2af4a0d205551ba71301425c09bb7e9
+SHA1: ff6292d09b4f6b615da6b4f12fc482b993fcf033
+MD5sum: 688e6b2fa49990391637845e5b7a46a1
+Description: NVIDIA CUDA 32-bit runtime library
+ This metapackage helps the automatic installation of the 32-bit NVIDIA CUDA
+ library when installing libcuda1 on amd64 with foreign
+ architecture i386 enabled.
+
+Package: libegl1-nvidia
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 785
+Pre-Depends: multiarch-support
+Depends: libnvidia-eglcore (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libegl1-nvidia_346.35-1+bsos1_i386.deb
+Size: 292948
+SHA256: e53bc1b1f1cc188925e15e1974a31ad60a58e9681db24594848f69aef87bdb4b
+SHA1: a8d1ec892727037746d6c17c0612770f56af6c96
+MD5sum: 99a3f2472b428738149b7ba5c99fb4b2
+Description: NVIDIA binary EGL libraries
+ This package contains the EGL native platform graphics interface library.
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES and OpenVG.
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: libfglrx
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 50157
+Pre-Depends: debconf (>= 0.5) | debconf-2.0, pciutils, multiarch-support
+Depends: libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.1.1), libx11-6, libxext6
+Recommends: libfglrx-amdxvba1 (= 1:14.9+ga14.201-2+bsos1)
+Conflicts: libfglrx-ia32, libfglrx-virtual
+Replaces: libfglrx-ia32, libfglrx-virtual
+Provides: libfglrx-virtual
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/libs
+Filename: pool/non-free/f/fglrx-driver/libfglrx_14.9+ga14.201-2+bsos1_i386.deb
+Size: 14953546
+SHA256: 0a97ab21964bd73d3e5d26483b1a25b1bb0d2dfe99f6792093a5c33523b2d816
+SHA1: 6a1ff0529616354a467bde10e237b3154c7bf2be
+MD5sum: e913508ef8e41e2ba657796c6d9814e6
+Description: non-free ATI/AMD RadeonHD display driver (runtime libraries)
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ This package contains the runtime libraries.
+ The proprietary libGL library is shipped in the
+ libgl1-fglrx-glx package.
+
+Package: libfglrx-amdxvba1
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 10246
+Pre-Depends: multiarch-support
+Depends: libgl1-fglrx-glx (= 1:14.9+ga14.201-2+bsos1), libc6 (>= 2.2), libgl1-mesa-glx | libgl1
+Conflicts: libxvbaw1
+Replaces: libxvbaw1
+Provides: libxvbaw1
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/libs
+Filename: pool/non-free/f/fglrx-driver/libfglrx-amdxvba1_14.9+ga14.201-2+bsos1_i386.deb
+Size: 4875068
+SHA256: e6fd3dde5f6f5e41593e4b772223981bcae8b404fa7c82bfb0882602945fe13f
+SHA1: 7dfdd7146dc72f0d63066c1833476294ec3322df
+MD5sum: 7541e212b106d1a5191b0ebae9e86a87
+Description: AMD XvBA (X-Video Bitstream Acceleration) runtime libraries
+ X-Video Bitstream Acceleration (XvBA), designed by AMD for its (ATI) Radeon GPU
+ and Fusion APU, is an arbitrary extension of the X video extension (Xv) for the
+ X Window System on Linux operating-systems. XvBA API allows video programs to
+ offload portions of the video decoding process to the GPU video-hardware.
+ Currently, the portions designed to be offloaded by XvBA onto the GPU are
+ motion compensation (MC) and inverse discrete cosine transform (IDCT), and
+ variable-length decoding (VLD) for MPEG-2, MPEG-4 AVC (H.264) and VC-1 encoded
+ video.
+ This package contains the runtime libraries.
+
+Package: libgl1-fglrx-glx
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 666
+Pre-Depends: multiarch-support
+Depends: libfglrx (= 1:14.9+ga14.201-2+bsos1), glx-alternative-fglrx, libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), libxext6
+Conflicts: fglrx-glx, fglrx-glx-ia32, libgl1-fglrx-glx-virtual
+Breaks: fglrx-driver (<< 1:14.9+ga14.201-2+bsos1), ia32-libs (<< 1:0)
+Replaces: fglrx-glx, fglrx-glx-ia32, libgl1-fglrx-glx-virtual
+Provides: libgl1-fglrx-glx-virtual
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/libs
+Filename: pool/non-free/f/fglrx-driver/libgl1-fglrx-glx_14.9+ga14.201-2+bsos1_i386.deb
+Size: 222824
+SHA256: e556ecdf81bbd9ba3880b9476e8367a714fed47ccb8405cf03fc8eca2cad579c
+SHA1: 0bec09c5dea1385072f136e6c648751e43d45381
+MD5sum: 855fdcf7eaed8aed20de479327b58958
+Description: proprietary libGL for the non-free ATI/AMD RadeonHD display driver
+ FGLRX / AMD Catalyst is the non-free proprietary display driver for the
+ ATI/AMD RadeonHD and FireGL graphics cards. As an alternative, you may try
+ the newest free driver xserver-xorg-video-radeon.
+ This driver release supports the following graphics adapter families:
+ AMD Radeon R9 Series, AMD Radeon R7 Series, AMD Radeon HD 8000,
+ AMD Radeon HD 7000, AMD Radeon HD 6000, and AMD Radeon HD 5000.
+ .
+ For older models try the fglrx-legacy-driver package.
+ .
+ This package provides the proprietary libGL shipped by ATI/AMD.
+
+Package: libgl1-fglrx-glx-i386
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 87
+Depends: libgl1-fglrx-glx
+Multi-Arch: foreign
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/x11
+Filename: pool/non-free/f/fglrx-driver/libgl1-fglrx-glx-i386_14.9+ga14.201-2+bsos1_i386.deb
+Size: 38466
+SHA256: 0efc7e8e360e52460b59c15ef6cebd0f4bc49d0bcf036b9205efa17f5c90e533
+SHA1: f8404d6207d12046a49b23375d2726346a1da946
+MD5sum: 5cd0e6859e75c2e8bed8ea100a3eadb6
+Description: ATI/AMD binary OpenGL 32-bit libraries
+ This metapackage helps the automatic installation of the 32-bit ATI/AMD
+ OpenGL libraries when installing libgl1-fglrx-glx
+ on amd64 with foreign architecture i386 enabled.
+
+Package: libgl1-nvidia-glx
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 41087
+Pre-Depends: debconf (>= 0.5) | debconf-2.0, pciutils, nvidia-installer-cleanup, multiarch-support
+Depends: nvidia-alternative, nvidia-installer-cleanup (>= 20130816), nvidia-support, libc6 (>= 2.1.3), libx11-6, libxext6
+Recommends: nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35
+Suggests: nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Conflicts: libgl1-nvidia-glx-ia32, libgl1-nvidia-glx-ia32-any, nvidia-glx-ia32
+Breaks: ia32-libs (<< 1:0)
+Replaces: libgl1-nvidia-glx-ia32, nvidia-glx-ia32
+Provides: libgl1-nvidia-glx-any
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgl1-nvidia-glx_346.35-1+bsos1_i386.deb
+Size: 10732354
+SHA256: 0f6f1501483d443cab2ae06bd09687cd4ca472a94ed5e52a933ffe842b5f375e
+SHA1: 6854191a4c7c73a09234d08dfe6ed4938f7586d8
+MD5sum: 31bd65e9084e31d6921506be833da491
+Description: NVIDIA binary OpenGL libraries
+ These binary libraries provide optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server.
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: libgl1-nvidia-glx-i386
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 170
+Depends: libgl1-nvidia-glx
+Multi-Arch: foreign
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgl1-nvidia-glx-i386_346.35-1+bsos1_i386.deb
+Size: 135086
+SHA256: 3af79d4adcfc3041cd04ca3ba06f706dfd8b2c3678610b4dcbe6dcec60fb07f4
+SHA1: 11ce78224b9378309f090ba94dea367a91696667
+MD5sum: 3c268baacca39363ebfd9e589184cb78
+Description: NVIDIA binary OpenGL 32-bit libraries
+ This metapackage helps the automatic installation of the 32-bit NVIDIA
+ OpenGL libraries when installing libgl1-nvidia-glx
+ on amd64 with foreign architecture i386 enabled.
+
+Package: libgles1-nvidia
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 241
+Pre-Depends: multiarch-support
+Depends: libnvidia-eglcore (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles1-nvidia_346.35-1+bsos1_i386.deb
+Size: 154604
+SHA256: 5f1ffafe17c9fa3fadf4c12c339ed48e656ea362824b37f3bada77f4b62baa90
+SHA1: af3bb191d0da441b26d21024dbe565be4004fc62
+MD5sum: 8261957745fcac9613438183c5c5fa03
+Description: NVIDIA binary OpenGL|ES 1.x libraries
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ OpenGL|ES 1.x provides an API for fixed-function hardware.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: libgles2-nvidia
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 271
+Pre-Depends: multiarch-support
+Depends: libnvidia-eglcore (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles2-nvidia_346.35-1+bsos1_i386.deb
+Size: 162000
+SHA256: 06aca96f2195216b6f215eb2b010d2c43f9c063655bf3908b6460788b5be1d6a
+SHA1: aace8f16a4524aa962977dd4b37f773c7d497d4d
+MD5sum: e2f6bb1a43f03a22c9bd4dfa814f8e16
+Description: NVIDIA binary OpenGL|ES 2.x libraries
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ OpenGL|ES 2.x provides an API for programmable hardware including vertex
+ and fragment shaders.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: libnvcuvid1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1864
+Pre-Depends: multiarch-support
+Depends: libcuda1 (= 346.35-1+bsos1), libc6 (>= 2.1.3)
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvcuvid1_346.35-1+bsos1_i386.deb
+Size: 793770
+SHA256: 815a2021f6732f8e27a77d2bfb4b3b7156e62f4d6e862aa34eaf783c345e8ca9
+SHA1: 31b66d9e7f9f731d74bf308d60f21fe5679894d1
+MD5sum: 9f6f6a8486ed5d4482573d44425787d8
+Description: NVIDIA CUDA Video Decoder runtime library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ The NVIDIA CUDA Video Decoder (NVCUVID) library provides an interface to
+ hardware video decoding capabilities on NVIDIA GPUs with CUDA.
+ .
+ This package contains the nvcuvid runtime library.
+
+Package: libnvidia-compiler
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 33509
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~)
+Conflicts: libnvidia-compiler-ia32
+Replaces: libnvidia-compiler-ia32
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-compiler_346.35-1+bsos1_i386.deb
+Size: 13636290
+SHA256: 9f7ab761f77164ca1b7798c096bbc474137783afb361255668a7de905113b290
+SHA1: 7d27aa5ccd4d7ea1fc9c68cce5db41c30359d3b8
+MD5sum: e5eaf4de41eaaac573636249b7deefa7
+Description: NVIDIA runtime compiler library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ This package contains the runtime compiler library.
+
+Package: libnvidia-eglcore
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 36864
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~), libx11-6, libxext6
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-eglcore_346.35-1+bsos1_i386.deb
+Size: 9956008
+SHA256: b79238ea10ed9ff87e9e7d3e1e0b065ca32ea9fdd3eb704aef3cb30f0d399c13
+SHA1: 99a554bd026f6b66f8d3dfe6c94223158de51b77
+MD5sum: 3e6f14a9ff198e1fe4e9a371ff7b3d2a
+Description: NVIDIA binary EGL core libraries
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES and OpenVG.
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ .
+ This package contains the private core libraries used by the NVIDIA
+ implementation of EGL and OpenGL|ES.
+
+Package: libnvidia-encode1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 344
+Pre-Depends: multiarch-support
+Depends: libcuda1 (= 346.35-1+bsos1), libc6 (>= 2.1.3), libnvcuvid1 (>= 260)
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-encode1_346.35-1+bsos1_i386.deb
+Size: 191494
+SHA256: ee53326ae97cc232e9e37a8f8a9e74f1df8d0691df75ad520fce7f4445e702bb
+SHA1: 36b94c4b636748afd58606f2719cf6e01899dbfb
+MD5sum: 0dc59ff09508b34c35b591893ae045df
+Description: NVENC Video Encoding runtime library
+ The NVENC Video Encoding library provides an interface to video encoder
+ hardware on supported NVIDIA GPUs.
+ .
+ This package contains the nvidia-encode runtime library.
+
+Package: libnvidia-fbc1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 270
+Pre-Depends: multiarch-support
+Depends: libcuda1 (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~), libgl1-mesa-glx | libgl1, libx11-6, libxext6
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-fbc1_346.35-1+bsos1_i386.deb
+Size: 163566
+SHA256: adc26752a8eec66917afb6981b0c2280bd78ebfc036d25a0bd38e7e3587aa3a7
+SHA1: c6af6f91f24be6504c2a465065b0d0c416e7c282
+MD5sum: 762465b785ef1870ffa252b478a85c6a
+Description: NVIDIA OpenGL-based Framebuffer Capture runtime library
+ The NVIDIA OpenGL-based Framebuffer Capture (NvFBCOpenGL) library provides
+ a high performance, low latency interface to capture and optionally encode an
+ OpenGL framebuffer. NvFBCOpenGL is a private API that is only available to
+ approved partners for use in remote graphics scenarios.
+ .
+ This package contains the NvFBCOpenGL runtime library.
+
+Package: libnvidia-ifr1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 357
+Pre-Depends: multiarch-support
+Depends: libcuda1 (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~), libgl1-mesa-glx | libgl1, libx11-6
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-ifr1_346.35-1+bsos1_i386.deb
+Size: 196302
+SHA256: 68485916a6f08f9bcf4f81954842f9ddc9150e4f872183fb637b1cdbb132c1e8
+SHA1: a79bb5fb5d159f8f7f5b0a0fb6ed83d84ca64b2d
+MD5sum: 436c753cac71a25b6d079fb3bdfe141b
+Description: NVIDIA OpenGL-based Inband Frame Readback runtime library
+ The NVIDIA OpenGL-based Inband Frame Readback (NvIFROpenGL) library provides
+ a high performance, low latency interface to capture and optionally encode an
+ OpenGL framebuffer. NvIFROpenGL is a private API that is only available to
+ approved partners for use in remote graphics scenarios.
+ .
+ This package contains the NvIFROpenGL runtime library.
+
+Package: libnvidia-ml1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1107
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~)
+Breaks: nvidia-smi (<< 346.35)
+Multi-Arch: same
+Homepage: http://developer.nvidia.com/nvidia-management-library-NVML
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-ml1_346.35-1+bsos1_i386.deb
+Size: 466600
+SHA256: 0e306909c4e119a0b678f7d4a0c68a7ebfd4db66ffdc2ac0ce1ec63b7616bf59
+SHA1: 844c9026c0027013b10f18182f9e4db11a7ff50a
+MD5sum: d69b086027895cb5f70fae7897013d08
+Description: NVIDIA Management Library (NVML) runtime library
+ The NVIDIA Management Library (NVML) provides a monitoring and management API.
+ It provides a direct access to the queries and commands exposed via nvidia-smi.
+ .
+ This package contains the nvidia-ml runtime library.
+
+Package: libxvbaw-dev
+Source: fglrx-driver
+Version: 1:14.9+ga14.201-2+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 124
+Depends: libfglrx-amdxvba1 (= 1:14.9+ga14.201-2+bsos1)
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/libdevel
+Filename: pool/non-free/f/fglrx-driver/libxvbaw-dev_14.9+ga14.201-2+bsos1_i386.deb
+Size: 45262
+SHA256: ea8ac578233455d6c1825886198525cc79ea16f176749bcda75cd26e5a33ebda
+SHA1: d5e722ea64aba516ef309f5aa119fd6b59cae5e0
+MD5sum: 782e1fff522a97b84c673b36524d27da
+Description: AMD XvBA (X-Video Bitstream Acceleration) development files
+ X-Video Bitstream Acceleration (XvBA), designed by AMD for its (ATI) Radeon GPU
+ and Fusion APU, is an arbitrary extension of the X video extension (Xv) for the
+ X Window System on Linux operating-systems. XvBA API allows video programs to
+ offload portions of the video decoding process to the GPU video-hardware.
+ Currently, the portions designed to be offloaded by XvBA onto the GPU are
+ motion compensation (MC) and inverse discrete cosine transform (IDCT), and
+ variable-length decoding (VLD) for MPEG-2, MPEG-4 AVC (H.264) and VC-1 encoded
+ video.
+ This package contains the development files.
+
+Package: nvidia-alternative
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 226
+Depends: glx-alternative-nvidia (>= 0.4), nvidia-modprobe
+Conflicts: libgl1-nvidia-alternatives, libgl1-nvidia-alternatives-ia32, libglx-nvidia-alternatives
+Breaks: libcuda1 (<< 340.46-2~), libnvcuvid1 (<< 340.46-2~), libnvidia-encode1 (<< 340.46-2~), libnvidia-fbc1 (<< 340.46-2~), libnvidia-ifr1 (<< 340.46-2~), libnvidia-ml1 (<< 340.46-2~), nvidia-driver (<< 343.22-2~), nvidia-opencl-icd (<< 340.46-2~), nvidia-settings (<< 319.49), nvidia-settings-legacy-173xx (<< 173.14.37), nvidia-smi (<< 340.46-2~), nvidia-vdpau-driver (<< 340.46-2~)
+Provides: nvidia-alternative--kmod-alias
+Multi-Arch: foreign
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-alternative_346.35-1+bsos1_i386.deb
+Size: 137054
+SHA256: eeccc31142ceca4ee88717343feb0644e0af1ebd9192793a1b14f2293cc16fba
+SHA1: f680a4634a57897c8835f7cb027afb51fa2449bd
+MD5sum: a9abf93d0b088385f6e1d894ccd89775
+Description: allows the selection of NVIDIA as GLX provider
+ In setups with several NVIDIA driver versions installed (e.g. current and
+ legacy) this metapackage registers an alternative to allow easy switching
+ between the different versions.
+ Use 'update-alternatives --config nvidia' to select a version.
+ .
+ This package does not depend on the corresponding NVIDIA libraries.
+ In order to install the NVIDIA driver and libraries, install the
+ nvidia-driver package instead.
+
+Package: nvidia-cuda-mps
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 297
+Depends: libc6 (>= 2.3.6-6~)
+Conflicts: nvidia-cuda-proxy
+Replaces: nvidia-cuda-proxy
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/utils
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-cuda-mps_346.35-1+bsos1_i386.deb
+Size: 177040
+SHA256: f3755cd3a086aad22c2813a7500bc05f570f41a88109a1902e3cde3b72192b9a
+SHA1: e9cb584a3b2280939d5071b090c810c2508adbfa
+MD5sum: 97f65c1233a253e1346d329aaa2cc9a5
+Description: NVIDIA CUDA Multi Process Service (MPS)
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ CUDA MPS is a feature that allows multiple CUDA processes to share a single
+ GPU context. CUDA MPS should be transparent to CUDA programs.
+ .
+ CUDA MPS requires a device that supports Unified Virtual Address (UVA) and
+ has compute capability SM 3.5 or higher.
+ Pre-CUDA 4.0 APIs are not supported under CUDA MPS.
+
+Package: nvidia-detect
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 204
+Depends: pciutils
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/x11
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-detect_346.35-1+bsos1_i386.deb
+Size: 140702
+SHA256: accdbf7ce81bfe2dc83db930e459e88e7d942a15c8e93b36d421749226141d60
+SHA1: 9c4102fa1f20802c0f3ebda6a69f59050494b212
+MD5sum: 564a2d73c98be93be5745d1a5e6654f2
+Description: NVIDIA GPU detection utility
+ The 'nvidia-detect' script in this package checks for an NVIDIA GPU in the
+ system and recommends one of the non-free accelerated driver meta-packages
+ (nvidia-driver, nvidia-legacy-173xx-driver or nvidia-legacy-96xx-driver) for
+ installation.
+
+Package: nvidia-driver
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1048
+Pre-Depends: nvidia-installer-cleanup
+Depends: libgl1-nvidia-glx (= 346.35-1+bsos1), libegl1-nvidia (= 346.35-1+bsos1), nvidia-driver-bin (= 346.35-1+bsos1), xserver-xorg-video-nvidia (= 346.35-1+bsos1), nvidia-vdpau-driver (= 346.35-1+bsos1), nvidia-alternative (= 346.35-1+bsos1), nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35, nvidia-support
+Recommends: nvidia-settings (>= 346), libgles1-nvidia (= 346.35-1+bsos1), libgles2-nvidia (= 346.35-1+bsos1)
+Suggests: nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Breaks: nvidia-glx (<< 319)
+Replaces: nvidia-glx (<< 319)
+Provides: nvidia-glx-any
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/x11
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-driver_346.35-1+bsos1_i386.deb
+Size: 460594
+SHA256: 240161c49a6143f9374bddcc403781fb054c363e6f4d7f82eebffae603c28b59
+SHA1: 1b3a8dc660134c444019187e49b2c0738aea8c75
+MD5sum: e1f66ad3be5d5e4c0c14798614325eea
+Description: NVIDIA metapackage
+ This metapackage depends on the NVIDIA binary driver and libraries
+ that provide optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server.
+ AGP, PCIe, SLI, TV-out and flat panel displays are also supported.
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-346.35.
+ .
+ This version only supports GeForce, Quadro, NVS, GRID ... GPUs based on the
+ Fermi, Kepler, Maxwell, or newer architectures.  Look at the legacy packages
+ for older cards.
+ .
+ GeForce 900 Series: GTX 980, GTX 970, GTX 960
+ GeForce 900M Series (Notebooks): GTX 980M, GTX 970M
+ GeForce 800M Series (Notebooks):
+    GTX 880M, GTX 870M, GTX 860M, GTX 850M, 840M, 830M, 820M, 810M
+ GeForce 700 Series:
+   GTX TITAN Z, GTX TITAN Black, GTX TITAN, GTX 780 Ti, GTX 780,
+   GTX 770, GTX 760, GTX 760 Ti (OEM), GTX 750 Ti, GTX 750, GTX 745,
+   GT 740, GT 730, GT 720, GT 710, GT 705
+ GeForce 700M Series (Notebooks):
+   GTX 780M, GTX 770M, GTX 765M, GTX 760M, GT 755M, GT 750M, GT 745M,
+   GT 740M, GT 735M, GT 730M, GT 720M, 710M
+ GeForce 600 Series:
+   GTX 690, GTX 680, GTX 670, GTX 660 Ti, GTX 660, GTX 650 Ti BOOST,
+   GTX 650 Ti, GTX 650, GTX 645, GT 645, GT 640, GT 630, GT 620,
+   GT 610, 605
+ GeForce 600M Series (Notebooks):
+   GTX 680MX, GTX 680M, GTX 675MX, GTX 675M, GTX 670MX, GTX 670M,
+   GTX 660M, GT 650M, GT 645M, GT 640M, GT 640M LE, GT 635M, GT 630M,
+   GT 625M, GT 620M, 610M
+ GeForce 500 Series:
+   GTX 590, GTX 580, GTX 570, GTX 560 Ti, GTX 560 SE, GTX 560, GTX 555,
+   GTX 550 Ti, GT 545, GT 530, GT 520, 510
+ GeForce 500M Series (Notebooks):
+   GTX 580M, GTX 570M, GTX 560M, GT 555M, GT 550M, GT 540M, GT 525M, GT 520M
+ GeForce 400 Series:
+   GTX 480, GTX 470, GTX 465, GTX 460 SE v2, GTX 460 SE, GTX 460,
+   GTS 450, GT 440, GT 430, GT 420
+ GeForce 400M Series (Notebooks):
+   GTX 485M, GTX 480M, GTX 470M, GTX 460M, GT 445M, GT 435M, GT 425M,
+   GT 420M, GT 415M, 410M, 405M
+ Quadro Series:
+   K6000, K5200, K5000, K4000, K4200, K2200, K2000, K2000D, K620, K600,
+   K420, 6000, 5000, 4000, 2000, 2000D, 600, 410
+ Quadro Series (Notebooks):
+   K5100M, K5000M, K4100M, K4000M, K3100M, K2100M, K3000M, K2000M,
+   K1100M, K1000M, K610M, K510M, K500M, 5010M, 5000M, 4000M, 3000M,
+   2000M, 1000M
+ Quadro NVS Series: NVS 510, NVS 315, NVS 310
+ Quadro NVS Series (Notebooks): NVS 5400M, NVS 5200M, NVS 4200M
+ Quadro Plex Series: Plex 7000
+ Quadro Sync Series: Sync, G-Sync II
+ Quadro SDI: Quadro SDI
+ GRID Series: K2, K520, K1, K340
+ NVS Series: 510, 315, 310
+ NVS Series (Notebooks): 5400M, 5200M, 4200M
+ .
+ See /usr/share/doc/nvidia-driver/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: nvidia-driver-bin
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 406
+Depends: nvidia-alternative, libc6 (>= 2.1), libnvidia-ml1 (>= 319)
+Recommends: nvidia-driver
+Breaks: nvidia-driver (<< 343.22-2~)
+Replaces: nvidia-driver (<< 343.22-2~)
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/x11
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-driver-bin_346.35-1+bsos1_i386.deb
+Size: 230802
+SHA256: 4ef4d391e241e9858c153aa570354e4f3ca1c34ad086605e721b0f587fb1bd17
+SHA1: a190e65277c9a5333b9450bfe19b0f80fe087c99
+MD5sum: 981abcda3fd5df65f86bc042a3934586
+Description: NVIDIA driver support binaries
+ The NVIDIA binary driver provides optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server.
+ AGP, PCIe, SLI, TV-out and flat panel displays are also supported.
+ This package contains supporting binaries for the driver.
+
+Package: nvidia-glx
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 171
+Depends: nvidia-driver
+Homepage: http://www.nvidia.com
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-glx_346.35-1+bsos1_i386.deb
+Size: 136308
+SHA256: 798b0e6f2fd9a9cf380446a7c0b1ee28a6da56ad0c825b8c36dd87ed33c7810e
+SHA1: 70657b23eafd76dd6290e35eb85765fb7aa28e86
+MD5sum: 0559a4b921b4b28fc78761923eca111c
+Description: transition to nvidia-driver
+ This is a dummy transitional package to aid switching to
+ nvidia-driver.
+
+Package: nvidia-kernel-dkms
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 20761
+Pre-Depends: nvidia-installer-cleanup
+Depends: dkms (>= 2.1.0.0), nvidia-kernel-common (>= 20110213), nvidia-alternative--kmod-alias
+Recommends: nvidia-driver (>= 346.35)
+Provides: nvidia-kernel-346.35
+Multi-Arch: foreign
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-kernel-dkms_346.35-1+bsos1_i386.deb
+Size: 8943482
+SHA256: abd24a7c557a9214bb9938488f1cb4e21c4af360726515697493e43618c3a21a
+SHA1: 1b990fb52d6cb6ccfd23a46559f5846c08a40fa0
+MD5sum: 6d45bbc51911fdbd17c128c4be37db18
+Description: NVIDIA binary kernel module DKMS source
+ This package builds the NVIDIA Xorg binary kernel module needed by
+ nvidia-driver, using DKMS.
+ Provided that you have the kernel header packages installed, the kernel
+ module will be built for your running kernel and automatically rebuilt for
+ any new kernel headers that are installed.
+ The NVIDIA binary drivers provide optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server for graphics cards
+ using NVIDIA chip sets.  AGP, PCIe, SLI, TV-out and flat panel displays
+ are also supported.
+ .
+ This version only supports GeForce, Quadro, NVS, GRID ... GPUs based on the
+ Fermi, Kepler, Maxwell, or newer architectures.  Look at the legacy packages
+ for older cards.
+ .
+ GeForce 900 Series: GTX 980, GTX 970, GTX 960
+ GeForce 900M Series (Notebooks): GTX 980M, GTX 970M
+ GeForce 800M Series (Notebooks):
+    GTX 880M, GTX 870M, GTX 860M, GTX 850M, 840M, 830M, 820M, 810M
+ GeForce 700 Series:
+   GTX TITAN Z, GTX TITAN Black, GTX TITAN, GTX 780 Ti, GTX 780,
+   GTX 770, GTX 760, GTX 760 Ti (OEM), GTX 750 Ti, GTX 750, GTX 745,
+   GT 740, GT 730, GT 720, GT 710, GT 705
+ GeForce 700M Series (Notebooks):
+   GTX 780M, GTX 770M, GTX 765M, GTX 760M, GT 755M, GT 750M, GT 745M,
+   GT 740M, GT 735M, GT 730M, GT 720M, 710M
+ GeForce 600 Series:
+   GTX 690, GTX 680, GTX 670, GTX 660 Ti, GTX 660, GTX 650 Ti BOOST,
+   GTX 650 Ti, GTX 650, GTX 645, GT 645, GT 640, GT 630, GT 620,
+   GT 610, 605
+ GeForce 600M Series (Notebooks):
+   GTX 680MX, GTX 680M, GTX 675MX, GTX 675M, GTX 670MX, GTX 670M,
+   GTX 660M, GT 650M, GT 645M, GT 640M, GT 640M LE, GT 635M, GT 630M,
+   GT 625M, GT 620M, 610M
+ GeForce 500 Series:
+   GTX 590, GTX 580, GTX 570, GTX 560 Ti, GTX 560 SE, GTX 560, GTX 555,
+   GTX 550 Ti, GT 545, GT 530, GT 520, 510
+ GeForce 500M Series (Notebooks):
+   GTX 580M, GTX 570M, GTX 560M, GT 555M, GT 550M, GT 540M, GT 525M, GT 520M
+ GeForce 400 Series:
+   GTX 480, GTX 470, GTX 465, GTX 460 SE v2, GTX 460 SE, GTX 460,
+   GTS 450, GT 440, GT 430, GT 420
+ GeForce 400M Series (Notebooks):
+   GTX 485M, GTX 480M, GTX 470M, GTX 460M, GT 445M, GT 435M, GT 425M,
+   GT 420M, GT 415M, 410M, 405M
+ Quadro Series:
+   K6000, K5200, K5000, K4000, K4200, K2200, K2000, K2000D, K620, K600,
+   K420, 6000, 5000, 4000, 2000, 2000D, 600, 410
+ Quadro Series (Notebooks):
+   K5100M, K5000M, K4100M, K4000M, K3100M, K2100M, K3000M, K2000M,
+   K1100M, K1000M, K610M, K510M, K500M, 5010M, 5000M, 4000M, 3000M,
+   2000M, 1000M
+ Quadro NVS Series: NVS 510, NVS 315, NVS 310
+ Quadro NVS Series (Notebooks): NVS 5400M, NVS 5200M, NVS 4200M
+ Quadro Plex Series: Plex 7000
+ Quadro Sync Series: Sync, G-Sync II
+ Quadro SDI: Quadro SDI
+ GRID Series: K2, K520, K1, K340
+ NVS Series: 510, 315, 310
+ NVS Series (Notebooks): 5400M, 5200M, 4200M
+ .
+ See /usr/share/doc/nvidia-kernel-dkms/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: nvidia-kernel-source
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 7190
+Depends: debhelper (>= 8), make, quilt, xz-utils
+Recommends: module-assistant | kernel-package, nvidia-kernel-common, nvidia-alternative--kmod-alias
+Suggests: nvidia-driver (>= 346.35)
+Breaks: module-assistant (<< 0.11.6~)
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-kernel-source_346.35-1+bsos1_i386.deb
+Size: 7322488
+SHA256: fd0637644db7734a0138830b99f3a23679e0bcf849aac7eefd3d71c1b320cc43
+SHA1: 7fc4e642598c45a6d9e6e6e9f1d675b9224f86e5
+MD5sum: 3aef174dae87221d7356f00da9613156
+Description: NVIDIA binary kernel module source
+ This package provides the source for the NVIDIA Xorg binary kernel module
+ needed by nvidia-driver in a form suitable
+ for use by module-assistant or kernel-package.
+ The NVIDIA binary drivers provide optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server for graphics cards
+ using NVIDIA chip sets.  AGP, PCIe, SLI, TV-out and flat panel displays
+ are also supported.
+ .
+ PLEASE read /usr/share/doc/nvidia-kernel-source/README.Debian.gz
+ for building information.  If you want the kernel module to be automatically
+ installed via DKMS, install nvidia-kernel-dkms instead.
+ .
+ This version only supports GeForce, Quadro, NVS, GRID ... GPUs based on the
+ Fermi, Kepler, Maxwell, or newer architectures.  Look at the legacy packages
+ for older cards.
+ .
+ GeForce 900 Series: GTX 980, GTX 970, GTX 960
+ GeForce 900M Series (Notebooks): GTX 980M, GTX 970M
+ GeForce 800M Series (Notebooks):
+    GTX 880M, GTX 870M, GTX 860M, GTX 850M, 840M, 830M, 820M, 810M
+ GeForce 700 Series:
+   GTX TITAN Z, GTX TITAN Black, GTX TITAN, GTX 780 Ti, GTX 780,
+   GTX 770, GTX 760, GTX 760 Ti (OEM), GTX 750 Ti, GTX 750, GTX 745,
+   GT 740, GT 730, GT 720, GT 710, GT 705
+ GeForce 700M Series (Notebooks):
+   GTX 780M, GTX 770M, GTX 765M, GTX 760M, GT 755M, GT 750M, GT 745M,
+   GT 740M, GT 735M, GT 730M, GT 720M, 710M
+ GeForce 600 Series:
+   GTX 690, GTX 680, GTX 670, GTX 660 Ti, GTX 660, GTX 650 Ti BOOST,
+   GTX 650 Ti, GTX 650, GTX 645, GT 645, GT 640, GT 630, GT 620,
+   GT 610, 605
+ GeForce 600M Series (Notebooks):
+   GTX 680MX, GTX 680M, GTX 675MX, GTX 675M, GTX 670MX, GTX 670M,
+   GTX 660M, GT 650M, GT 645M, GT 640M, GT 640M LE, GT 635M, GT 630M,
+   GT 625M, GT 620M, 610M
+ GeForce 500 Series:
+   GTX 590, GTX 580, GTX 570, GTX 560 Ti, GTX 560 SE, GTX 560, GTX 555,
+   GTX 550 Ti, GT 545, GT 530, GT 520, 510
+ GeForce 500M Series (Notebooks):
+   GTX 580M, GTX 570M, GTX 560M, GT 555M, GT 550M, GT 540M, GT 525M, GT 520M
+ GeForce 400 Series:
+   GTX 480, GTX 470, GTX 465, GTX 460 SE v2, GTX 460 SE, GTX 460,
+   GTS 450, GT 440, GT 430, GT 420
+ GeForce 400M Series (Notebooks):
+   GTX 485M, GTX 480M, GTX 470M, GTX 460M, GT 445M, GT 435M, GT 425M,
+   GT 420M, GT 415M, 410M, 405M
+ Quadro Series:
+   K6000, K5200, K5000, K4000, K4200, K2200, K2000, K2000D, K620, K600,
+   K420, 6000, 5000, 4000, 2000, 2000D, 600, 410
+ Quadro Series (Notebooks):
+   K5100M, K5000M, K4100M, K4000M, K3100M, K2100M, K3000M, K2000M,
+   K1100M, K1000M, K610M, K510M, K500M, 5010M, 5000M, 4000M, 3000M,
+   2000M, 1000M
+ Quadro NVS Series: NVS 510, NVS 315, NVS 310
+ Quadro NVS Series (Notebooks): NVS 5400M, NVS 5200M, NVS 4200M
+ Quadro Plex Series: Plex 7000
+ Quadro Sync Series: Sync, G-Sync II
+ Quadro SDI: Quadro SDI
+ GRID Series: K2, K520, K1, K340
+ NVS Series: 510, 315, 310
+ NVS Series (Notebooks): 5400M, 5200M, 4200M
+ .
+ See /usr/share/doc/nvidia-kernel-source/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+
+Package: nvidia-libopencl1
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 210
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~)
+Recommends: nvidia-opencl-icd | opencl-icd
+Conflicts: libopencl1, nvidia-libopencl1-ia32
+Breaks: nvidia-opencl-dev (<= 5.0.35-6)
+Replaces: libopencl1, nvidia-libopencl1-ia32
+Provides: libopencl-1.1-1, libopencl1
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-libopencl1_346.35-1+bsos1_i386.deb
+Size: 145178
+SHA256: 0cffc4872cfa14dc37acfe4a27c8936f5da994abf5d57d16d972aaf5f36812f4
+SHA1: 68d87404fd41603c6a002278e53a42c261e6299d
+MD5sum: 3458fb766e142e6fa6b406f0c4370e1f
+Description: NVIDIA OpenCL ICD Loader library
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ The OpenCL installable client driver loader (ICD Loader) acts as a dispatcher
+ between an OpenCL application and one (or more) installable client drivers
+ (ICD) that can be from any vendor. At least one ICD (and the corresponding
+ hardware) is required to run OpenCL applications.
+ .
+ This package contains the ICD Loader library provided by NVIDIA. This library
+ supports OpenCL 1.1 only.
+
+Package: nvidia-opencl-common
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 182
+Recommends: nvidia-opencl-icd
+Multi-Arch: foreign
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-opencl-common_346.35-1+bsos1_i386.deb
+Size: 135368
+SHA256: 21909ec4b78dbe11941c8a2d8382620e5d76628e2cd2e9ff4a0a8c4d9c9f1a1a
+SHA1: 3f705a49536ea8fbdeadd88dff556c60a615efb8
+MD5sum: c64ee028d91720b2d74722e45e1b4cf8
+Description: NVIDIA OpenCL driver
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This package provides the common files for the NVIDIA installable client
+ driver (ICD) for OpenCL.
+
+Package: nvidia-opencl-icd
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 13123
+Pre-Depends: multiarch-support
+Depends: nvidia-alternative (= 346.35-1+bsos1), nvidia-opencl-common, ocl-icd-libopencl1 | nvidia-libopencl1 | libopencl1, libcuda1 (= 346.35-1+bsos1), libnvidia-compiler (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~)
+Enhances: libopencl1
+Conflicts: nvidia-opencl-icd-ia32
+Replaces: nvidia-opencl-icd-ia32
+Provides: opencl-icd
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-opencl-icd_346.35-1+bsos1_i386.deb
+Size: 5301410
+SHA256: 19f9243fa2417d298d33eff9cb7926c6c752a8c94797761fd920f6e5f7d7873c
+SHA1: 2ebcdf0d29fadf23bf4506375bdc5fd519c9e74f
+MD5sum: 732e8d21f0c1607ed8b398c33c16897c
+Description: NVIDIA OpenCL installable client driver (ICD)
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This package provides the NVIDIA installable client driver (ICD) for OpenCL
+ which supports NVIDIA GPUs.
+
+Package: nvidia-smi
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 584
+Depends: libnvidia-ml1 (= 346.35-1+bsos1), libc6 (>= 2.3.6-6~)
+Recommends: nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35
+Suggests: nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/utils
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-smi_346.35-1+bsos1_i386.deb
+Size: 307596
+SHA256: 63ab79c75754f0827ac9012c6f281c073da8ab099415ae52e757be01d389091b
+SHA1: 6893deae4a80c3f061cd23e26c327e84fa5bf72b
+MD5sum: 265ecc0cf5ca0e1582543ec2737a6131
+Description: NVIDIA System Management Interface
+ The NVIDIA Management Library (NVML) provides a monitoring and management API.
+ The application "nvidia-smi" is the NVIDIA System Management Interface (NVSMI)
+ and provides a command line interface to this functionality.
+ .
+ See the output from the --help command line option for supported models and
+ further information.
+
+Package: nvidia-vdpau-driver
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1067
+Pre-Depends: nvidia-installer-cleanup, multiarch-support
+Depends: libvdpau1, nvidia-alternative (= 346.35-1+bsos1), libc6 (>= 2.1), libx11-6, libxext6
+Recommends: nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35
+Suggests: nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Enhances: libvdpau1
+Conflicts: nvidia-vdpau-driver-ia32
+Breaks: libvdpau1 (<< 0.4.1-3)
+Replaces: nvidia-vdpau-driver-ia32
+Provides: vdpau-driver
+Multi-Arch: same
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/video
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-vdpau-driver_346.35-1+bsos1_i386.deb
+Size: 696466
+SHA256: db403401529dd365b868d20042c995af26853589c3720f6e607708e7fa9372a7
+SHA1: 91abd5c17a1dfd31a6477a33108c00fd39fbdbd8
+MD5sum: c05b77aef28bbdb4693cb67f34aa1623
+Description: Video Decode and Presentation API for Unix - NVIDIA driver
+ These libraries provide the Video Decode and Presentation API for Unix.
+ They provide accelerated video playback (incl. H.264) for the supported
+ graphics cards.
+ This package contains the NVIDIA VDPAU driver.
+ .
+ See /usr/share/doc/nvidia-vdpau-driver/README.txt.gz
+ for more information.
+ .
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-346.35.
+
+Package: steam
+Version: 1.0.0.50
+Architecture: i386
+Maintainer: Valve Corporation <linux@steampowered.com>
+Installed-Size: 28
+Depends: steam-launcher (>= 1.0.0.50)
+Homepage: http://www.steampowered.com/
+Priority: extra
+Section: oldlibs
+Filename: pool/non-free/s/steam/steam_1.0.0.50_i386.deb
+Size: 4688
+SHA256: bcca1b37466e9a88d300015500d821a66feda62978aa7f8b904c63db73718e39
+SHA1: 23ffbb6f5afe5ffeef3006d1a93f4bd234b2fab1
+MD5sum: 82f08a7e834a1528587d154db80d1622
+Description: Launcher for the Steam software distribution service
+ This is a transitional package that can be safely removed once steam-launcher is installed.
+
+Package: steam-launcher
+Source: steam
+Version: 1.0.0.50
+Architecture: all
+Maintainer: Valve Corporation <linux@steampowered.com>
+Installed-Size: 2809
+Depends: python, curl, libc6 (>= 2.15), python-apt, xterm | gnome-terminal | konsole, xz-utils, zenity
+Recommends: jockey-common
+Breaks: steam64
+Replaces: steam, steam64
+Multi-Arch: foreign
+Homepage: http://www.steampowered.com/
+Priority: optional
+Section: games
+Filename: pool/non-free/s/steam/steam-launcher_1.0.0.50_all.deb
+Size: 2732210
+SHA256: 50ff7f5e5d54c8789dc48aab248da175470b57c39486ea4c4f99a4181a372ead
+SHA1: 6fce00dfb398ee26e6a440f454d2d6e518f7da55
+MD5sum: 4b21e8bb99e234408311f81457816a04
+Description: Launcher for the Steam software distribution service
+ Steam is a software distribution service with an online store, automated
+ installation, automatic updates, achievements, SteamCloud synchronized
+ savegame and screenshot functionality, and many social features.
+
+Package: xserver-xorg-video-nvidia
+Source: nvidia-graphics-drivers
+Version: 346.35-1+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 16493
+Pre-Depends: nvidia-installer-cleanup
+Depends: libgl1-nvidia-glx (= 346.35-1+bsos1), nvidia-alternative (= 346.35-1+bsos1), nvidia-support (>= 20120630), xorg-video-abi-19 | xorg-video-abi-18 | xorg-video-abi-15 | xorg-video-abi-14 | xorg-video-abi-13 | xorg-video-abi-12 | xorg-video-abi-11 | xorg-video-abi-10 | xorg-video-abi-8 | xorg-video-abi-6.0, xserver-xorg-core (<< 2:1.17.99), libc6 (>= 2.1.3), debconf (>= 0.5) | debconf-2.0
+Recommends: nvidia-driver (>= 346.35), nvidia-vdpau-driver (>= 346.35), nvidia-kernel-dkms (= 346.35-1+bsos1) | nvidia-kernel-346.35, nvidia-settings (>= 346)
+Suggests: nvidia-kernel-dkms (>= 346.35) | nvidia-kernel-source (>= 346.35)
+Provides: xorg-driver-video, xserver-xorg-video-nvidia-any
+Homepage: http://www.nvidia.com
+Priority: optional
+Section: non-free/x11
+Filename: pool/non-free/n/nvidia-graphics-drivers/xserver-xorg-video-nvidia_346.35-1+bsos1_i386.deb
+Size: 6166432
+SHA256: e01f1f2cc8ca18cbd7a792b9f8874f37664bbb3b298a25a35acefdd7e934a3ef
+SHA1: 909398ceacd31e7cd3612beadcc087d3efb25ca3
+MD5sum: cba20dc8fdb267cb32a47949cf0263dc
+Description: NVIDIA binary Xorg driver
+ These binary drivers provide optimized hardware acceleration of
+ OpenGL applications via a direct-rendering X Server.
+ AGP, PCIe, SLI, TV-out and flat panel displays are also supported.
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-346.35.
+ .
+ This version only supports GeForce, Quadro, NVS, GRID ... GPUs based on the
+ Fermi, Kepler, Maxwell, or newer architectures.  Look at the legacy packages
+ for older cards.
+ .
+ GeForce 900 Series: GTX 980, GTX 970, GTX 960
+ GeForce 900M Series (Notebooks): GTX 980M, GTX 970M
+ GeForce 800M Series (Notebooks):
+    GTX 880M, GTX 870M, GTX 860M, GTX 850M, 840M, 830M, 820M, 810M
+ GeForce 700 Series:
+   GTX TITAN Z, GTX TITAN Black, GTX TITAN, GTX 780 Ti, GTX 780,
+   GTX 770, GTX 760, GTX 760 Ti (OEM), GTX 750 Ti, GTX 750, GTX 745,
+   GT 740, GT 730, GT 720, GT 710, GT 705
+ GeForce 700M Series (Notebooks):
+   GTX 780M, GTX 770M, GTX 765M, GTX 760M, GT 755M, GT 750M, GT 745M,
+   GT 740M, GT 735M, GT 730M, GT 720M, 710M
+ GeForce 600 Series:
+   GTX 690, GTX 680, GTX 670, GTX 660 Ti, GTX 660, GTX 650 Ti BOOST,
+   GTX 650 Ti, GTX 650, GTX 645, GT 645, GT 640, GT 630, GT 620,
+   GT 610, 605
+ GeForce 600M Series (Notebooks):
+   GTX 680MX, GTX 680M, GTX 675MX, GTX 675M, GTX 670MX, GTX 670M,
+   GTX 660M, GT 650M, GT 645M, GT 640M, GT 640M LE, GT 635M, GT 630M,
+   GT 625M, GT 620M, 610M
+ GeForce 500 Series:
+   GTX 590, GTX 580, GTX 570, GTX 560 Ti, GTX 560 SE, GTX 560, GTX 555,
+   GTX 550 Ti, GT 545, GT 530, GT 520, 510
+ GeForce 500M Series (Notebooks):
+   GTX 580M, GTX 570M, GTX 560M, GT 555M, GT 550M, GT 540M, GT 525M, GT 520M
+ GeForce 400 Series:
+   GTX 480, GTX 470, GTX 465, GTX 460 SE v2, GTX 460 SE, GTX 460,
+   GTS 450, GT 440, GT 430, GT 420
+ GeForce 400M Series (Notebooks):
+   GTX 485M, GTX 480M, GTX 470M, GTX 460M, GT 445M, GT 435M, GT 425M,
+   GT 420M, GT 415M, 410M, 405M
+ Quadro Series:
+   K6000, K5200, K5000, K4000, K4200, K2200, K2000, K2000D, K620, K600,
+   K420, 6000, 5000, 4000, 2000, 2000D, 600, 410
+ Quadro Series (Notebooks):
+   K5100M, K5000M, K4100M, K4000M, K3100M, K2100M, K3000M, K2000M,
+   K1100M, K1000M, K610M, K510M, K500M, 5010M, 5000M, 4000M, 3000M,
+   2000M, 1000M
+ Quadro NVS Series: NVS 510, NVS 315, NVS 310
+ Quadro NVS Series (Notebooks): NVS 5400M, NVS 5200M, NVS 4200M
+ Quadro Plex Series: Plex 7000
+ Quadro Sync Series: Sync, G-Sync II
+ Quadro SDI: Quadro SDI
+ GRID Series: K2, K520, K1, K340
+ NVS Series: 510, 315, 310
+ NVS Series (Notebooks): 5400M, 5200M, 4200M
+ .
+ See /usr/share/doc/nvidia-driver/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+

@@ -1,0 +1,118 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Valve Software LLC
+Label: SteamOS
+Suite: testing
+Codename: alchemist_beta
+Date: Thu, 28 Feb 2019 17:26:12 UTC
+Architectures: i386 amd64
+Components: main contrib non-free
+Description: Beta build of SteamOS 1.0 distribution based on Debian 7.1 Wheezy
+MD5Sum:
+ 40339b895339c8a825d976d9deae173a 3416385 main/binary-i386/Packages
+ af707368bdd0afed303c90590cebdf6b 802354 main/binary-i386/Packages.gz
+ 59b7ee2c4d7a84f37f776a4e2449a408 173 main/binary-i386/Release
+ c84dc726126dbcd9dd394cd5e0890e15 296786 main/debian-installer/binary-i386/Packages
+ ea5fb4afe90186da00f2bef48384168f 72690 main/debian-installer/binary-i386/Packages.gz
+ f0c606304c4b81e8174f2e3afe184409 3422428 main/binary-amd64/Packages
+ cc8b7e1a43d1e62f40d9a600705015bc 802952 main/binary-amd64/Packages.gz
+ b80a6d1439f816490492fa917951e40e 174 main/binary-amd64/Release
+ 054286e16256c234585c0ad5cbbde744 297825 main/debian-installer/binary-amd64/Packages
+ a6b970d7dec5362aec7c972cdfc55272 72632 main/debian-installer/binary-amd64/Packages.gz
+ 4803fca3615a3cc4232b60f9d1e7c45a 1171567 main/source/Sources
+ 97f23a21b752535a47ee87f66e0681a8 330888 main/source/Sources.gz
+ 446a18ac24f5c0370c5c5909d938be38 175 main/source/Release
+ 1a4e9b5ffe208fa022e4c0222bfc86e2 13079 contrib/binary-i386/Packages
+ dd46bd1e2342d38e45fa7ff19ba1df2d 3575 contrib/binary-i386/Packages.gz
+ 9d1f70200c51fadbcb385502082811f9 176 contrib/binary-i386/Release
+ e8b41381c4da7a6150b5538c15ce5e30 13102 contrib/binary-amd64/Packages
+ 52a014f165b20dc951b12a8ba3205b71 3579 contrib/binary-amd64/Packages.gz
+ 516157a7db99b13357ea985bae23e74c 177 contrib/binary-amd64/Release
+ 2edca13449f9ac416f2233eb5938208a 6102 contrib/source/Sources
+ b8c24e01f5bdc7da38e718c92d72212f 1954 contrib/source/Sources.gz
+ aa313f050f97369aabf1681cdfe2cc81 178 contrib/source/Release
+ f70cd113e39e481d12a002462323b331 108804 non-free/binary-i386/Packages
+ f384708b6c64fdd9b6dffd111ac1ee26 22654 non-free/binary-i386/Packages.gz
+ a3365d524231192ab894b9df04afb85f 177 non-free/binary-i386/Release
+ 2aff5ae3453132e2370da1959dc53d49 105668 non-free/binary-amd64/Packages
+ ff29a14e0526d7f14206b697645df4ba 21993 non-free/binary-amd64/Packages.gz
+ b768514b0aba807cb4e15f6ed1155118 178 non-free/binary-amd64/Release
+ c152cc07b1c8a40a9d09f15b790dc292 9971 non-free/source/Sources
+ 0296f60db3568a061ea556d533e11a65 2967 non-free/source/Sources.gz
+ 32b8302e553bcd959a410da703af0d1a 179 non-free/source/Release
+SHA1:
+ 20541456dd2a3c7cddb71d3912eccae372690e48 3416385 main/binary-i386/Packages
+ bbe4e943b62006b52108c7b53677f5b731feae30 802354 main/binary-i386/Packages.gz
+ 7060c37478889c593fb1397276e93cbca41e2d3d 173 main/binary-i386/Release
+ 31e250cdc7839d85f90ca7bc85d8ecd6d26a7397 296786 main/debian-installer/binary-i386/Packages
+ a5b396391b7d63788a5321114fe8c819616aea22 72690 main/debian-installer/binary-i386/Packages.gz
+ ef9664872c043024cfd96d4dea565d34af1eeb40 3422428 main/binary-amd64/Packages
+ c5f838043999f8723f029515797a2da7d2091050 802952 main/binary-amd64/Packages.gz
+ 2b0070c0280fac81310b203cf55e444dc2e14430 174 main/binary-amd64/Release
+ 03e4746161228282dda88ec81c6f556161a4cd8f 297825 main/debian-installer/binary-amd64/Packages
+ fc45c931a57122b38a0b759cc3b74b70d2a596d3 72632 main/debian-installer/binary-amd64/Packages.gz
+ 8ef41d9840885eefb191dd4dccbeab3bc13c08cb 1171567 main/source/Sources
+ 4117f9f33a648ec245bc379ffaedeab71ae71c17 330888 main/source/Sources.gz
+ 323d680dba142f4a658ee01b988b3bc425374f35 175 main/source/Release
+ 716cbce1a32f3773335ddd6742bf4e9588f1f6a7 13079 contrib/binary-i386/Packages
+ 1ff974143a3a8061cf4badeb8aac2671ba67df7a 3575 contrib/binary-i386/Packages.gz
+ bb058c256ed081156d14ec9fdd1276bfc93adf99 176 contrib/binary-i386/Release
+ 543f33742715f67d9147c8955ef5d69df74f1ae5 13102 contrib/binary-amd64/Packages
+ 4857868f0796521125b01556e497a391e6ec6496 3579 contrib/binary-amd64/Packages.gz
+ d16c0e5f45fdc0a8d1d647eb15912dfe6da05e1d 177 contrib/binary-amd64/Release
+ 0d9fd87846670ace78e3afd2f048a65157da5d7f 6102 contrib/source/Sources
+ 8f79b04a193c2cca73d0f5db679029f31697ba06 1954 contrib/source/Sources.gz
+ 22621b8d049058ae940fe1871046ab2c7a6f462b 178 contrib/source/Release
+ 48ded7d3c69d756ddcb54b3d03e123f46401caf5 108804 non-free/binary-i386/Packages
+ aa1deeb7333e8175321586b397d8f79558846703 22654 non-free/binary-i386/Packages.gz
+ e13690c05c74de8e3f18aa8456efd1d6e902fc5b 177 non-free/binary-i386/Release
+ 2122cc2fd45bf2ea502c597bfd2b6ee72be8a868 105668 non-free/binary-amd64/Packages
+ ac38d2fee139557f5b94f057fb137d17a60162bb 21993 non-free/binary-amd64/Packages.gz
+ e29176485e6f7a349d7b4831a65c26d1947d01dd 178 non-free/binary-amd64/Release
+ 6375fab71cf80708347e641f8d5ad2c70b0b8cbe 9971 non-free/source/Sources
+ fd0b99f9c8e7f94ffbac5874a154c5a9562cd32e 2967 non-free/source/Sources.gz
+ d305b0827e32dc74765136d189c3436bd28abc91 179 non-free/source/Release
+SHA256:
+ f32f910d55d2013484d6f4f19881f07f71fb5b8a7aec44e59be1f3777e8e142a 3416385 main/binary-i386/Packages
+ 9d249bb5d8e09036e48a7fb49c6b3a78d1bd174783be494d7f2974331d5f3851 802354 main/binary-i386/Packages.gz
+ 24152dbd9ef637a5d7c99617cd440b06368d947894db6911312fae8fb9a723b6 173 main/binary-i386/Release
+ 0b2a777b6919ac1d176574d1ea108b136503cb07eba90b58f6d9cba266f5df9e 296786 main/debian-installer/binary-i386/Packages
+ f36e7c45cbc2089e36fa90382cd0f06909a7a592617034b84bdc4d1d4ce523db 72690 main/debian-installer/binary-i386/Packages.gz
+ 5f5a3b084bb6ed397864ea9c21036b099ca037cc951f85d8a6f662b659e6d0d4 3422428 main/binary-amd64/Packages
+ 6ba8af97ae7495cc9cca10aa3b209da5bb94e27304c497d5062be71af054e542 802952 main/binary-amd64/Packages.gz
+ e3375d4ba0adbc25803dcffb4555d90e93cf04676f3c00cd9436af50835c440a 174 main/binary-amd64/Release
+ b7a06dd0221a95a4ee4359c304396ad230a19376cca130b427abe8820c2e33cc 297825 main/debian-installer/binary-amd64/Packages
+ 8aa497c3010e5e6245a7617ba89f97215fc323e6c9d73cf9b1eb29bcaf5b447c 72632 main/debian-installer/binary-amd64/Packages.gz
+ 92d39881110c042ff8e16593c5b2ea08e359d051970519f213d322c1d0545806 1171567 main/source/Sources
+ 564babe6f93d452384ddd3b46a4cac664fbdc2afca53e6cb79740b0fefeb7db4 330888 main/source/Sources.gz
+ 9da454c66f8fe945b1f553422cd62a5e08e8d74e419482252dac8e359d7694e2 175 main/source/Release
+ b0d34c2f5ca1520fa8c66ff5a9d0b379a33d8ea76ecd7df78915e9ec432dde49 13079 contrib/binary-i386/Packages
+ 7f270a2fda720e4c4ec8e59f4ae0d96eaec255d7dc13ba7fba786a76920c58a2 3575 contrib/binary-i386/Packages.gz
+ 579e059441532e6f65f93747ece503a6e1da0095d306bfa4747247431b25d6e3 176 contrib/binary-i386/Release
+ 76ebf95140f22251ea99d08e879a07524c7408690e1dcdccf92c7e4991cdd0e6 13102 contrib/binary-amd64/Packages
+ 9be5b165bbcc2e1a721e9d678702084dd8b2ebd7db8e4fac641f829dc110f305 3579 contrib/binary-amd64/Packages.gz
+ 661091ee44dbf2f00629b111810b3a9c73c546975716bbc545bd24a4df37c14c 177 contrib/binary-amd64/Release
+ 12a3821385aac0007de48934b4c1da8de20d445755b8765bdd7f7ea470360778 6102 contrib/source/Sources
+ 0c4c1bf20776ae8f9cf695ee4e00f3011a05ada5b9288d8fa23caa318aa29a89 1954 contrib/source/Sources.gz
+ 5328df886ae65c65c28b86a7d8eab40f965eb2dbcb8b5ac9687ba7b9a639240e 178 contrib/source/Release
+ 088ab494b21620b70ad9b50e1d7849bceeb5f2e0ad933d82a7c8268fb99ab416 108804 non-free/binary-i386/Packages
+ 474c3b46aee071eaf779a23a45d2fbc62dae8abaa0737808b8e7f7c3f0819e64 22654 non-free/binary-i386/Packages.gz
+ db63ad8044a52de809d9f1c73a1be7c1442f9f9fdd06a297682b1d5cbf0c27ae 177 non-free/binary-i386/Release
+ 1bc8839f7fd017e7b7e6773ba148680d4762afefe17314d2a7e99c405da6d2b2 105668 non-free/binary-amd64/Packages
+ a6bd74946c5071ebbefa612c393fc710ba8d671c45164b32624352157651063f 21993 non-free/binary-amd64/Packages.gz
+ 905463707c8b27f8dc2c5e00aa4c4001b3be67fc83fcdd60242638e033d87b8b 178 non-free/binary-amd64/Release
+ 518247c1c90e66b64538a00f2f410031ef92794547fe4a13dc744bc9108bda26 9971 non-free/source/Sources
+ 522a84ece34ab718aef7b23955c12094db71c8065c0e71bfc3464b87e6bf85b9 2967 non-free/source/Sources.gz
+ 412b9ad0ddb809c0bd2da43c8566256e2511857527e1c0b8f871b9d94a98840e 179 non-free/source/Release
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.11 (GNU/Linux)
+
+iQEcBAEBCgAGBQJceBm0AAoJEH3ut0OKvd2WOycH/jBq1ntmxATLpOv+QsgARD/0
+1NmLhLYrymNS/fBg5/cbxtHe6DQovpmCYY0aSigqmA6z3OJc7yvH5suO6gddcopA
+TqX/F2fanA3UxoE8RlQmDFSOZlS0TSjBHhfX/1JQMRQCZ6iaPpH0npDVxLialvrf
+d0Puyj+588XgQQtU/NnVqjYGCKNHl2QVgeQaBH8CBiXtY2MdDU5Upbr48qqBq/3j
+RTWYr16wKtE7fmvI1h6ZZXC0cZgVAGqZb5PC2oXFyWhHu0SAnQFOsVxnQWd6/YN+
+9D8HvJlvM3xrcSXfoicirL5pT5XjjRP+WomK+kru4v15ADLc4xSDI1cE5tql8Bc=
+=0YLw
+-----END PGP SIGNATURE-----

@@ -1,0 +1,106 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Valve Software LLC
+Label: SteamOS
+Suite: testing
+Codename: clockwerk
+Date: Thu, 28 Feb 2019 17:26:15 UTC
+Architectures: i386 amd64
+Components: main contrib non-free
+Description: SteamOS 3.0 distribution based on Debian 9.x Stretch
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-i386/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-i386/Packages.gz
+ ddf20234ad31fddaeca55f0fff0029bd 160 main/binary-i386/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 68c7be46929ae3893390dd4bac024bad 161 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
+ 7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
+ 517d69e8f09ddb70010960c5c6c36ea8 162 main/source/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 contrib/binary-i386/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 contrib/binary-i386/Packages.gz
+ f97108bb6d82936127d8664639329612 163 contrib/binary-i386/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 contrib/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 contrib/binary-amd64/Packages.gz
+ 906908b645a92a561db457d951d6242c 164 contrib/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 contrib/source/Sources
+ 7029066c27ac6f5ef18d660d5741979a 20 contrib/source/Sources.gz
+ 6050debd6ed430b35a4d70fb57261598 165 contrib/source/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 non-free/binary-i386/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 non-free/binary-i386/Packages.gz
+ 1dca2dadfb2fb3f72e07ad86ca97f3b3 164 non-free/binary-i386/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 non-free/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 non-free/binary-amd64/Packages.gz
+ 9bf67b1e47cf00063003fcd457536efb 165 non-free/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 non-free/source/Sources
+ 7029066c27ac6f5ef18d660d5741979a 20 non-free/source/Sources.gz
+ 3285b3401d1657ea13d7a333cc008c10 166 non-free/source/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-i386/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-i386/Packages.gz
+ 6a324d31d0fc05160c357add2d4af9396876660d 160 main/binary-i386/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ bb65bac9876e420c12ee7d5b343496f74915adf1 161 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
+ d9441e5e291edaa7be5929c7f15926d3ade7a363 162 main/source/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 contrib/binary-i386/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 contrib/binary-i386/Packages.gz
+ b6b53923112dd093ecc534f3df211c96a039de4f 163 contrib/binary-i386/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 contrib/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 contrib/binary-amd64/Packages.gz
+ b92139e03ea7ebe42eb44df5e6ce6acb205d5455 164 contrib/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 contrib/source/Sources
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 contrib/source/Sources.gz
+ 12ac50313dc75c6ffa12269abee6fe73f9d95af5 165 contrib/source/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 non-free/binary-i386/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 non-free/binary-i386/Packages.gz
+ 1ddb5181ac5a457df73d3d5a4d7d72c3940299a3 164 non-free/binary-i386/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 non-free/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 non-free/binary-amd64/Packages.gz
+ dc51eeb286fe7a6dd06d20d8892dde5316fe5358 165 non-free/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 non-free/source/Sources
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 non-free/source/Sources.gz
+ 4c50d146d8fc3e22f25c64a3c3a5bf0b49b24ed5 166 non-free/source/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-i386/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-i386/Packages.gz
+ 02fc05ed62f087d0c598fb9b4ad17bc631139a0ef2b777d30beb4b0730174806 160 main/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ 780e837e0fc5e0c544dd4c19dfda6a414e49b998b756c54a2ac8f6ea5046a2c2 161 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
+ a1f7ec21c7a68d67a04d9b99e848ec6a12de2d42bd917871220174d8fc055709 162 main/source/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 contrib/binary-i386/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 contrib/binary-i386/Packages.gz
+ 0db195fc180e66c90a62a367e82200f5a380db19f902000a982fc4d826827570 163 contrib/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 contrib/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 contrib/binary-amd64/Packages.gz
+ cfbf2093ec7dd726d59de8d399fdb109d1b60c79d0371d9814c620dc5db657c8 164 contrib/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 contrib/source/Sources
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 contrib/source/Sources.gz
+ 14ff97e333f47d9a4c50d94255bbd8337985325cce7390ab6ad92710debff039 165 contrib/source/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 non-free/binary-i386/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 non-free/binary-i386/Packages.gz
+ 305beff01510e09e687af5db7a1c30c1b85af4199094ec16518c094580ec93e5 164 non-free/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 non-free/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 non-free/binary-amd64/Packages.gz
+ 7f4b8f120cd1e0d9303a6d3877b616a79170fc882c9b976f5d7aa33d6d291d57 165 non-free/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 non-free/source/Sources
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 non-free/source/Sources.gz
+ f7e62f31e0631f8ab5d11c9f6b61c18f04ccf8767306a0817f90e4e393facaa4 166 non-free/source/Release
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.11 (GNU/Linux)
+
+iQEcBAEBCgAGBQJceBm3AAoJEH3ut0OKvd2WX+AH+gNppLGMXIRFORx978o++OYr
+cpIk3cIq96w4n/7HFxrruP1FkEdyBen5OqYbE64rkj6z8iCXaS6BBTNwPtJgf+HC
+uMihwZ6D+ReqqaMWKPRChVSk3L6o6288sJsfoQlL6drQdwJriDF/KzIOyrFsBRS2
+0VuaigYsH3Ygm5t5YqOaP7WvAu33NmO2/Okwm/3xK8Hwioacr8dUXxHGYV6MZ7aq
+LOvSNf/ZITOr/uLi1PFfptlAlWufus1+daSY+WiWD/oMoFPpk0/lt7atPdf0duY9
+vIITn8vdfqPrIuoAqo+0w7J+WuX5uwyUEeHXeNrd9Y5BK8lNDjqVrOzPIOFv0zU=
+=P4vi
+-----END PGP SIGNATURE-----

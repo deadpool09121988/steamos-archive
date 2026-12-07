@@ -1,0 +1,3962 @@
+Package: amd-libopencl1
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: ocl-icd-libopencl1 | libopencl1
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/amd-libopencl1_0+steamos1+bsos1_i386.deb
+Size: 31060
+SHA256: 85394bb10beec2a650dcefbf7e919def9f29f3de2290b258a168e2c9ce7a8655
+SHA1: bb90b2697f42109c5903652653561f62def222e9
+MD5sum: 401f597eea6013b2ca809a5853af6a96
+Description: transitional package from non-free RadeonHD OpenCL loader to Mesa
+ SteamOS no longer supports fglrx. This package pulls in an open-source
+ implementation of libOpenCL.so.1 instead.
+
+Package: amd-opencl-dev
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: ocl-icd-opencl-dev | opencl-dev
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/amd-opencl-dev_0+steamos1+bsos1_i386.deb
+Size: 31068
+SHA256: 1726c8ed0163e062fddc432ffb8afa99ccf0b638aa4373ccc25529e148f4f732
+SHA1: abb67985db090bf2dc2456497fb2577581c4a166
+MD5sum: 24adf06520caae41c599a0d0043cf3ca
+Description: transitional package from non-free RadeonHD OpenCL headers to Mesa
+ SteamOS no longer supports fglrx. This package pulls in an open-source
+ implementation of libOpenCL.so.1 instead.
+
+Package: amd-opencl-icd
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: mesa-opencl-icd
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/amd-opencl-icd_0+steamos1+bsos1_i386.deb
+Size: 31034
+SHA256: 4cd2aba8655e7f07fa2da18e2bd700e5b481b8a19e9631bd72e1c8ca3ffaa013
+SHA1: 1ca0201d7673d43f9604afdedc87700aa657bdbb
+MD5sum: 51745de4378ca5a4e7d49fad5b4232e9
+Description: transitional package from non-free RadeonHD OpenCL ICD to Mesa
+ SteamOS no longer supports fglrx. This package pulls in a Mesa OpenCL ICD
+ instead.
+
+Package: amdgpu-pro-dkms
+Version: 16.40.4-317586+steamos2+bsos1
+Architecture: all
+Maintainer: Dynamic Kernel Modules Support Team <pkg-dkms-maint@lists.alioth.debian.org>
+Installed-Size: 35199
+Depends: dkms (>= 1.95)
+Priority: optional
+Section: misc
+Filename: pool/non-free/a/amdgpu-pro-dkms/amdgpu-pro-dkms_16.40.4-317586+steamos2+bsos1_all.deb
+Size: 1654928
+SHA256: f845e7e4a6cc5062d4a82a068a766953dd262facae04051b9534fb42002e29d1
+SHA1: 79d924e6c70690ec7c9f77022432b4cfa9c45a85
+MD5sum: 122b1cad7d3d0c9485d6a86c5a8cdb58
+Description: amdgpu-pro driver in DKMS format.
+
+Package: amdgpu-pro-lib32
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 35
+Depends: libgles2-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1), libgl1-amdgpu-pro-glx (= 16.40.4-317586+steamos1+bsos1), libgl1-amdgpu-pro-dri (= 16.40.4-317586+steamos1+bsos1), libgbm1-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1), amdgpu-pro-vulkan-driver (= 16.40.4-317586+steamos1+bsos1), libvdpau-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1), libatiadlxx-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1)
+Priority: optional
+Section: misc
+Filename: pool/non-free/a/amdgpu-pro-installer/amdgpu-pro-lib32_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5740
+SHA256: 51cb08cfdb394595cd84f977c9e90389cb037d7454bccfd252bd3c37e7feec59
+SHA1: 0cf19465eaf6c3a527993d44718d7c0f3a301096
+MD5sum: c2f7926e69be5f45950f65db6431e900
+Description: This package contains x86 libs for x86_64 machine usage.
+
+Package: amdgpu-pro-vulkan-driver
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 10471
+Depends: libc6 (>= 2.17), libdrm-amdgpu-pro-amdgpu1, libstdc++6 (>= 4.6)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/amdgpu-pro-vulkan-driver_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 2440544
+SHA256: 7276e56c2777694885c4b00a37a20b90e82a26e6d9c10322241bef3f0777f6a4
+SHA1: b6785e6863a24ceea61f1d3b7221b9b23cc0ca4f
+MD5sum: e1fce2c755e2066f83a3a93b0729b2af
+Description: AMDGPU Pro Vulkan driver
+
+Package: broadcom-sta-common
+Source: broadcom-sta
+Version: 6.30.223.271-8~bpo8+1+bsos1
+Architecture: all
+Maintainer: Eduard Bloch <blade@debian.org>
+Installed-Size: 52
+Recommends: broadcom-sta-source, module-assistant
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-common_6.30.223.271-8~bpo8+1+bsos1_all.deb
+Size: 12430
+SHA256: a35ddce2126bafbffae4d5927638b58d281cc0980992df24d3f12eef049beeb4
+SHA1: 59f82e086adc8d0a83d2ac6b124ba2c8063105b8
+MD5sum: 04eec976b0636d1d8b161e813b3849f6
+Description: Common files for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43142-, BCM43224-, BCM43225-, BCM43227-, BCM43228-,
+ BCM4331-, BCM4360-, and BCM4352-based hardware.
+ .
+ This package contains the common files and it should not be installed manually
+ (it will be installed automatically as needed).
+
+Package: broadcom-sta-dkms
+Source: broadcom-sta
+Version: 6.30.223.271-8~bpo8+1+bsos1
+Architecture: all
+Maintainer: Eduard Bloch <blade@debian.org>
+Installed-Size: 14191
+Depends: dkms (>= 2.1.0.0)
+Recommends: wireless-tools
+Conflicts: broadcom-sta-modules
+Provides: broadcom-sta-modules
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-dkms_6.30.223.271-8~bpo8+1+bsos1_all.deb
+Size: 2206952
+SHA256: 5535b783a93d45606cf4e860499ddfaac6816e9a447babe94e456927f211631f
+SHA1: e07f5bf968f5263d97b3ec502a853e6574132904
+MD5sum: 7970911c8d5e02abf6bdfb1c035f00a2
+Description: dkms source for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43142-, BCM43224-, BCM43225-, BCM43227-, BCM43228-,
+ BCM4331-, BCM4360-, and BCM4352-based hardware.
+ .
+ This package provides the source code for the wl kernel modules and makes use
+ of the DKMS build utility to install them for the running kernel. The
+ alternative package broadcom-sta-source can be used instead in case of build
+ problems.
+ .
+ The wireless-tools package is also required in order to make use of these
+ modules. Kernel source or headers are required to compile these modules.
+
+Package: broadcom-sta-source
+Source: broadcom-sta
+Version: 6.30.223.271-8~bpo8+1+bsos1
+Architecture: all
+Maintainer: Eduard Bloch <blade@debian.org>
+Installed-Size: 2212
+Depends: debhelper (>= 8), make, xz-utils
+Recommends: module-assistant
+Homepage: http://www.broadcom.com/support/802.11/linux_sta.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/b/broadcom-sta/broadcom-sta-source_6.30.223.271-8~bpo8+1+bsos1_all.deb
+Size: 2222148
+SHA256: 1c6ec94572b770212090712a1a8ea8cf3fd3289a8186ac7cdc4b211428a16d82
+SHA1: 1d512a6a1d8d995a0d0b6315bc392c7b1016796f
+MD5sum: d7f7298d2ffb00f72ea2e73efe0d63d1
+Description: Source for the Broadcom STA Wireless driver
+ Broadcom STA is a binary-only device driver to support the following IEEE
+ 802.11a/b/g/n wireless network cards: BCM4311-, BCM4312-, BCM4313-,
+ BCM4321-, BCM4322-, BCM43142-, BCM43224-, BCM43225-, BCM43227-, BCM43228-,
+ BCM4331-, BCM4360-, and BCM4352-based hardware.
+ .
+ This package provides the source code for the wl kernel modules. It makes use
+ of kernel-package or module-assistant build systems. The alternative
+ broadcom-sta-dkms package can be installed instead and might be easier to use
+ with simple system configurations.
+ .
+ The wireless-tools package is also required in order to make use of these
+ modules.  Kernel source or headers are required to compile these modules.
+
+Package: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: xserver-xorg-core, glx-alternative-mesa, libgl1-mesa-glx, libgl1-mesa-dri
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/fglrx-driver_0+steamos1+bsos1_i386.deb
+Size: 31034
+SHA256: 2e768db2be45844dac9f57ded6203eec5e8cd0d1a469ceec440988b8a7bee7f9
+SHA1: aff6b6f1da0d24b7722931e613c84c460186bcd9
+MD5sum: d44b44617760cfdb0bc0460941f78ee6
+Description: transitional package from non-free RadeonHD driver to Mesa
+ SteamOS no longer supports fglrx. This package pulls in Mesa instead.
+
+Package: firmware-adi
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 41
+Depends: firmware-misc-nonfree
+Multi-Arch: foreign
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/f/firmware-nonfree/firmware-adi_20190114-1+bsos1_all.deb
+Size: 17564
+SHA256: 6b2d31790d10828c8d573befc58bd711ed4b1142acfd500f2eb46cc7c34c2502
+SHA1: f7dcf0224ed72b2a5e9ebdd6f87f30a88df1d17f
+MD5sum: b0704693667650d515d1dc997e45e6c9
+Description: Binary firmware for Analog Devices Inc. DSL modem chips (dummmy package)
+ This is a dummy transitional package.  It can be safely removed.
+
+Package: firmware-amd-graphics
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 30041
+Suggests: initramfs-tools
+Breaks: firmware-linux-nonfree (<< 20151018-1~)
+Replaces: firmware-linux-nonfree (<< 20151018-1~)
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-amd-graphics_20190114-1+bsos1_all.deb
+Size: 3158678
+SHA256: 795167d8f12c238f90bb0a0d91feaa59554ec90d8312ee1badb5c159cd9d8ac8
+SHA1: e5fb42ee7cf467aa89aad4a1e353ef0115a909e7
+MD5sum: d233d49c03735acb51086ce881b89d15
+Description: Binary firmware for AMD/ATI graphics chips
+ This package contains the binary firmware for AMD/ATI graphics chips
+ supported by the radeon, amdgpu and r128 drivers.
+ .
+ Contents:
+  * "Banks" K-2 SMC microcode (amdgpu/banks_k_2_smc.bin)
+  * Radeon HD 7790/8770/8950 CE microcode (amdgpu/bonaire_ce.bin)
+  * Radeon HD 7790/8770/8950 K SMC microcode (amdgpu/bonaire_k_smc.bin)
+  * Radeon HD 7790/8770/8950 MC microcode (amdgpu/bonaire_mc.bin)
+  * Radeon HD 7790/8770/8950 ME microcode (amdgpu/bonaire_me.bin)
+  * Radeon HD 7790/8770/8950 MEC microcode (amdgpu/bonaire_mec.bin)
+  * Radeon HD 7790/8770/8950 PFP microcode (amdgpu/bonaire_pfp.bin)
+  * Radeon HD 7790/8770/8950 RLC microcode (amdgpu/bonaire_rlc.bin)
+  * Radeon HD 7790/8770/8950 SDMA microcode (amdgpu/bonaire_sdma.bin)
+  * Radeon HD 7790/8770/8950 SDMA1 microcode (amdgpu/bonaire_sdma1.bin)
+  * Radeon HD 7790/8770/8950 series SMC microcode
+    (amdgpu/bonaire_smc.bin)
+  * Radeon HD 7790/8770/8950 UVD microcode (amdgpu/bonaire_uvd.bin)
+  * Radeon HD 7790/8770/8950 VCE microcode (amdgpu/bonaire_vce.bin)
+  * "Carrizo" CE firmware (amdgpu/carrizo_ce.bin)
+  * "Carrizo" ME firmware (amdgpu/carrizo_me.bin)
+  * "Carrizo" MEC firmware (amdgpu/carrizo_mec.bin)
+  * "Carrizo" MEC2 firmware (amdgpu/carrizo_mec2.bin)
+  * "Carrizo" PFP firmware (amdgpu/carrizo_pfp.bin)
+  * "Carrizo" RLC firmware (amdgpu/carrizo_rlc.bin)
+  * "Carrizo" SDMA firmware (amdgpu/carrizo_sdma.bin)
+  * "Carrizo" SDMA1 firmware (amdgpu/carrizo_sdma1.bin)
+  * "Carrizo" UVD firmware, version 1.87 (amdgpu/carrizo_uvd.bin)
+  * "Carrizo" VCE firmware (amdgpu/carrizo_vce.bin)
+  * "Fiji" CE firmware (amdgpu/fiji_ce.bin)
+  * "Fiji" MC firmware (amdgpu/fiji_mc.bin)
+  * "Fiji" ME firmware (amdgpu/fiji_me.bin)
+  * "Fiji" MEC firmware (amdgpu/fiji_mec.bin)
+  * "Fiji" MEC2 firmware (amdgpu/fiji_mec2.bin)
+  * "Fiji" PFP firmware (amdgpu/fiji_pfp.bin)
+  * "Fiji" RLC firmware (amdgpu/fiji_rlc.bin)
+  * "Fiji" SDMA firmware (amdgpu/fiji_sdma.bin)
+  * "Fiji" SDMA1 firmware (amdgpu/fiji_sdma1.bin)
+  * "Fiji" SMC firmware (amdgpu/fiji_smc.bin)
+  * "Fiji" UVD firmware, version 1.87.12 (amdgpu/fiji_uvd.bin)
+  * "Fiji" VCE firmware (amdgpu/fiji_vce.bin)
+  * Radeon HD 8500M series and R5 M200 CE microcode
+    (amdgpu/hainan_ce.bin)
+  * Radeon HD 8500M series and R5 M200 K SMC microcode
+    (amdgpu/hainan_k_smc.bin)
+  * Radeon HD 8500M series and R5 M200 MC microcode
+    (amdgpu/hainan_mc.bin)
+  * Radeon HD 8500M series and R5 M200 ME microcode
+    (amdgpu/hainan_me.bin)
+  * Radeon HD 8500M series and R5 M200 PFP microcode
+    (amdgpu/hainan_pfp.bin)
+  * Radeon HD 8500M series and R5 M200 RLC microcode
+    (amdgpu/hainan_rlc.bin)
+  * Radeon HD 8500M series and R5 M200 SMC microcode
+    (amdgpu/hainan_smc.bin)
+  * Radeon R9 290 series CE microcode (amdgpu/hawaii_ce.bin)
+  * Radeon R9 290 series K SMC microcode (amdgpu/hawaii_k_smc.bin)
+  * Radeon R9 290 series MC microcode (amdgpu/hawaii_mc.bin)
+  * Radeon R9 290 series ME microcode (amdgpu/hawaii_me.bin)
+  * Radeon R9 290 series MEC microcode (amdgpu/hawaii_mec.bin)
+  * Radeon R9 290 series PFP microcode (amdgpu/hawaii_pfp.bin)
+  * Radeon R9 290 series RLC microcode (amdgpu/hawaii_rlc.bin)
+  * Radeon R9 290 series SDMA microcode (amdgpu/hawaii_sdma.bin)
+  * Radeon R9 290 series SDMA microcode (amdgpu/hawaii_sdma1.bin)
+  * Radeon R9 290 series SMC microcode (amdgpu/hawaii_smc.bin)
+  * Radeon R9 290 series UVD microcode (amdgpu/hawaii_uvd.bin)
+  * Radeon R9 290 series VCE microcode (amdgpu/hawaii_vce.bin)
+  * Radeon HD 8100/8200/8300/8400 series CE microcode
+    (amdgpu/kabini_ce.bin)
+  * Radeon HD 8100/8200/8300/8400 series ME microcode
+    (amdgpu/kabini_me.bin)
+  * Radeon HD 8100/8200/8300/8400 series MEC microcode
+    (amdgpu/kabini_mec.bin)
+  * Radeon HD 8100/8200/8300/8400 series PFP microcode
+    (amdgpu/kabini_pfp.bin)
+  * Radeon HD 8100/8200/8300/8400 series RLC microcode
+    (amdgpu/kabini_rlc.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA microcode
+    (amdgpu/kabini_sdma.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA1 microcode
+    (amdgpu/kabini_sdma1.bin)
+  * Radeon HD 8100/8200/8300/8400 series UVD microcode
+    (amdgpu/kabini_uvd.bin)
+  * Radeon HD 8100/8200/8300/8400 series VCE microcode
+    (amdgpu/kabini_vce.bin)
+  * Radeon R5/R7 IGP 200 series CE microcode (amdgpu/kaveri_ce.bin)
+  * Radeon R5/R7 IGP 200 series ME microcode (amdgpu/kaveri_me.bin)
+  * Radeon R5/R7 IGP 200 series MEC microcode (amdgpu/kaveri_mec.bin)
+  * Radeon R5/R7 IGP 200 series MEC microcode (amdgpu/kaveri_mec2.bin)
+  * Radeon R5/R7 IGP 200 series PFP microcode (amdgpu/kaveri_pfp.bin)
+  * Radeon R5/R7 IGP 200 series RLC microcode (amdgpu/kaveri_rlc.bin)
+  * Radeon R5/R7 IGP 200 series SDMA microcode (amdgpu/kaveri_sdma.bin)
+  * Radeon R5/R7 IGP 200 series SDMA1 microcode
+    (amdgpu/kaveri_sdma1.bin)
+  * Radeon R5/R7 IGP 200 series UVD microcode (amdgpu/kaveri_uvd.bin)
+  * Radeon R5/R7 IGP 200 series VCE microcode (amdgpu/kaveri_vce.bin)
+  * Radeon "Mullins"/"Beema" IGP CE microcode (amdgpu/mullins_ce.bin)
+  * Radeon "Mullins"/"Beema" IGP ME microcode (amdgpu/mullins_me.bin)
+  * Radeon "Mullins"/"Beema" IGP MEC microcode (amdgpu/mullins_mec.bin)
+  * Radeon "Mullins"/"Beema" IGP PFP microcode (amdgpu/mullins_pfp.bin)
+  * Radeon "Mullins"/"Beema" IGP RLC microcode (amdgpu/mullins_rlc.bin)
+  * Radeon "Mullins"/"Beema" IGP SDMA microcode
+    (amdgpu/mullins_sdma.bin)
+  * Radeon "Mullins"/"Beema" IGP SDMA1 microcode
+    (amdgpu/mullins_sdma1.bin)
+  * Radeon "Mullins"/"Beema" IGP UVD microcode (amdgpu/mullins_uvd.bin)
+  * Radeon "Mullins"/"Beema" IGP VCE microcode (amdgpu/mullins_vce.bin)
+  * Radeon HD 8500/8600/8700 series CE microcode (amdgpu/oland_ce.bin)
+  * Radeon HD 8500/8600/8700 series K SMC microcode
+    (amdgpu/oland_k_smc.bin)
+  * Radeon HD 8500/8600/8700 series MC microcode (amdgpu/oland_mc.bin)
+  * Radeon HD 8500/8600/8700 series ME microcode (amdgpu/oland_me.bin)
+  * Radeon HD 8500/8600/8700 series PFP microcode (amdgpu/oland_pfp.bin)
+  * Radeon HD 8500/8600/8700 series RLC microcode (amdgpu/oland_rlc.bin)
+  * Radeon HD 8500/8600/8700 series SMC microcode (amdgpu/oland_smc.bin)
+  * "Picasso" ASD firmware (amdgpu/picasso_asd.bin)
+  * "Picasso" CE firmware (amdgpu/picasso_ce.bin)
+  * "Picasso" GPU info (amdgpu/picasso_gpu_info.bin)
+  * "Picasso" ME firmware (amdgpu/picasso_me.bin)
+  * "Picasso" MEC firmware (amdgpu/picasso_mec.bin)
+  * "Picasso" MEC2 firmware (amdgpu/picasso_mec2.bin)
+  * "Picasso" PFP firmware (amdgpu/picasso_pfp.bin)
+  * "Picasso" RLC firmware (amdgpu/picasso_rlc.bin)
+  * "Picasso" RLC AM4 firmware (amdgpu/picasso_rlc_am4.bin)
+  * "Picasso" SDMA firmware (amdgpu/picasso_sdma.bin)
+  * "Picasso" VCN firmware (amdgpu/picasso_vcn.bin)
+  * Radeon HD 7800 series CE microcode (amdgpu/pitcairn_ce.bin)
+  * Radeon HD 7800 series K SMC microcode (amdgpu/pitcairn_k_smc.bin)
+  * Radeon HD 7800 series MC microcode (amdgpu/pitcairn_mc.bin)
+  * Radeon HD 7800 series ME microcode (amdgpu/pitcairn_me.bin)
+  * Radeon HD 7800 series PFP microcode (amdgpu/pitcairn_pfp.bin)
+  * Radeon HD 7800 series RLC microcode (amdgpu/pitcairn_rlc.bin)
+  * Radeon HD 7800 series SMC microcode (amdgpu/pitcairn_smc.bin)
+  * "Polaris 10" old CE firmware (amdgpu/polaris10_ce.bin)
+  * "Polaris 10" new CE firmware (amdgpu/polaris10_ce_2.bin)
+  * "Polaris 10" K2 SMC firmware (amdgpu/polaris10_k2_smc.bin)
+  * "Polaris 10" K MC firmware (amdgpu/polaris10_k_mc.bin)
+  * "Polaris 10" K SMC firmware (amdgpu/polaris10_k_smc.bin)
+  * "Polaris 10" MC firmware (amdgpu/polaris10_mc.bin)
+  * "Polaris 10" old ME firmware (amdgpu/polaris10_me.bin)
+  * "Polaris 10" old MEC firmware (amdgpu/polaris10_mec.bin)
+  * "Polaris 10" old MEC2 firmware (amdgpu/polaris10_mec2.bin)
+  * "Polaris 10" new MEC2 firmware (amdgpu/polaris10_mec2_2.bin)
+  * "Polaris 10" new MEC firmware (amdgpu/polaris10_mec_2.bin)
+  * "Polaris 10" new ME firmware (amdgpu/polaris10_me_2.bin)
+  * "Polaris 10" old PFP firmware (amdgpu/polaris10_pfp.bin)
+  * "Polaris 10" new PFP firmware (amdgpu/polaris10_pfp_2.bin)
+  * "Polaris 10" RLC firmware (amdgpu/polaris10_rlc.bin)
+  * "Polaris 10" SDMA firmware (amdgpu/polaris10_sdma.bin)
+  * "Polaris 10" SDMA1 firmware (amdgpu/polaris10_sdma1.bin)
+  * "Polaris 10" SMC firmware (amdgpu/polaris10_smc.bin)
+  * "Polaris 10" SMC-SK firmware (amdgpu/polaris10_smc_sk.bin)
+  * "Polaris 10" UVD firmware, version 1.130 (amdgpu/polaris10_uvd.bin)
+  * "Polaris 10" VCE firmware, version 53.26 (amdgpu/polaris10_vce.bin)
+  * "Polaris 11" old CE firmware (amdgpu/polaris11_ce.bin)
+  * "Polaris 11" new CE firmware (amdgpu/polaris11_ce_2.bin)
+  * "Polaris 11" K2 SMC firmware (amdgpu/polaris11_k2_smc.bin)
+  * "Polaris 11" K MC firmware (amdgpu/polaris11_k_mc.bin)
+  * "Polaris 11" K SMC firmware (amdgpu/polaris11_k_smc.bin)
+  * "Polaris 11" MC firmware (amdgpu/polaris11_mc.bin)
+  * "Polaris 11" old ME firmware (amdgpu/polaris11_me.bin)
+  * "Polaris 11" old MEC firmware (amdgpu/polaris11_mec.bin)
+  * "Polaris 11" old MEC2 firmware (amdgpu/polaris11_mec2.bin)
+  * "Polaris 11" new MEC2 firmware (amdgpu/polaris11_mec2_2.bin)
+  * "Polaris 11" new MEC firmware (amdgpu/polaris11_mec_2.bin)
+  * "Polaris 11" new ME firmware (amdgpu/polaris11_me_2.bin)
+  * "Polaris 11" old PFP firmware (amdgpu/polaris11_pfp.bin)
+  * "Polaris 11" new PFP firmware (amdgpu/polaris11_pfp_2.bin)
+  * "Polaris 11" RLC firmware (amdgpu/polaris11_rlc.bin)
+  * "Polaris 11" SDMA firmware (amdgpu/polaris11_sdma.bin)
+  * "Polaris 11" SDMA1 firmware (amdgpu/polaris11_sdma1.bin)
+  * "Polaris 11" SMC firmware (amdgpu/polaris11_smc.bin)
+  * "Polaris 11" SMC-SK firmware (amdgpu/polaris11_smc_sk.bin)
+  * "Polaris 11" UVD firmware, version 1.130 (amdgpu/polaris11_uvd.bin)
+  * "Polaris 11" VCE firmware, version 53.26 (amdgpu/polaris11_vce.bin)
+  * "Polaris 12" old CE firmware (amdgpu/polaris12_ce.bin)
+  * "Polaris 12" new CE firmware (amdgpu/polaris12_ce_2.bin)
+  * "Polaris 12" K MC firmware (amdgpu/polaris12_k_mc.bin)
+  * "Polaris 12" K SMC firmware (amdgpu/polaris12_k_smc.bin)
+  * "Polaris 12" MC firmware (amdgpu/polaris12_mc.bin)
+  * "Polaris 12" old ME firmware (amdgpu/polaris12_me.bin)
+  * "Polaris 12" old MEC firmware (amdgpu/polaris12_mec.bin)
+  * "Polaris 12" old MEC2 firmware (amdgpu/polaris12_mec2.bin)
+  * "Polaris 12" new MEC2 firmware (amdgpu/polaris12_mec2_2.bin)
+  * "Polaris 12" new MEC firmware (amdgpu/polaris12_mec_2.bin)
+  * "Polaris 12" new ME firmware (amdgpu/polaris12_me_2.bin)
+  * "Polaris 12" old PFP firmware (amdgpu/polaris12_pfp.bin)
+  * "Polaris 12" new PFP firmware (amdgpu/polaris12_pfp_2.bin)
+  * "Polaris 12" RLC firmware (amdgpu/polaris12_rlc.bin)
+  * "Polaris 12" SDMA firmware (amdgpu/polaris12_sdma.bin)
+  * "Polaris 12" SDMA1 firmware (amdgpu/polaris12_sdma1.bin)
+  * "Polaris 12" SMC firmware (amdgpu/polaris12_smc.bin)
+  * "Polaris 12" UVD firmware, version 1.130 (amdgpu/polaris12_uvd.bin)
+  * "Polaris 12" VCE firmware, version 53.26 (amdgpu/polaris12_vce.bin)
+  * "Raven 2" ASD firmware (amdgpu/raven2_asd.bin)
+  * "Raven 2" CE firmware (amdgpu/raven2_ce.bin)
+  * "Raven 2" GPU info (amdgpu/raven2_gpu_info.bin)
+  * "Raven 2" ME firmware (amdgpu/raven2_me.bin)
+  * "Raven 2" MEC firmware (amdgpu/raven2_mec.bin)
+  * "Raven 2" MEC2 firmware (amdgpu/raven2_mec2.bin)
+  * "Raven 2" PFP firmware (amdgpu/raven2_pfp.bin)
+  * "Raven 2" RLC firmware (amdgpu/raven2_rlc.bin)
+  * "Raven 2" SDMA firmware (amdgpu/raven2_sdma.bin)
+  * "Raven 2" SDMA1 firmware (amdgpu/raven2_sdma1.bin)
+  * "Raven 2" VCN firmware (amdgpu/raven2_vcn.bin)
+  * "Raven" ASD firmware (amdgpu/raven_asd.bin)
+  * "Raven" CE firmware (amdgpu/raven_ce.bin)
+  * "Raven" DMCU firmware (amdgpu/raven_dmcu.bin)
+  * "Raven" GPU info (amdgpu/raven_gpu_info.bin)
+  * "Raven" ME firmware (amdgpu/raven_me.bin)
+  * "Raven" MEC firmware (amdgpu/raven_mec.bin)
+  * "Raven" MEC2 firmware (amdgpu/raven_mec2.bin)
+  * "Raven" PFP firmware (amdgpu/raven_pfp.bin)
+  * "Raven" RLC firmware (amdgpu/raven_rlc.bin)
+  * "Raven" SDMA firmware (amdgpu/raven_sdma.bin)
+  * "Raven" VCN firmware (amdgpu/raven_vcn.bin)
+  * Radeon "SI58" MC microcode (amdgpu/si58_mc.bin)
+  * "Stoney" CE firmware (amdgpu/stoney_ce.bin)
+  * "Stoney" ME firmware (amdgpu/stoney_me.bin)
+  * "Stoney" MEC firmware (amdgpu/stoney_mec.bin)
+  * "Stoney" PFP firmware (amdgpu/stoney_pfp.bin)
+  * "Stoney" RLC firmware (amdgpu/stoney_rlc.bin)
+  * "Stoney" SDMA firmware (amdgpu/stoney_sdma.bin)
+  * "Stoney" UVD firmware, version 1.38.15 (amdgpu/stoney_uvd.bin)
+  * "Stoney" VCE firmware (amdgpu/stoney_vce.bin)
+  * Radeon HD 7900 series CE microcode (amdgpu/tahiti_ce.bin)
+  * Radeon HD 7900 series K SMC microcode (amdgpu/tahiti_k_smc.bin)
+  * Radeon HD 7900 series MC microcode (amdgpu/tahiti_mc.bin)
+  * Radeon HD 7900 series ME microcode (amdgpu/tahiti_me.bin)
+  * Radeon HD 7900 series PFP microcode (amdgpu/tahiti_pfp.bin)
+  * Radeon HD 7900 series RLC microcode (amdgpu/tahiti_rlc.bin)
+  * Radeon HD 7900 series SMC microcode (amdgpu/tahiti_smc.bin)
+  * "Tonga" CE firmware (amdgpu/tonga_ce.bin)
+  * "Tonga" K SMC firmware (amdgpu/tonga_k_smc.bin)
+  * "Tonga" MC firmware (amdgpu/tonga_mc.bin)
+  * "Tonga" ME firmware (amdgpu/tonga_me.bin)
+  * "Tonga" MEC firmware (amdgpu/tonga_mec.bin)
+  * "Tonga" MEC2 firmware (amdgpu/tonga_mec2.bin)
+  * "Tonga" PFP firmware (amdgpu/tonga_pfp.bin)
+  * "Tonga" RLC firmware (amdgpu/tonga_rlc.bin)
+  * "Tonga" SDMA firmware (amdgpu/tonga_sdma.bin)
+  * "Tonga" SDMA1 firmware (amdgpu/tonga_sdma1.bin)
+  * "Tonga" SMC firmware (amdgpu/tonga_smc.bin)
+  * "Tonga" UVD firmware, version 1.65.10 (amdgpu/tonga_uvd.bin)
+  * "Tonga" VCE firmware, version 52.8.3 (amdgpu/tonga_vce.bin)
+  * "Topaz" CE firmware (amdgpu/topaz_ce.bin)
+  * "Topaz" K SMC firmware (amdgpu/topaz_k_smc.bin)
+  * "Topaz" MC firmware (amdgpu/topaz_mc.bin)
+  * "Topaz" ME firmware (amdgpu/topaz_me.bin)
+  * "Topaz" MEC firmware (amdgpu/topaz_mec.bin)
+  * "Topaz" MEC2 firmware (amdgpu/topaz_mec2.bin)
+  * "Topaz" PFP firmware (amdgpu/topaz_pfp.bin)
+  * "Topaz" RLC firmware (amdgpu/topaz_rlc.bin)
+  * "Topaz" SDMA firmware (amdgpu/topaz_sdma.bin)
+  * "Topaz" SDMA1 firmware (amdgpu/topaz_sdma1.bin)
+  * "Topaz" SMC firmware (amdgpu/topaz_smc.bin)
+  * "Vega 10" ACG-SMC firmware (amdgpu/vega10_acg_smc.bin)
+  * "Vega 10" ASD firmware (amdgpu/vega10_asd.bin)
+  * "Vega 10" CE firmware (amdgpu/vega10_ce.bin)
+  * "Vega 10" GPU info (amdgpu/vega10_gpu_info.bin)
+  * "Vega 10" ME firmware (amdgpu/vega10_me.bin)
+  * "Vega 10" MEC firmware (amdgpu/vega10_mec.bin)
+  * "Vega 10" MEC2 firmware (amdgpu/vega10_mec2.bin)
+  * "Vega 10" PFP firmware (amdgpu/vega10_pfp.bin)
+  * "Vega 10" RLC firmware (amdgpu/vega10_rlc.bin)
+  * "Vega 10" SDMA firmware (amdgpu/vega10_sdma.bin)
+  * "Vega 10" SDMA1 firmware (amdgpu/vega10_sdma1.bin)
+  * "Vega 10" SMC firmware (amdgpu/vega10_smc.bin)
+  * "Vega 10" SOS firmware (amdgpu/vega10_sos.bin)
+  * "Vega 10" UVD firmware, version 1.87 (amdgpu/vega10_uvd.bin)
+  * "Vega 10" VCE firmware (amdgpu/vega10_vce.bin)
+  * "Vega 12" ASD firmware (amdgpu/vega12_asd.bin)
+  * "Vega 12" CE firmware (amdgpu/vega12_ce.bin)
+  * "Vega 12" GPU info (amdgpu/vega12_gpu_info.bin)
+  * "Vega 12" ME firmware (amdgpu/vega12_me.bin)
+  * "Vega 12" MEC firmware (amdgpu/vega12_mec.bin)
+  * "Vega 12" MEC2 firmware (amdgpu/vega12_mec2.bin)
+  * "Vega 12" PFP firmware (amdgpu/vega12_pfp.bin)
+  * "Vega 12" RLC firmware (amdgpu/vega12_rlc.bin)
+  * "Vega 12" SDMA firmware (amdgpu/vega12_sdma.bin)
+  * "Vega 12" SDMA1 firmware (amdgpu/vega12_sdma1.bin)
+  * "Vega 12" SMC firmware (amdgpu/vega12_smc.bin)
+  * "Vega 12" SOS firmware (amdgpu/vega12_sos.bin)
+  * "Vega 12" UVD firmware (amdgpu/vega12_uvd.bin)
+  * "Vega 12" VCE firmware (amdgpu/vega12_vce.bin)
+  * "Vega M" CE firmware (amdgpu/vegam_ce.bin)
+  * "Vega M" ME firmware (amdgpu/vegam_me.bin)
+  * "Vega M" MEC firmware (amdgpu/vegam_mec.bin)
+  * "Vega M" MEC2 firmware (amdgpu/vegam_mec2.bin)
+  * "Vega M" PFP firmware (amdgpu/vegam_pfp.bin)
+  * "Vega M" RLC firmware (amdgpu/vegam_rlc.bin)
+  * "Vega M" SDMA firmware (amdgpu/vegam_sdma.bin)
+  * "Vega M" SDMA1 firmware (amdgpu/vegam_sdma1.bin)
+  * "Vega M" SMC firmware (amdgpu/vegam_smc.bin)
+  * "Vega M" UVD firmware (amdgpu/vegam_uvd.bin)
+  * "Vega M" VCE firmware (amdgpu/vegam_vce.bin)
+  * Radeon HD 7700 series CE microcode (amdgpu/verde_ce.bin)
+  * Radeon HD 7700 series K SMC microcode (amdgpu/verde_k_smc.bin)
+  * Radeon HD 7700 series MC microcode (amdgpu/verde_mc.bin)
+  * Radeon HD 7700 series ME microcode (amdgpu/verde_me.bin)
+  * Radeon HD 7700 series PFP microcode (amdgpu/verde_pfp.bin)
+  * Radeon HD 7700 series RLC microcode (amdgpu/verde_rlc.bin)
+  * Radeon HD 7700 series SMC microcode (amdgpu/verde_smc.bin)
+  * Rage 128 CCE microcode (r128/r128_cce.bin)
+  * Radeon HD IGP 7500/7600 series ME microcode (radeon/ARUBA_me.bin)
+  * Radeon HD IGP 7500/7600 series PFP microcode (radeon/ARUBA_pfp.bin)
+  * Radeon HD IGP 7500/7600 series RLC microcode (radeon/ARUBA_rlc.bin)
+  * "Banks" K-2 SMC microcode (radeon/banks_k_2_smc.bin)
+  * Radeon HD 6800 series MC microcode (radeon/BARTS_mc.bin)
+  * Radeon HD 6800 series ME microcode (radeon/BARTS_me.bin)
+  * Radeon HD 6800 series PFP microcode (radeon/BARTS_pfp.bin)
+  * Radeon HD 6800 series SMC microcode (radeon/BARTS_smc.bin)
+  * Radeon HD 7790/8770/8950 CE microcode (radeon/BONAIRE_ce.bin)
+  * Radeon HD 7790/8770/8950 CE microcode (radeon/bonaire_ce.bin)
+  * Radeon HD 7790/8770/8950 K SMC microcode (radeon/bonaire_k_smc.bin)
+  * Radeon HD 7790/8770/8950 MC microcode, version 1
+    (radeon/BONAIRE_mc.bin)
+  * Radeon HD 7790/8770/8950 MC microcode (radeon/bonaire_mc.bin)
+  * Radeon HD 7790/8770/8950 MC microcode, version 2
+    (radeon/BONAIRE_mc2.bin)
+  * Radeon HD 7790/8770/8950 ME microcode (radeon/BONAIRE_me.bin)
+  * Radeon HD 7790/8770/8950 ME microcode (radeon/bonaire_me.bin)
+  * Radeon HD 7790/8770/8950 MEC microcode (radeon/BONAIRE_mec.bin)
+  * Radeon HD 7790/8770/8950 MEC microcode (radeon/bonaire_mec.bin)
+  * Radeon HD 7790/8770/8950 PFP microcode (radeon/BONAIRE_pfp.bin)
+  * Radeon HD 7790/8770/8950 PFP microcode (radeon/bonaire_pfp.bin)
+  * Radeon HD 7790/8770/8950 RLC microcode (radeon/BONAIRE_rlc.bin)
+  * Radeon HD 7790/8770/8950 RLC microcode (radeon/bonaire_rlc.bin)
+  * Radeon HD 7790/8770/8950 SDMA microcode (radeon/BONAIRE_sdma.bin)
+  * Radeon HD 7790/8770/8950 SDMA microcode (radeon/bonaire_sdma.bin)
+  * Radeon HD 7790/8770/8950 SDMA1 microcode (radeon/bonaire_sdma1.bin)
+  * Radeon HD 7790/8770/8950 series SMC microcode
+    (radeon/BONAIRE_smc.bin)
+  * Radeon HD 7790/8770/8950 series SMC microcode
+    (radeon/bonaire_smc.bin)
+  * Radeon HD 7790/8770/8950, 8100/8200/8300/8400 series, and
+    "Mullins"/"Beema" IGP UVD microcode (radeon/BONAIRE_uvd.bin)
+  * Radeon HD 7790/8770/8950 UVD microcode (radeon/bonaire_uvd.bin)
+  * Radeon HD VCE microcode (radeon/BONAIRE_vce.bin)
+  * Radeon HD 7790/8770/8950 VCE microcode (radeon/bonaire_vce.bin)
+  * Radeon HD 6300/6500/6800 series RLC microcode (radeon/BTC_rlc.bin)
+  * Radeon HD 6300 series MC microcode (radeon/CAICOS_mc.bin)
+  * Radeon HD 6300 series ME microcode (radeon/CAICOS_me.bin)
+  * Radeon HD 6300 series PFP microcode (radeon/CAICOS_pfp.bin)
+  * Radeon HD 6300 series SMC microcode (radeon/CAICOS_smc.bin)
+  * Radeon HD 6900 series MC microcode (radeon/CAYMAN_mc.bin)
+  * Radeon HD 6900 series ME microcode (radeon/CAYMAN_me.bin)
+  * Radeon HD 6900 series PFP microcode (radeon/CAYMAN_pfp.bin)
+  * Radeon HD 6900 series RLC microcode (radeon/CAYMAN_rlc.bin)
+  * Radeon HD 6900 series SMC microcode (radeon/CAYMAN_smc.bin)
+  * Radeon HD 5400 series ME microcode (radeon/CEDAR_me.bin)
+  * Radeon HD 5400 series PFP microcode (radeon/CEDAR_pfp.bin)
+  * Radeon HD 5400 series RLC microcode (radeon/CEDAR_rlc.bin)
+  * Radeon HD 5400 series SMC microcode (radeon/CEDAR_smc.bin)
+  * Radeon HD 5800/5900 series ME microcode (radeon/CYPRESS_me.bin)
+  * Radeon HD 5800/5900 series PFP microcode (radeon/CYPRESS_pfp.bin)
+  * Radeon HD 5800/5900 series RLC microcode (radeon/CYPRESS_rlc.bin)
+  * Radeon HD 5800/5900 series SMC microcode (radeon/CYPRESS_smc.bin)
+  * Radeon HD 5x00 series UVD microcode (radeon/CYPRESS_uvd.bin)
+  * Radeon HD 8500M series and R5 M200 CE microcode
+    (radeon/HAINAN_ce.bin)
+  * Radeon HD 8500M series and R5 M200 CE microcode
+    (radeon/hainan_ce.bin)
+  * Radeon HD 8500M series and R5 M200 K SMC microcode
+    (radeon/hainan_k_smc.bin)
+  * Radeon HD 8500M series and R5 M200 MC microcode, version 1
+    (radeon/HAINAN_mc.bin)
+  * Radeon HD 8500M series and R5 M200 MC microcode
+    (radeon/hainan_mc.bin)
+  * Radeon HD 8500M series and R5 M200 MC microcode, version 2
+    (radeon/HAINAN_mc2.bin)
+  * Radeon HD 8500M series and R5 M200 ME microcode
+    (radeon/HAINAN_me.bin)
+  * Radeon HD 8500M series and R5 M200 ME microcode
+    (radeon/hainan_me.bin)
+  * Radeon HD 8500M series and R5 M200 PFP microcode
+    (radeon/HAINAN_pfp.bin)
+  * Radeon HD 8500M series and R5 M200 PFP microcode
+    (radeon/hainan_pfp.bin)
+  * Radeon HD 8500M series and R5 M200 RLC microcode
+    (radeon/HAINAN_rlc.bin)
+  * Radeon HD 8500M series and R5 M200 RLC microcode
+    (radeon/hainan_rlc.bin)
+  * Radeon HD 8500M series and R5 M200 SMC microcode
+    (radeon/HAINAN_smc.bin)
+  * Radeon HD 8500M series and R5 M200 SMC microcode
+    (radeon/hainan_smc.bin)
+  * Radeon R9 290 series CE microcode (radeon/HAWAII_ce.bin)
+  * Radeon R9 290 series CE microcode (radeon/hawaii_ce.bin)
+  * Radeon R9 290 series K SMC microcode (radeon/hawaii_k_smc.bin)
+  * Radeon R9 290 series MC microcode, version 1 (radeon/HAWAII_mc.bin)
+  * Radeon R9 290 series MC microcode (radeon/hawaii_mc.bin)
+  * Radeon R9 290 series MC microcode, version 2 (radeon/HAWAII_mc2.bin)
+  * Radeon R9 290 series ME microcode (radeon/HAWAII_me.bin)
+  * Radeon R9 290 series ME microcode (radeon/hawaii_me.bin)
+  * Radeon R9 290 series MEC microcode (radeon/HAWAII_mec.bin)
+  * Radeon R9 290 series MEC microcode (radeon/hawaii_mec.bin)
+  * Radeon R9 290 series PFP microcode (radeon/HAWAII_pfp.bin)
+  * Radeon R9 290 series PFP microcode (radeon/hawaii_pfp.bin)
+  * Radeon R9 290 series RLC microcode (radeon/HAWAII_rlc.bin)
+  * Radeon R9 290 series RLC microcode (radeon/hawaii_rlc.bin)
+  * Radeon R9 290 series SDMA microcode (radeon/HAWAII_sdma.bin)
+  * Radeon R9 290 series SDMA microcode (radeon/hawaii_sdma.bin)
+  * Radeon R9 290 series SDMA microcode (radeon/hawaii_sdma1.bin)
+  * Radeon R9 290 series SMC microcode (radeon/HAWAII_smc.bin)
+  * Radeon R9 290 series SMC microcode (radeon/hawaii_smc.bin)
+  * Radeon R9 290 series UVD microcode (radeon/hawaii_uvd.bin)
+  * Radeon R9 290 series VCE microcode (radeon/hawaii_vce.bin)
+  * Radeon HD 5700 series ME microcode (radeon/JUNIPER_me.bin)
+  * Radeon HD 5700 series PFP microcode (radeon/JUNIPER_pfp.bin)
+  * Radeon HD 5700 series RLC microcode (radeon/JUNIPER_rlc.bin)
+  * Radeon HD 5700 series SMC microcode (radeon/JUNIPER_smc.bin)
+  * Radeon HD 8100/8200/8300/8400 series CE microcode
+    (radeon/KABINI_ce.bin)
+  * Radeon HD 8100/8200/8300/8400 series CE microcode
+    (radeon/kabini_ce.bin)
+  * Radeon HD 8100/8200/8300/8400 series ME microcode
+    (radeon/KABINI_me.bin)
+  * Radeon HD 8100/8200/8300/8400 series ME microcode
+    (radeon/kabini_me.bin)
+  * Radeon HD 8100/8200/8300/8400 series MEC microcode
+    (radeon/KABINI_mec.bin)
+  * Radeon HD 8100/8200/8300/8400 series MEC microcode
+    (radeon/kabini_mec.bin)
+  * Radeon HD 8100/8200/8300/8400 series PFP microcode
+    (radeon/KABINI_pfp.bin)
+  * Radeon HD 8100/8200/8300/8400 series PFP microcode
+    (radeon/kabini_pfp.bin)
+  * Radeon HD 8100/8200/8300/8400 series RLC microcode
+    (radeon/KABINI_rlc.bin)
+  * Radeon HD 8100/8200/8300/8400 series RLC microcode
+    (radeon/kabini_rlc.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA microcode
+    (radeon/KABINI_sdma.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA microcode
+    (radeon/kabini_sdma.bin)
+  * Radeon HD 8100/8200/8300/8400 series SDMA1 microcode
+    (radeon/kabini_sdma1.bin)
+  * Radeon HD 8100/8200/8300/8400 series UVD microcode
+    (radeon/kabini_uvd.bin)
+  * Radeon HD 8100/8200/8300/8400 series VCE microcode
+    (radeon/kabini_vce.bin)
+  * Radeon R5/R7 IGP 200 series CE microcode (radeon/KAVERI_ce.bin)
+  * Radeon R5/R7 IGP 200 series CE microcode (radeon/kaveri_ce.bin)
+  * Radeon R5/R7 IGP 200 series ME microcode (radeon/KAVERI_me.bin)
+  * Radeon R5/R7 IGP 200 series ME microcode (radeon/kaveri_me.bin)
+  * Radeon R5/R7 IGP 200 series MEC microcode (radeon/KAVERI_mec.bin)
+  * Radeon R5/R7 IGP 200 series MEC microcode, version 396
+    (radeon/kaveri_mec.bin)
+  * Radeon R5/R7 IGP 200 series MEC microcode, version 396
+    (radeon/kaveri_mec2.bin)
+  * Radeon R5/R7 IGP 200 series PFP microcode (radeon/KAVERI_pfp.bin)
+  * Radeon R5/R7 IGP 200 series PFP microcode (radeon/kaveri_pfp.bin)
+  * Radeon R5/R7 IGP 200 series RLC microcode (radeon/KAVERI_rlc.bin)
+  * Radeon R5/R7 IGP 200 series RLC microcode (radeon/kaveri_rlc.bin)
+  * Radeon R5/R7 IGP 200 series SDMA microcode (radeon/KAVERI_sdma.bin)
+  * Radeon R5/R7 IGP 200 series SDMA microcode (radeon/kaveri_sdma.bin)
+  * Radeon R5/R7 IGP 200 series SDMA1 microcode
+    (radeon/kaveri_sdma1.bin)
+  * Radeon R5/R7 IGP 200 series UVD microcode (radeon/kaveri_uvd.bin)
+  * Radeon R5/R7 IGP 200 series VCE microcode (radeon/kaveri_vce.bin)
+  * Radeon "Mullins"/"Beema" IGP CE microcode (radeon/MULLINS_ce.bin)
+  * Radeon "Mullins"/"Beema" IGP CE microcode (radeon/mullins_ce.bin)
+  * Radeon "Mullins"/"Beema" IGP ME microcode (radeon/MULLINS_me.bin)
+  * Radeon "Mullins"/"Beema" IGP ME microcode (radeon/mullins_me.bin)
+  * Radeon "Mullins"/"Beema" IGP MEC microcode (radeon/MULLINS_mec.bin)
+  * Radeon "Mullins"/"Beema" IGP MEC microcode (radeon/mullins_mec.bin)
+  * Radeon "Mullins"/"Beema" IGP PFP microcode (radeon/MULLINS_pfp.bin)
+  * Radeon "Mullins"/"Beema" IGP PFP microcode (radeon/mullins_pfp.bin)
+  * Radeon "Mullins"/"Beema" IGP RLC microcode (radeon/MULLINS_rlc.bin)
+  * Radeon "Mullins"/"Beema" IGP RLC microcode (radeon/mullins_rlc.bin)
+  * Radeon "Mullins"/"Beema" IGP SDMA microcode
+    (radeon/MULLINS_sdma.bin)
+  * Radeon "Mullins"/"Beema" IGP SDMA microcode
+    (radeon/mullins_sdma.bin)
+  * Radeon "Mullins"/"Beema" IGP SDMA1 microcode
+    (radeon/mullins_sdma1.bin)
+  * Radeon "Mullins"/"Beema" IGP UVD microcode (radeon/mullins_uvd.bin)
+  * Radeon "Mullins"/"Beema" IGP VCE microcode (radeon/mullins_vce.bin)
+  * Radeon HD 8500/8600/8700 series CE microcode (radeon/OLAND_ce.bin)
+  * Radeon HD 8500/8600/8700 series CE microcode (radeon/oland_ce.bin)
+  * Radeon HD 8500/8600/8700 series K SMC microcode
+    (radeon/oland_k_smc.bin)
+  * Radeon HD 8500/8600/8700 series MC microcode, version 1
+    (radeon/OLAND_mc.bin)
+  * Radeon HD 8500/8600/8700 series MC microcode (radeon/oland_mc.bin)
+  * Radeon HD 8500/8600/8700 series MC microcode, version 2
+    (radeon/OLAND_mc2.bin)
+  * Radeon HD 8500/8600/8700 series ME microcode (radeon/OLAND_me.bin)
+  * Radeon HD 8500/8600/8700 series ME microcode (radeon/oland_me.bin)
+  * Radeon HD 8500/8600/8700 series PFP microcode (radeon/OLAND_pfp.bin)
+  * Radeon HD 8500/8600/8700 series PFP microcode (radeon/oland_pfp.bin)
+  * Radeon HD 8500/8600/8700 series RLC microcode (radeon/OLAND_rlc.bin)
+  * Radeon HD 8500/8600/8700 series RLC microcode (radeon/oland_rlc.bin)
+  * Radeon HD 8500/8600/8700 series SMC microcode (radeon/OLAND_smc.bin)
+  * Radeon HD 8500/8600/8700 series SMC microcode (radeon/oland_smc.bin)
+  * Radeon HD IGP 6200/6300/7300 series ME microcode
+    (radeon/PALM_me.bin)
+  * Radeon HD IGP 6200/6300/7300 series PFP microcode
+    (radeon/PALM_pfp.bin)
+  * Radeon HD 7800 series CE microcode (radeon/PITCAIRN_ce.bin)
+  * Radeon HD 7800 series CE microcode (radeon/pitcairn_ce.bin)
+  * Radeon HD 7800 series K SMC microcode (radeon/pitcairn_k_smc.bin)
+  * Radeon HD 7800 series MC microcode, version 1
+    (radeon/PITCAIRN_mc.bin)
+  * Radeon HD 7800 series MC microcode (radeon/pitcairn_mc.bin)
+  * Radeon HD 7800 series MC microcode, version 2
+    (radeon/PITCAIRN_mc2.bin)
+  * Radeon HD 7800 series ME microcode (radeon/PITCAIRN_me.bin)
+  * Radeon HD 7800 series ME microcode (radeon/pitcairn_me.bin)
+  * Radeon HD 7800 series PFP microcode (radeon/PITCAIRN_pfp.bin)
+  * Radeon HD 7800 series PFP microcode (radeon/pitcairn_pfp.bin)
+  * Radeon HD 7800 series RLC microcode (radeon/PITCAIRN_rlc.bin)
+  * Radeon HD 7800 series RLC microcode (radeon/pitcairn_rlc.bin)
+  * Radeon HD 7800 series SMC microcode (radeon/PITCAIRN_smc.bin)
+  * Radeon HD 7800 series SMC microcode (radeon/pitcairn_smc.bin)
+  * Radeon R100-family CP microcode (radeon/R100_cp.bin)
+  * Radeon R200-family CP microcode (radeon/R200_cp.bin)
+  * Radeon R300-family CP microcode (radeon/R300_cp.bin)
+  * Radeon R400-family CP microcode (radeon/R420_cp.bin)
+  * Radeon R500-family CP microcode (radeon/R520_cp.bin)
+  * Radeon R600 ME microcode (radeon/R600_me.bin)
+  * Radeon R600 PFP microcode (radeon/R600_pfp.bin)
+  * Radeon R600-family RLC microcode (radeon/R600_rlc.bin)
+  * Radeon R600 UVD microcode (radeon/R600_uvd.bin)
+  * Radeon R700-family RLC microcode (radeon/R700_rlc.bin)
+  * Radeon HD 5500/5600 series ME microcode (radeon/REDWOOD_me.bin)
+  * Radeon HD 5500/5600 series PFP microcode (radeon/REDWOOD_pfp.bin)
+  * Radeon HD 5500/5600 series RLC microcode (radeon/REDWOOD_rlc.bin)
+  * Radeon HD 5500/5600 series SMC microcode (radeon/REDWOOD_smc.bin)
+  * Radeon RS600 CP microcode (radeon/RS600_cp.bin)
+  * Radeon RS690 CP microcode (radeon/RS690_cp.bin)
+  * Radeon RS780 ME microcode (radeon/RS780_me.bin)
+  * Radeon RS780 PFP microcode (radeon/RS780_pfp.bin)
+  * Radeon RS780 UVD microcode (radeon/RS780_uvd.bin)
+  * Radeon RV610 ME microcode (radeon/RV610_me.bin)
+  * Radeon RV610 PFP microcode (radeon/RV610_pfp.bin)
+  * Radeon RV620 ME microcode (radeon/RV620_me.bin)
+  * Radeon RV620 PFP microcode (radeon/RV620_pfp.bin)
+  * Radeon RV630 ME microcode (radeon/RV630_me.bin)
+  * Radeon RV630 PFP microcode (radeon/RV630_pfp.bin)
+  * Radeon RV635 ME microcode (radeon/RV635_me.bin)
+  * Radeon RV635 PFP microcode (radeon/RV635_pfp.bin)
+  * Radeon RV670 ME microcode (radeon/RV670_me.bin)
+  * Radeon RV670 PFP microcode (radeon/RV670_pfp.bin)
+  * Radeon RV710 ME microcode (radeon/RV710_me.bin)
+  * Radeon RV710 PFP microcode (radeon/RV710_pfp.bin)
+  * Radeon RV710 SMC microcode (radeon/RV710_smc.bin)
+  * Radeon RV710/RV730/RV740 UVD microcode (radeon/RV710_uvd.bin)
+  * Radeon RV730/RV740 ME microcode (radeon/RV730_me.bin)
+  * Radeon RV730/RV740 PFP microcode (radeon/RV730_pfp.bin)
+  * Radeon RV730 SMC microcode (radeon/RV730_smc.bin)
+  * Radeon RV740 SMC microcode (radeon/RV740_smc.bin)
+  * Radeon RV770 ME microcode (radeon/RV770_me.bin)
+  * Radeon RV770 PFP microcode (radeon/RV770_pfp.bin)
+  * Radeon RV770 SMC microcode (radeon/RV770_smc.bin)
+  * Radeon RV770 UVD microcode (radeon/RV770_uvd.bin)
+  * Radeon "SI58" MC microcode (radeon/si58_mc.bin)
+  * Radeon HD 6370D/6380G/6410D ME microcode (radeon/SUMO2_me.bin)
+  * Radeon HD 6370D/6380G/6410D PFP microcode (radeon/SUMO2_pfp.bin)
+  * Radeon HD IGP 6400/6500/6600 series ME microcode
+    (radeon/SUMO_me.bin)
+  * Radeon HD IGP 6400/6500/6600 series PFP microcode
+    (radeon/SUMO_pfp.bin)
+  * Radeon HD IGP 6200/6300/6400/6500/6600/7300 series RLC microcode
+    (radeon/SUMO_rlc.bin)
+  * Radeon HD 6x00/7500 series and IGP 6x00/7300 series UVD microcode
+    (radeon/SUMO_uvd.bin)
+  * Radeon HD 7900 series CE microcode (radeon/TAHITI_ce.bin)
+  * Radeon HD 7900 series CE microcode (radeon/tahiti_ce.bin)
+  * Radeon HD 7900 series K SMC microcode (radeon/tahiti_k_smc.bin)
+  * Radeon HD 7900 series MC microcode, version 1 (radeon/TAHITI_mc.bin)
+  * Radeon HD 7900 series MC microcode (radeon/tahiti_mc.bin)
+  * Radeon HD 7900 series MC microcode, version 2
+    (radeon/TAHITI_mc2.bin)
+  * Radeon HD 7900 series ME microcode (radeon/TAHITI_me.bin)
+  * Radeon HD 7900 series ME microcode (radeon/tahiti_me.bin)
+  * Radeon HD 7900 series PFP microcode (radeon/TAHITI_pfp.bin)
+  * Radeon HD 7900 series PFP microcode (radeon/tahiti_pfp.bin)
+  * Radeon HD 7900 series RLC microcode (radeon/TAHITI_rlc.bin)
+  * Radeon HD 7900 series RLC microcode (radeon/tahiti_rlc.bin)
+  * Radeon HD 7900 series SMC microcode (radeon/TAHITI_smc.bin)
+  * Radeon HD 7900 series SMC microcode (radeon/tahiti_smc.bin)
+  * Radeon HD 7900 series UVD microcode (radeon/TAHITI_uvd.bin)
+  * Radeon HD 7900 series VCE microcode (radeon/TAHITI_vce.bin)
+  * Radeon HD 6500/6600/7500 series MC microcode (radeon/TURKS_mc.bin)
+  * Radeon HD 6500/6600/7500 series ME microcode (radeon/TURKS_me.bin)
+  * Radeon HD 6500/6600/7500 series PFP microcode (radeon/TURKS_pfp.bin)
+  * Radeon HD 6500/6600/7500 series SMC microcode (radeon/TURKS_smc.bin)
+  * Radeon HD 7700 series CE microcode (radeon/VERDE_ce.bin)
+  * Radeon HD 7700 series CE microcode (radeon/verde_ce.bin)
+  * Radeon HD 7700 series K SMC microcode (radeon/verde_k_smc.bin)
+  * Radeon HD 7700 series MC microcode, version 1 (radeon/VERDE_mc.bin)
+  * Radeon HD 7700 series MC microcode (radeon/verde_mc.bin)
+  * Radeon HD 7700 series MC microcode, version 2 (radeon/VERDE_mc2.bin)
+  * Radeon HD 7700 series ME microcode (radeon/VERDE_me.bin)
+  * Radeon HD 7700 series ME microcode (radeon/verde_me.bin)
+  * Radeon HD 7700 series PFP microcode (radeon/VERDE_pfp.bin)
+  * Radeon HD 7700 series PFP microcode (radeon/verde_pfp.bin)
+  * Radeon HD 7700 series RLC microcode (radeon/VERDE_rlc.bin)
+  * Radeon HD 7700 series RLC microcode (radeon/verde_rlc.bin)
+  * Radeon HD 7700 series SMC microcode (radeon/VERDE_smc.bin)
+  * Radeon HD 7700 series SMC microcode (radeon/verde_smc.bin)
+
+Package: firmware-atheros
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 10382
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-atheros_20190114-1+bsos1_all.deb
+Size: 3916886
+SHA256: 492e070ff35fad78fa82173be7ef60fa010c55dcdbc17ebf13fa423d149b0f5d
+SHA1: f138b192efcae3ad576ad745c5a69ae64b91b7d9
+MD5sum: 958b4bbfb6f58efb6b7976030d197ed6
+Description: Binary firmware for Atheros wireless cards
+ This package contains the binary firmware for USB wireless network and
+ Bluetooth cards supported by the ar5523, ath3k, ath6kl_sdio, ath6kl_usb,
+ ath9k_htc, ath10k, or wilc6210 drivers.
+ .
+ Contents:
+  * Atheros AR3012 rev 01020001 patch (ar3k/AthrBT_0x01020001.dfu)
+  * Atheros AR3012 rev 01020200 patch (ar3k/AthrBT_0x01020200.dfu)
+  * Atheros AR3012 rev 01020201 patch, version 170
+    (ar3k/AthrBT_0x01020201.dfu)
+  * Atheros AR3012 rev 11020000 patch (ar3k/AthrBT_0x11020000.dfu)
+  * Atheros AR3012 rev 11020100 patch (ar3k/AthrBT_0x11020100.dfu)
+  * Atheros AR3012 rev 31010000 patch (ar3k/AthrBT_0x31010000.dfu)
+  * Atheros AR3012 rev 31010100 patch (ar3k/AthrBT_0x31010100.dfu)
+  * Atheros AR3012 rev 41020000 patch (ar3k/AthrBT_0x41020000.dfu)
+  * Atheros AR3012 rev 01020001 config (ar3k/ramps_0x01020001_26.dfu)
+  * Atheros AR3012 rev 01020200 26 MHz config
+    (ar3k/ramps_0x01020200_26.dfu)
+  * Atheros AR3012 rev 01020200 40 MHz config
+    (ar3k/ramps_0x01020200_40.dfu)
+  * Atheros AR3012 rev 01020201 26 MHz config
+    (ar3k/ramps_0x01020201_26.dfu)
+  * Atheros AR3012 rev 01020201 40 MHz config
+    (ar3k/ramps_0x01020201_40.dfu)
+  * Atheros AR3012 rev 11020000 config (ar3k/ramps_0x11020000_40.dfu)
+  * Atheros AR3012 rev 11020100 config (ar3k/ramps_0x11020100_40.dfu)
+  * Atheros AR3012 rev 31010000 config (ar3k/ramps_0x31010000_40.dfu)
+  * Atheros AR3012 rev 31010100 config (ar3k/ramps_0x31010100_40.dfu)
+  * Atheros AR3012 rev 41020000 config (ar3k/ramps_0x41020000_40.dfu)
+  * Atheros AR5523 firmware (ar5523.bin)
+  * Atheros AR7010 rev 1.0 firmware (ar7010.fw)
+  * Atheros AR7010 rev 1.1 firmware (ar7010_1_1.fw)
+  * Atheros AR9271 firmware (ar9271.fw)
+  * Qualcomm Atheros QCA4019 rev 1.0 board configuration
+    (ath10k/QCA4019/hw1.0/board-2.bin)
+  * Qualcomm Atheros QCA4019 rev 1.0 firmware, version 10.4-3.6-00140
+    (ath10k/QCA4019/hw1.0/firmware-5.bin)
+  * Qualcomm Atheros QCA6174 rev 2.1 board configuration, version 1
+    (ath10k/QCA6174/hw2.1/board.bin)
+  * Qualcomm Atheros QCA6174 rev 2.1 board configuration, version 2
+    (ath10k/QCA6174/hw2.1/board-2.bin)
+  * Qualcomm Atheros QCA6174 rev 2.1 firmware, version
+    SW_RM.1.1.1-00157-QCARMSWPZ-1 (ath10k/QCA6174/hw2.1/firmware-5.bin)
+  * Qualcomm Atheros QCA6174 rev 3.0 board configuration, version 1
+    (ath10k/QCA6174/hw3.0/board.bin)
+  * Qualcomm Atheros QCA6174 rev 3.0 board configuration
+    (ath10k/QCA6174/hw3.0/board-2.bin)
+  * Qualcomm Atheros QCA6174 rev 3.0 firmware, version
+    WLAN.RM.2.0-00180-QCARMSWPZ-1 (ath10k/QCA6174/hw3.0/firmware-4.bin)
+  * Qualcomm Atheros QCA6174 rev 3.0 firmware, version
+    WLAN.RM.4.4.1-00079-QCARMSWPZ-1
+    (ath10k/QCA6174/hw3.0/firmware-6.bin)
+  * Qualcomm Atheros QCA9377 rev 1.0 board configuration, version 1
+    (ath10k/QCA9377/hw1.0/board.bin)
+  * Qualcomm Atheros QCA9377 rev 1.0 board configuration, version 2
+    (ath10k/QCA9377/hw1.0/board-2.bin)
+  * Qualcomm Atheros QCA9377 rev 1.0 firmware, version
+    WLAN.TF.1.0-00002-QCATFSWPZ-5 (ath10k/QCA9377/hw1.0/firmware-5.bin)
+  * Qualcomm Atheros QCA9887 rev 1.0 board configuration, version 1
+    (ath10k/QCA9887/hw1.0/board.bin)
+  * Qualcomm Atheros QCA9887 rev 1.0 firmware, version 10.2.4-1.0-00041
+    (ath10k/QCA9887/hw1.0/firmware-5.bin)
+  * Qualcomm Atheros QCA9888 rev 2.0 board configuration, version 2
+    (ath10k/QCA9888/hw2.0/board-2.bin)
+  * Qualcomm Atheros QCA9888 rev 2.0 firmware, version 10.4-3.6-00140
+    (ath10k/QCA9888/hw2.0/firmware-5.bin)
+  * Qualcomm Atheros QCA988X board configuration, version 1
+    (ath10k/QCA988X/hw2.0/board.bin)
+  * Qualcomm Atheros QCA988X firmware, version 10.2.4.45
+    (ath10k/QCA988X/hw2.0/firmware-4.bin)
+  * Qualcomm Atheros QCA988X firmware, version 10.2.4-1.0-00041
+    (ath10k/QCA988X/hw2.0/firmware-5.bin)
+  * Qualcomm Atheros QCA9984 rev 1.0 board configuration, version 2
+    (ath10k/QCA9984/hw1.0/board-2.bin)
+  * Qualcomm Atheros QCA9984 rev 1.0 firmware, version
+    10.4-3.6.0.1-00003 (ath10k/QCA9984/hw1.0/firmware-5.bin)
+  * Qualcomm Atheros QCA99X0 board configuration, version 1
+    (ath10k/QCA99X0/hw2.0/board.bin)
+  * Qualcomm Atheros QCA99X0 firmware, version 10.4.1.00030-1
+    (ath10k/QCA99X0/hw2.0/firmware-5.bin)
+  * Atheros AR3011 firmware (ath3k-1.fw)
+  * ath6k/AR6003.1/hw2.1.1/athwlan.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.SD31.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.SD32.bin
+  * ath6k/AR6003.1/hw2.1.1/bdata.WB31.bin
+  * ath6k/AR6003.1/hw2.1.1/data.patch.bin
+  * ath6k/AR6003.1/hw2.1.1/endpointping.bin
+  * ath6k/AR6003.1/hw2.1.1/otp.bin
+  * ath6k/AR6003/hw1.0/athwlan.bin.z77
+  * ath6k/AR6003/hw1.0/bdata.SD31.bin
+  * ath6k/AR6003/hw1.0/bdata.SD32.bin
+  * ath6k/AR6003/hw1.0/bdata.WB31.bin
+  * ath6k/AR6003/hw1.0/data.patch.bin
+  * ath6k/AR6003/hw1.0/otp.bin.z77
+  * ath6k/AR6003/hw2.0/athwlan.bin.z77
+  * ath6k/AR6003/hw2.0/bdata.SD31.bin
+  * ath6k/AR6003/hw2.0/bdata.SD32.bin
+  * ath6k/AR6003/hw2.0/bdata.WB31.bin
+  * ath6k/AR6003/hw2.0/data.patch.bin
+  * ath6k/AR6003/hw2.0/otp.bin.z77
+  * ath6k/AR6003/hw2.1.1/athwlan.bin
+  * ath6k/AR6003/hw2.1.1/bdata.SD31.bin
+  * ath6k/AR6003/hw2.1.1/bdata.SD32.bin
+  * ath6k/AR6003/hw2.1.1/bdata.WB31.bin
+  * ath6k/AR6003/hw2.1.1/data.patch.bin
+  * ath6k/AR6003/hw2.1.1/endpointping.bin
+  * ath6k/AR6003/hw2.1.1/fw-2.bin
+  * ath6k/AR6003/hw2.1.1/fw-3.bin
+  * ath6k/AR6003/hw2.1.1/otp.bin
+  * ath6k/AR6004/hw1.2/bdata.bin
+  * ath6k/AR6004/hw1.2/fw-2.bin
+  * ath6k/AR6004/hw1.3/bdata.bin
+  * ath6k/AR6004/hw1.3/fw-3.bin
+  * Atheros AR7010 firmware, version 1.4.0 (ath9k_htc/htc_7010-1.4.0.fw)
+  * Atheros AR9271 firmware, version 1.4.0 (ath9k_htc/htc_9271-1.4.0.fw)
+  * Atheros AR7010 firmware, version 1.3.1 (htc_7010.fw)
+  * Atheros AR9271 firmware, version 1.3.1 (htc_9271.fw)
+  * Qualcomm Atheros QCA61x4 version 3.0 UART BT NVM configuration
+    (qca/nvm_00130300.bin)
+  * Qualcomm Atheros QCA61x4 version 3.2 UART BT NVM configuration
+    (qca/nvm_00130302.bin)
+  * Qualcomm Atheros QCA61x4 version 2.0 USB BT NVM configuration
+    (qca/nvm_usb_00000200.bin)
+  * Qualcomm Atheros QCA61x4 version 2.1 USB BT NVM configuration
+    (qca/nvm_usb_00000201.bin)
+  * Qualcomm Atheros QCA61x4 version 3.0 USB BT NVM configuration
+    (qca/nvm_usb_00000300.bin)
+  * Qualcomm Atheros QCA61x4 version 3.2 USB BT NVM configuration
+    (qca/nvm_usb_00000302.bin)
+  * Qualcomm Atheros QCA61x4 version 3.0 UART BT rampatch
+    (qca/rampatch_00130300.bin)
+  * Qualcomm Atheros QCA61x4 version 3.2 UART BT rampatch
+    (qca/rampatch_00130302.bin)
+  * Qualcomm Atheros QCA61x4 version 2.0 USB BT rampatch
+    (qca/rampatch_usb_00000200.bin)
+  * Qualcomm Atheros QCA61x4 version 2.1 USB BT rampatch
+    (qca/rampatch_usb_00000201.bin)
+  * Qualcomm Atheros QCA61x4 version 3.0 USB BT rampatch
+    (qca/rampatch_usb_00000300.bin)
+  * Qualcomm Atheros QCA61x4 version 3.2 USB BT rampatch
+    (qca/rampatch_usb_00000302.bin)
+  * Qualcomm Atheros Wil62x0 default board parameters, version 5.2.0.18
+    (wil6210.brd)
+  * Qualcomm Atheros Wil62x0 firmware, version 5.2.0.18 (wil6210.fw)
+
+Package: firmware-bnx2
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 468
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-bnx2_20190114-1+bsos1_all.deb
+Size: 102698
+SHA256: 98e15f3d3d692ab62b64c9e540f44e20d284685959497ffd1596344271719dc3
+SHA1: 894485536514a4f92c4982848566778d97792eb7
+MD5sum: 3887c3b08efe8fd0288faa4056882717
+Description: Binary firmware for Broadcom NetXtremeII
+ This package contains the binary firmware for Broadcom NetXtremeII network
+ adapters supported by the bnx2 driver.
+ .
+ Contents:
+  * bnx2/bnx2-rv2p-06-6.0.15.fw
+  * Broadcom NetXtremeII 5709/5716 firmware (rv2p), version Linux 2.6.37
+    (bnx2/bnx2-rv2p-09-6.0.17.fw)
+  * Broadcom NetXtremeII 5709 A0/A1 firmware (rv2p), version Linux
+    2.6.37 (bnx2/bnx2-rv2p-09ax-6.0.17.fw)
+  * Broadcom NetXtremeII 5706/5708 firmware (mips), version Linux 2.6.38
+    (bnx2/bnx2-mips-06-6.2.1.fw)
+  * Broadcom NetXtremeII 5706/5708 firmware (mips), version Linux 3.3
+    (bnx2/bnx2-mips-06-6.2.3.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (mips), version Linux 2.6.39
+    (bnx2/bnx2-mips-09-6.2.1a.fw)
+  * Broadcom NetXtremeII 5709/5716 firmware (mips), version Linux 3.3
+    (bnx2/bnx2-mips-09-6.2.1b.fw)
+
+Package: firmware-bnx2x
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 3255
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-bnx2x_20190114-1+bsos1_all.deb
+Size: 2819866
+SHA256: ee7fa4ab5cfb9842e819719bb93330b029d856ad7dd5428a3bc576d64522d914
+SHA1: b3a7b65ac01646a8e68b6a708f31aecab494bd71
+MD5sum: 7ee6036dc0dd64ac3c6928bb0b5d1751
+Description: Binary firmware for Broadcom NetXtreme II 10Gb
+ This package contains the binary firmware for Broadcom NetXtreme II 10Gb
+ network adapters supported by the bnx2x driver.
+ .
+ Contents:
+  * Broadcom NetXtreme II 10Gb 57710, version 7.0.29.0
+    (bnx2x/bnx2x-e1-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.0.29.0
+    (bnx2x/bnx2x-e2-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.0.29.0
+    (bnx2x/bnx2x-e1h-7.0.29.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.8.19.0
+    (bnx2x/bnx2x-e1-7.8.19.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.8.19.0
+    (bnx2x/bnx2x-e2-7.8.19.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.8.19.0
+    (bnx2x/bnx2x-e1h-7.8.19.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.10.51.0
+    (bnx2x/bnx2x-e1-7.10.51.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.10.51.0
+    (bnx2x/bnx2x-e2-7.10.51.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.10.51.0
+    (bnx2x/bnx2x-e1h-7.10.51.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.12.30.0
+    (bnx2x/bnx2x-e1-7.12.30.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.12.30.0
+    (bnx2x/bnx2x-e1h-7.12.30.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.12.30.0
+    (bnx2x/bnx2x-e2-7.12.30.0.fw)
+  * Broadcom NetXtreme II 10Gb 57710, version 7.13.1.0
+    (bnx2x/bnx2x-e1-7.13.1.0.fw)
+  * Broadcom NetXtreme II 10Gb 57711, version 7.13.1.0
+    (bnx2x/bnx2x-e1h-7.13.1.0.fw)
+  * Broadcom NetXtreme II 10Gb 57712, version 7.13.1.0
+    (bnx2x/bnx2x-e2-7.13.1.0.fw)
+
+Package: firmware-brcm80211
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 15277
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-brcm80211_20190114-1+bsos1_all.deb
+Size: 4508640
+SHA256: 6bb49413847ca9ebf2e24cc82f5d0687c5383a9f75620bc262cb88b8e2f43dbe
+SHA1: cf0d47a818e04bc071117758b3c1c1d319f71c81
+MD5sum: ac90c0392443475ebfb7c86ac53a0c71
+Description: Binary firmware for Broadcom/Cypress 802.11 wireless cards
+ This package contains the binary firmware for wireless network cards
+ supported by the brcmsmac or brcmfmac driver.
+ .
+ Contents:
+  * Broadcom 802.11 firmware, version 610.812 (brcm/bcm43xx-0.fw)
+  * Broadcom 802.11 firmware header, version 610.812
+    (brcm/bcm43xx_hdr-0.fw)
+  * Broadcom BCM43143 USB firmware (brcm/brcmfmac43143.bin)
+  * Broadcom BCM43143 SDIO firmware (brcm/brcmfmac43143-sdio.bin)
+  * Broadcom BCM43236 firmware (brcm/brcmfmac43236b.bin)
+  * Broadcom BCM43241 rev 0-3 firmware (brcm/brcmfmac43241b0-sdio.bin)
+  * Broadcom BCM43241 rev 4 firmware (brcm/brcmfmac43241b4-sdio.bin)
+  * Broadcom BCM43241 rev 5+ firmware (brcm/brcmfmac43241b5-sdio.bin)
+  * Broadcom BCM43242 firmware (brcm/brcmfmac43242a.bin)
+  * Broadcom BCM4329 firmware (brcm/brcmfmac4329-sdio.bin)
+  * Broadcom BCM4330 firmware (brcm/brcmfmac4330-sdio.bin)
+  * Broadcom BCM4334 firmware (brcm/brcmfmac4334-sdio.bin)
+  * Broadcom BCM43340 firmware (brcm/brcmfmac43340-sdio.bin)
+  * Broadcom BCM4335 firmware (brcm/brcmfmac4335-sdio.bin)
+  * Broadcom BCM43362 firmware (brcm/brcmfmac43362-sdio.bin)
+  * Broadcom BCM4339 firmware (brcm/brcmfmac4339-sdio.bin)
+  * Broadcom BCM43455 firmware (brcm/brcmfmac43455-sdio.bin)
+  * Broadcom BCM43430 rev 0 firmware (brcm/brcmfmac43430a0-sdio.bin)
+  * Broadcom BCM43430 rev 1+ firmware (brcm/brcmfmac43430-sdio.bin)
+  * Broadcom BCM4350 rev 0-4 firmware (brcm/brcmfmac4350-pcie.bin)
+  * Broadcom BCM4350 rev 5+ firmware (brcm/brcmfmac4350c2-pcie.bin)
+  * Broadcom BCM4354 firmware (brcm/brcmfmac4354-sdio.bin)
+  * Broadcom BCM4356-PCIe firmware (brcm/brcmfmac4356-pcie.bin)
+  * Broadcom BCM4356-SDIO firmware] (brcm/brcmfmac4356-sdio.bin)
+  * Broadcom BCM43569 firmware (brcm/brcmfmac43569.bin)
+  * Broadcom BCM43570 firmware (brcm/brcmfmac43570-pcie.bin)
+  * Broadcom BCM4358 firmware (brcm/brcmfmac4358-pcie.bin)
+  * Broadcom BCM43602 AP-mode firmware (brcm/brcmfmac43602-pcie.ap.bin)
+  * Broadcom BCM43602 firmware (brcm/brcmfmac43602-pcie.bin)
+  * Broadcom BCM4366 firmware (brcm/brcmfmac4366b-pcie.bin)
+  * Broadcom BCM4371 firmware (brcm/brcmfmac4371-pcie.bin)
+  * Cypress CYW4373-USB firmware (brcm/brcmfmac4373.bin)
+  * Cypress CYW4373-SDIO firmware (brcm/brcmfmac4373-sdio.bin)
+
+Package: firmware-cavium
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 5018
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-cavium_20190114-1+bsos1_all.deb
+Size: 642622
+SHA256: 7d4676b7285644240c7d2d5bad75ef4a4ac7d9fdff6564c048aa8a8d29ed4b76
+SHA1: 21d11760047687cb16c6b117ea550cf336fdae5e
+MD5sum: 36ab7877028b676e27ae1f93ae7afacd
+Description: Binary firmware for Cavium Ethernet adapters
+ This package contains the binary firmware for Cavium crypto and Ethernet
+ adapters supported by the nitrox and liquidio drivers.
+ .
+ Contents:
+  * Cavium CNN55XX firmware, version 10 (cavium/cnn55xx_se.fw)
+  * Cavium LiquidIO 210Nv firmware, version 1.7.2
+    (liquidio/lio_210nv_nic.bin)
+  * Cavium LiquidIO 210Sv firmware, version 1.7.2
+    (liquidio/lio_210sv_nic.bin)
+  * Cavium LiquidIO 23xx firmware, version 1.7.2
+    (liquidio/lio_23xx_nic.bin)
+  * Cavium LiquidIO 410Nv firmware, version 1.7.2
+    (liquidio/lio_410nv_nic.bin)
+
+Package: firmware-intel-sound
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 4278
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-intel-sound_20190114-1+bsos1_all.deb
+Size: 759906
+SHA256: dd5683c881d0dca72c7340a3fa3feec65812f4e42d719eab4aaaff37a6562c8c
+SHA1: 831d99967195dd87af85eea7257bf42cd8c18a77
+MD5sum: f329d4b581a18a8501efb53f4f08afce
+Description: Binary firmware for Intel sound DSPs
+ This package contains the binary firmware for Intel SST sound DSPs
+ supported by the snd-soc-sst-acpi or snd-intel-sst-acpi driver.
+ .
+ Contents:
+  * Intel "Broadwell" SST DSP firmware, version 8.4.1.77
+    (intel/IntcSST2.bin)
+  * Intel "Broxton" SST DSP firmware, version 9.22.01.3366_157
+    (intel/dsp_fw_bxtn_v3366.bin, intel/dsp_fw_bxtn.bin)
+  * Intel "Cannonlake" SST DSP firmware, version 10.23.00.1858
+    (intel/dsp_fw_cnl_v1858.bin, intel/dsp_fw_cnl.bin)
+  * Intel "Geminilake" SST DSP firmware, version 9.22.01.3366_157
+    (intel/dsp_fw_glk_v3366.bin, intel/dsp_fw_glk.bin)
+  * Intel "Kabylake" SST DSP firmware, version 9.21.00.3402_161
+    (intel/dsp_fw_kbl_v3402.bin, intel/dsp_fw_kbl.bin)
+  * Intel "Kabylake" SST DSP firmware, version 9.21.00.3420_163
+    (intel/dsp_fw_kbl_v3420.bin)
+  * Intel "Skylake" SST DSP firmware, version 9.21.00.3402_161
+    (intel/dsp_fw_release_v3402.bin, intel/dsp_fw_release.bin)
+  * Intel "Bay Trail" SST DSP firmware
+    (intel/fw_sst_0f28.bin-48kHz_i2s_master)
+  * Intel "Bay Trail" SST DSP firmware, version 01.0C.00.01
+    (intel/fw_sst_0f28.bin)
+  * Intel "Cherry Trail"/"Braswell" SST DSP firmware, version
+    01.0B.02.02 (intel/fw_sst_22a8.bin)
+
+Package: firmware-intelwimax
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 4084
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-intelwimax_20190114-1+bsos1_all.deb
+Size: 1198874
+SHA256: 17e99fd6d3eddf580c0fcabcc5272b2841bb8dd93b2531916379839df3484cb3
+SHA1: 3744d27b4d26baec5c7d6988581d0a9ac14427fd
+MD5sum: 6caf9775db37f64414666ca1d010dcb3
+Description: Binary firmware for Intel WiMAX Connection
+ This package contains the binary firmware for Intel WiMAX Connection
+ devices supported by the i2400m-usb driver.
+ .
+ Contents:
+  * Intel WiMAX Connection 2400 USB firmware, version 1.4
+    (i2400m-fw-usb-1.4.sbcf)
+  * Intel WiMAX Connection 2400 USB firmware, version 1.5
+    (i2400m-fw-usb-1.5.sbcf)
+  * Intel WiMAX/WiFi Link 6050 USB firmware, version 1.5
+    (i6050-fw-usb-1.5.sbcf)
+
+Package: firmware-ipw2x00
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1239
+Pre-Depends: debconf | debconf-2.0
+Depends: debconf (>= 0.5) | debconf-2.0
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: http://ipw2100.sourceforge.net/firmware.php, http://ipw2200.sourceforge.net/firmware.php
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ipw2x00_20190114-1+bsos1_all.deb
+Size: 253556
+SHA256: c4b42d132d7a3b23bd3660e0b39c0d79c43d90ccb6a42fdf7fe5dfc41c749a69
+SHA1: bfd2f308109c443dcc2ef16992a030a7af3c6b84
+MD5sum: a5b1b1681ffb7e1188635cdce63ff46d
+Description: Binary firmware for Intel Pro Wireless 2100, 2200 and 2915
+ This package contains the binary firmware for Intel Pro Wireless 2100,
+ 2200 and 2915 cards supported by the ipw2100 and ipw2200 drivers.
+ .
+ Contents:
+  * Intel Pro Wireless 2100 firmware (bootstrap), version 1.3
+    (ipw2100-1.3.fw)
+  * Intel Pro Wireless 2100 firmware (ibss mode), version 1.3
+    (ipw2100-1.3-i.fw)
+  * Intel Pro Wireless 2100 firmware (monitor mode), version 1.3
+    (ipw2100-1.3-p.fw)
+  * Intel Pro Wireless 2200/2915 firmware (bss), version 3.1
+    (ipw2200-bss.fw)
+  * Intel Pro Wireless 2200/2915 firmware (ibss), version 3.1
+    (ipw2200-ibss.fw)
+  * Intel Pro Wireless 2200/2915 firmware (snf), version 3.1
+    (ipw2200-sniffer.fw)
+ .
+ This firmware is covered by the Intel Pro Wireless 2100 and 2200/2915
+ License.  You must agree to the terms of this license before it is
+ installed.
+
+Package: firmware-ivtv
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 879
+Pre-Depends: debconf | debconf-2.0
+Depends: debconf (>= 0.5) | debconf-2.0
+Recommends: firmware-linux-nonfree (>= 0.38~)
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://web.archive.org/web/20150508162618/http://dl.ivtvdriver.org:80/ivtv/firmware/
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ivtv_20190114-1+bsos1_all.deb
+Size: 109776
+SHA256: c18edef053f9e1bcada7470db1fc0ca5230bb8c367cf3ce2e3dc77cb99606e4a
+SHA1: 5cd992f0d35c8ecf474482e968993699adce28f3
+MD5sum: fc537850b7376f77e6cdca211b78bb4c
+Description: Binary firmware for iTVC15-family MPEG codecs (ivtv and pvrusb2 drivers)
+ This package contains the binary firmware for TV cards with Conexant
+ iTVC15-family MPEG codecs, supported by the ivtv and pvrusb2 drivers.
+ .
+ Contents:
+  * Conexant CX23415/CX23416 MPEG codec (decoder) (v4l-cx2341x-dec.fw)
+  * Conexant CX23415/CX23416 MPEG codec (encoder) (v4l-cx2341x-enc.fw)
+  * Conexant CX23415/CX23416 MPEG codec (initialization)
+    (v4l-cx2341x-init.mpg)
+  * Hauppauge PVR USB2 24xxx models (v4l-pvrusb2-24xxx-01.fw)
+  * Hauppauge PVR USB2 29xxx models (v4l-pvrusb2-29xxx-01.fw)
+ .
+ This firmware is covered by the Hauppauge End-User Firmware License
+ Agreement.  You must agree to the terms of this license before it is
+ installed.
+
+Package: firmware-iwlwifi
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 44031
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-iwlwifi_20190114-1+bsos1_all.deb
+Size: 5888048
+SHA256: 604ae12085773291baa3eca05a97c65f91f1512addaf85a217f45acb6fe5d925
+SHA1: 402d79084fa4a687d9a72294f74bfac98147d0aa
+MD5sum: e011d0953e483d5ba03bc2f82512c5b4
+Description: Binary firmware for Intel Wireless cards
+ This package contains the binary firmware for Intel Wireless cards
+ supported by the iwl3945, iwl4965, and iwlwifi drivers.
+ .
+ Contents:
+  * Intel Wireless 8260 Bluetooth configuration, version 20.10.0.8
+    (intel/ibt-11-5.ddc)
+  * Intel Wireless 8260 Bluetooth firmware, version 20.100.0.3
+    (intel/ibt-11-5.sfi)
+  * Intel Wireless 8265 Bluetooth configuration, version 20.30.0.1
+    (intel/ibt-12-16.ddc)
+  * Intel Wireless 8265 Bluetooth firmware, version 20.100.0.3
+    (intel/ibt-12-16.sfi)
+  * Intel Wireless 9460/9650 (var 0 rev 1) Bluetooth configuration,
+    version 20.10 (intel/ibt-17-0-1.ddc)
+  * Intel Wireless 9460/9650 (var 0 rev 1) Bluetooth firmware, version
+    20.30.0.1 (intel/ibt-17-0-1.sfi)
+  * Intel Wireless 9460/9650 (var 16 rev 1) Bluetooth configuration,
+    version 20.60.0.2 (intel/ibt-17-16-1.ddc)
+  * Intel Wireless 9460/9650 (var 16 rev 1) Bluetooth firmware, version
+    20.100.0.3 (intel/ibt-17-16-1.sfi)
+  * Intel Wireless 9160/9260 (var 0 rev 1) Bluetooth configuration,
+    version 20.10 (intel/ibt-18-0-1.ddc)
+  * Intel Wireless 9160/9260 (var 0 rev 1) Bluetooth firmware, version
+    20.30.0.1 (intel/ibt-18-0-1.sfi)
+  * Intel Wireless 9160/9260 (var 16 rev 1) Bluetooth configuration,
+    version 20.60.0.2 (intel/ibt-18-16-1.ddc)
+  * Intel Wireless 9160/9260 (var 16 rev 1) Bluetooth firmware, version
+    20.100.0.3 (intel/ibt-18-16-1.sfi)
+  * Intel Wireless 3160 (B6) Bluetooth firmware patch, version 19.30
+    (intel/ibt-hw-37.7.10-fw-1.0.1.2d.d.bseq)
+  * Intel Wireless 3160 (B4) Bluetooth firmware patch, version 19.01
+    (intel/ibt-hw-37.7.10-fw-1.0.2.3.d.bseq)
+  * Intel Wireless 7260 (B5) Bluetooth firmware patch, version 20.60.0.2
+    (intel/ibt-hw-37.7.10-fw-1.80.1.2d.d.bseq)
+  * Intel Wireless 7260 (B3) Bluetooth firmware patch, version 20.60.0.2
+    (intel/ibt-hw-37.7.10-fw-1.80.2.3.d.bseq)
+  * Intel Wireless 7260 Bluetooth firmware generic patch
+    (intel/ibt-hw-37.7.bseq)
+  * Intel Wireless 7265 (C0) Bluetooth firmware patch, version 19.30
+    (intel/ibt-hw-37.8.10-fw-1.10.2.27.d.bseq)
+  * Intel Wireless 7265 (D0) Bluetooth firmware patch, version 20.60.0.2
+    (intel/ibt-hw-37.8.10-fw-1.10.3.11.e.bseq)
+  * Intel Wireless 7265 (D1) Bluetooth firmware patch, version 20.70.0.4
+    (intel/ibt-hw-37.8.10-fw-22.50.19.14.f.bseq)
+  * Intel Wireless 7265 Bluetooth firmware generic patch
+    (intel/ibt-hw-37.8.bseq)
+  * Intel Wireless 100 firmware, version 39.31.5.1 (iwlwifi-100-5.ucode)
+  * Intel Wireless 105 firmware, version 18.168.6.1
+    (iwlwifi-105-6.ucode)
+  * Intel Wireless 135 firmware, version 18.168.6.1
+    (iwlwifi-135-6.ucode)
+  * Intel Wireless 1000 firmware, version 39.31.5.1
+    (iwlwifi-1000-5.ucode)
+  * Intel Wireless 2200 firmware, version 18.168.6.1
+    (iwlwifi-2000-6.ucode)
+  * Intel Wireless 2230 firmware, version 18.168.6.1
+    (iwlwifi-2030-6.ucode)
+  * Intel Wireless 3160 firmware, version 25.228.9.0
+    (iwlwifi-3160-9.ucode)
+  * Intel Wireless 3160 firmware, version 17.bfb58538.0
+    (iwlwifi-3160-17.ucode)
+  * Intel Wireless 3168 firmware, version 22.391740.0
+    (iwlwifi-3168-22.ucode)
+  * Intel Wireless 3168 firmware, version 29.3e3b4de5.0
+    (iwlwifi-3168-29.ucode)
+  * Intel Wireless 3945 firmware, version 15.32.2.9
+    (iwlwifi-3945-2.ucode)
+  * Intel Wireless 4965 firmware, version 228.61.2.24
+    (iwlwifi-4965-2.ucode)
+  * Intel Wireless 5100, 5300 and 5350 firmware, version 8.83.5.1
+    (iwlwifi-5000-5.ucode)
+  * Intel Wireless 5150 firmware, version 8.24.2.2
+    (iwlwifi-5150-2.ucode)
+  * Intel Wireless 6000 firmware, version 9.221.4.1
+    (iwlwifi-6000-4.ucode)
+  * Intel Wireless 6005/6205 firmware, version 17.168.5.3
+    (iwlwifi-6000g2a-5.ucode)
+  * Intel Wireless 6005/6205 firmware, version 18.168.6.1
+    (iwlwifi-6000g2a-6.ucode)
+  * Intel Wireless 6030 firmware, version 18.168.6.1
+    (iwlwifi-6000g2b-6.ucode)
+  * Intel Wireless 6250 firmware, version 41.28.5.1
+    (iwlwifi-6050-5.ucode)
+  * Intel Wireless 7260 firmware, version 25.228.9.0
+    (iwlwifi-7260-9.ucode)
+  * Intel Wireless 7260 firmware, version 17.bfb58538.0
+    (iwlwifi-7260-17.ucode)
+  * Intel Wireless 7265 firmware, version 25.228.9.0
+    (iwlwifi-7265-9.ucode)
+  * Intel Wireless 7265 firmware, version 17.bfb58538.0
+    (iwlwifi-7265-17.ucode)
+  * Intel Wireless 7265D firmware, version 22.391740.0
+    (iwlwifi-7265D-22.ucode)
+  * Intel Wireless 7265D firmware, version 29.3e3b4de5.0
+    (iwlwifi-7265D-29.ucode)
+  * Intel Wireless 8000C firmware, version 22.391740.0
+    (iwlwifi-8000C-22.ucode)
+  * Intel Wireless 8000C firmware, version 36.9f0a2d68.0
+    (iwlwifi-8000C-36.ucode)
+  * Intel Wireless 8265 firmware, version 22.391740.0
+    (iwlwifi-8265-22.ucode)
+  * Intel Wireless 8265 firmware, version 36.9f0a2d68.0
+    (iwlwifi-8265-36.ucode)
+  * Intel Wireless 9000 firmware, version 34.ba501b11.0
+    (iwlwifi-9000-pu-b0-jf-b0-34.ucode)
+  * Intel Wireless 9000 firmware, version 38.755cfdd8.0
+    (iwlwifi-9000-pu-b0-jf-b0-38.ucode)
+  * Intel Wireless 9000 firmware, version 41.fc1a7aea.0
+    (iwlwifi-9000-pu-b0-jf-b0-41.ucode)
+  * Intel Wireless 9260 firmware, version 34.ba501b11.0
+    (iwlwifi-9260-th-b0-jf-b0-34.ucode)
+  * Intel Wireless 9260 firmware, version 38.755cfdd8.0
+    (iwlwifi-9260-th-b0-jf-b0-38.ucode)
+  * Intel Wireless 9260 firmware, version 41.fc1a7aea.0
+    (iwlwifi-9260-th-b0-jf-b0-41.ucode)
+
+Package: firmware-libertas
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 10021
+Suggests: initramfs-tools
+Breaks: libertas-firmware (<< 9.70.7.p0.0-2)
+Replaces: libertas-firmware
+Provides: libertas-firmware
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-libertas_20190114-1+bsos1_all.deb
+Size: 3418816
+SHA256: 2f71b452f2d696382ec92bb6da91ad695022f4a8d20ead1b0e83fb4e1a3a4257
+SHA1: 13333b40c8a4cbebabea5b09d9951e7383f49a1f
+MD5sum: f35849af4cd919850aa4607303c5ee5d
+Description: Binary firmware for Marvell wireless cards
+ This package contains the binary firmware for wireless network cards with
+ Marvell 88W8xxx chips supported by the libertas_cs, libertas_sdio,
+ libertas_spi, libertas_tf_usb, mwifiex_pcie, mwifiex_sdio, mwifiex_usb,
+ mwl8k and usb8xxx drivers.
+ .
+ Contents:
+  * Libertas 88W8388 'Thinfirm' firmware (lbtf_usb.bin)
+  * Libertas 88W8381 main code (libertas/cf8381.bin)
+  * Libertas 88W8381 boot code (libertas/cf8381_helper.bin)
+  * Libertas 88W8385-CF main code (libertas/cf8385.bin, libertas_cs.fw)
+  * Libertas 88W8385-CF boot code (libertas/cf8385_helper.bin,
+    libertas_cs_helper.fw)
+  * 88W8686-GSPI main code, version 9.x (libertas/gspi8686_v9.bin,
+    libertas/gspi8686.bin)
+  * 88W8686-GSPI boot code, version 9.x
+    (libertas/gspi8686_v9_helper.bin, libertas/gspi8686_hlp.bin)
+  * 88W8688-GSPI main code (libertas/gspi8688.bin)
+  * 88W8688-GSPI boot code (libertas/gspi8688_helper.bin)
+  * Libertas 88W8385-SDIO main code (libertas/sd8385.bin, sd8385.bin)
+  * Libertas 88W8385-SDIO boot code (libertas/sd8385_helper.bin,
+    sd8385_helper.bin)
+  * 88W8686-SDIO main code, version 8.x (libertas/sd8686_v8.bin,
+    sd8686.bin)
+  * 88W8686-SDIO boot code, version 8.x (libertas/sd8686_v8_helper.bin,
+    sd8686_helper.bin)
+  * 88W8686-SDIO main code, version 9.70.20.p0 (libertas/sd8686_v9.bin)
+  * 88W8686-SDIO boot code, version 9.x (libertas/sd8686_v9_helper.bin)
+  * Libertas 88W8388 OLPC firmware, version 5.110.22.p23
+    (libertas/usb8388_olpc.bin)
+  * Libertas 88W8388 firmware, version 5.x (libertas/usb8388_v5.bin,
+    usb8388.bin)
+  * Libertas 88W8388 firmware, version 9.x (libertas/usb8388_v9.bin)
+  * 88W8682 firmware (libertas/usb8682.bin)
+  * Avastar 88W8897-PCIe firmware, version V15.68.7.p154 (WLAN) /
+    15.28.7.p154 (BT) (mrvl/pcie8897_uapsta.bin)
+  * Avastar 88W8997-PCIe firmware, version 16.68.1.p97
+    (mrvl/pcie8997_wlan_v4.bin)
+  * Avastar 88W8997-PCIe-UART firmware, version 16.68.1.p70
+    (mrvl/pcieuart8997_combo_v4.bin)
+  * Avastar 88W8997-PCIe-USB firmware, version V16.68.1.p162 (WLAN) /
+    16.26.1.p162 (BT) (mrvl/pcieusb8997_combo_v4.bin)
+  * 88W8688-SDIO main code (mrvl/sd8688.bin, libertas/sd8688.bin,
+    sd8688.bin)
+  * 88W8688-SDIO boot code (mrvl/sd8688_helper.bin,
+    libertas/sd8688_helper.bin, sd8688_helper.bin)
+  * Avastar 88W8787 firmware, version 14.66.35.p52
+    (mrvl/sd8787_uapsta.bin)
+  * Avastar 88W8797-SDIO firmware, version 14.66.11.p151
+    (mrvl/sd8797_uapsta.bin)
+  * Avastar 88W8801-SDIO firmware, version 14.68.36.p60
+    (mrvl/sd8801_uapsta.bin)
+  * Avastar 88W8887 firmware, version 15.68.1.p71
+    (mrvl/sd8887_uapsta.bin)
+  * Avastar 88W8897-SDIO firmware, version V15.68.7.p154 (WLAN) /
+    15.68.7.p154 (BT) (mrvl/sd8897_uapsta.bin)
+  * Avastar 88W8766 firmware, version 14.68.22.p16 (WLAN) / 14.28.22.p16
+    (BT) (mrvl/usb8766_uapsta.bin)
+  * Avastar 88W8797-USB firmware, version 14.68.29.p49
+    (mrvl/usb8797_uapsta.bin)
+  * Avastar 88W8801-USB firmware, version 14.68.36.p138
+    (mrvl/usb8801_uapsta.bin)
+  * Avastar 88W8897-USB firmware, version 15.68.4.p103 (WLAN) /
+    15.28.4.p103 (BT) (mrvl/usb8897_uapsta.bin)
+  * Avastar 88W8997-USB firmware, version V16.68.1.p162 (WLAN) /
+    16.26.1.p162 (BT) (mrvl/usbusb8997_combo_v4.bin)
+  * TopDog 88W8366 main code (mwl8k/fmimage_8366.fw)
+  * TopDog 88W8366 AP-mode main code (mwl8k/fmimage_8366_ap-2.fw)
+  * TopDog 88W8366 AP-mode main code, version 5.2.8.16
+    (mwl8k/fmimage_8366_ap-3.fw)
+  * TopDog 88W8687 main code (mwl8k/fmimage_8687.fw)
+  * TopDog 88W8764 AP-mode firmware, version 7.4.0.9
+    (mwl8k/fmimage_8764_ap-1.fw)
+  * TopDog 88W8366 boot code (mwl8k/helper_8366.fw)
+  * TopDog 88W8687 boot code (mwl8k/helper_8687.fw)
+
+Package: firmware-linux
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 49
+Depends: firmware-linux-free, firmware-linux-nonfree (= 20190114-1+bsos1)
+Recommends: intel-microcode, amd64-microcode
+Priority: optional
+Section: non-free/metapackages
+Filename: pool/non-free/f/firmware-nonfree/firmware-linux_20190114-1+bsos1_all.deb
+Size: 17866
+SHA256: bc2591d4a4663d1f053cb225dbe4981e5555af3178e538ddf7a86698173cca66
+SHA1: 7b649fb31dd060d377061ff73fea56b02eab7bd1
+MD5sum: 06fd04bdf2dbd41c6d4cb8facce72342
+Description: Binary firmware for various drivers in the Linux kernel (metapackage)
+ This package depends on both free and non-free firmware which may be used
+ with drivers in the Linux kernel.
+
+Package: firmware-linux-nonfree
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 41
+Depends: firmware-misc-nonfree (= 20190114-1+bsos1), firmware-amd-graphics (= 20190114-1+bsos1)
+Recommends: intel-microcode, amd64-microcode
+Priority: optional
+Section: non-free/metapackages
+Filename: pool/non-free/f/firmware-nonfree/firmware-linux-nonfree_20190114-1+bsos1_all.deb
+Size: 17604
+SHA256: 6ca8160e76171ddb0c0382b650e96069b2cd8c11d41ed307bb849b710498e2c1
+SHA1: 8bcdfd9749bb3c69051251c88d13d1f2e45944dd
+MD5sum: d5b8a07c4050cea153d45a9b8d51fa6d
+Description: Binary firmware for various drivers in the Linux kernel (meta-package)
+ This package depends on non-free firmware which may be used with drivers
+ in the Linux kernel.
+
+Package: firmware-misc-nonfree
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 10650
+Suggests: initramfs-tools
+Breaks: firmware-adi (<< 20151018-1~), firmware-ivtv (<< 0.38~), firmware-linux (<< 0.19), firmware-linux-nonfree (<< 20151018-1~), firmware-ralink (<< 20151018-1~)
+Replaces: firmware-adi (<< 20151018-1~), firmware-ivtv (<< 0.38~), firmware-linux (<< 0.19), firmware-linux-nonfree (<< 20151018-1~), firmware-ralink (<< 20151018-1~)
+Provides: firmware-adi, firmware-ralink
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-misc-nonfree_20190114-1+bsos1_all.deb
+Size: 3081352
+SHA256: f1a41f6c0a2fd80902a3d30b09b472e37446edb4785a9f4191b5cd64d7695cb3
+SHA1: 23a444e633d63447e98409e39d3bcec82f8c4ddc
+MD5sum: c77db4283093d6a8de14f0b22a84179e
+Description: Binary firmware for various drivers in the Linux kernel
+ This package contains the binary firmware for  various drivers in the
+ Linux kernel.  This is a collection of firmware blobs which are not
+ individually large enough to warrant a standalone package.
+ .
+ Contents:
+  * 3Com Typhoon firmware, version 03.001.008 (3com/typhoon.bin)
+  * AdvanSys ASC-3550 firmware (advansys/3550.bin)
+  * AdvanSys ASC-38C0800 firmware (advansys/38C0800.bin)
+  * AdvanSys ASC-38C1600 firmware (advansys/38C1600.bin)
+  * AdvanSys SCSI controller microcode (advansys/mcode.bin)
+  * Agere/Prism/Symbol Orinoco firmware (AP mode), version 9.48 Hermes I
+    (agere_ap_fw.bin)
+  * Agere/Prism/Symbol Orinoco firmware (STA mode), version 9.48 Hermes
+    I (agere_sta_fw.bin)
+  * Abilis Systems AS102 stage 1 firmware (as102_data1_st.hex)
+  * Abilis Systems AS102 stage 2 firmware (as102_data2_st.hex)
+  * Creative CA0132 DSP firmware (ctefx.bin)
+  * Creative CA0132 SpeakerEQ firmware (ctspeq.bin)
+  * Chelsio T3 optical EDC firmware (AEL2005 PHY)
+    (cxgb3/ael2005_opt_edc.bin)
+  * Chelsio T3 twinax EDC firmware (AEL2005 PHY)
+    (cxgb3/ael2005_twx_edc.bin)
+  * Chelsio T3 twinax EDC firmware (AEL2020 PHY)
+    (cxgb3/ael2020_twx_edc.bin)
+  * Chelsio T3B protocol engine firmware, version 1.1.0
+    (cxgb3/t3b_psram-1.1.0.bin)
+  * Chelsio T3C protocol engine firmware, version 1.1.0
+    (cxgb3/t3c_psram-1.1.0.bin)
+  * Chelsio T3 main firmware, version 7.4.0 (cxgb3/t3fw-7.4.0.bin)
+  * Chelsio T3 main firmware, version 7.10.0 (cxgb3/t3fw-7.10.0.bin)
+  * Chelsio T3 main firmware, version 7.12.0 (cxgb3/t3fw-7.12.0.bin)
+  * Chelsio T4 10GBASE-T firmware (AQ1202 PHY) (cxgb4/aq1202_fw.cld)
+  * Chelsio T4 10GBASE-T firmware (BCM84834 PHY) (cxgb4/bcm8483.bin)
+  * Chelsio T4 firmware, version 1.22.9.0 (cxgb4/t4fw-1.22.9.0.bin,
+    cxgb4/t4fw.bin)
+  * Chelsio T5 firmware, version 1.22.9.0 (cxgb4/t5fw-1.22.9.0.bin,
+    cxgb4/t5fw.bin)
+  * Chelsio T6 firmware, version 1.22.9.0 (cxgb4/t6fw-1.22.9.0.bin,
+    cxgb4/t6fw.bin)
+  * DAB-USB FPGA bitfile (dabusb/bitstream.bin)
+  * DAB-USB firmware (dabusb/firmware.fw)
+  * Xceive 4000 tuner firmware, version 1.4.1 (dvb-fe-xc4000-1.4.1.fw)
+  * Xceive 5000 tuner firmware, version 1.6.114
+    (dvb-fe-xc5000-1.6.114.fw)
+  * Xceive 5000c tuner firmware, version 4.1.30.7
+    (dvb-fe-xc5000c-4.1.30.7.fw)
+  * DiBcom dib0700 USB DVB bridge firmware, version 1.20
+    (dvb-usb-dib0700-1.20.fw)
+  * DiBcom dib9135 DVB-T USB firmware (dvb-usb-it9135-01.fw)
+  * DiBcom dib9135 DVB-T USB firmware (dvb-usb-it9135-02.fw)
+  * Terratec H5 DRX-K firmware (dvb-usb-terratec-h5-drxk.fw)
+  * Intel 82559 D101M microcode (e100/d101m_ucode.bin)
+  * Intel 82559 D101S microcode (e100/d101s_ucode.bin)
+  * Intel 82551-F and 82551-10 microcode (e100/d102e_ucode.bin)
+  * ENE UB6250 MS Pro read/write firmware (ene-ub6250/msp_rdwr.bin)
+  * ENE UB6250 MS init firmware (ene-ub6250/ms_init.bin)
+  * ENE UB6250 MS read/write firmware (ene-ub6250/ms_rdwr.bin)
+  * ENE UB6250 SD init stage 1 firmware (ene-ub6250/sd_init1.bin)
+  * ENE UB6250 SD init stage 2 firmware (ene-ub6250/sd_init2.bin)
+  * ENE UB6250 SD read/write firmware (ene-ub6250/sd_rdwr.bin)
+  * Sensoray 2255 firmware, version 1.2.8 (f2255usb.bin)
+  * Micronas GO7007SB encoder stage 1 firmware (go7007/go7007fw.bin)
+  * Micronas GO7007SB encoder stage 2 firmware (go7007/go7007tv.bin)
+  * WISchip WinFast WalkieTV firmware (go7007/lr192.fw)
+  * Plextor ConvertX M402U firmware (go7007/px-m402u.fw)
+  * Plextor ConvertX TV402U firmware (go7007/px-tv402u.fw)
+  * Sensoray S2250 stage 1 firmware (go7007/s2250-1.fw, s2250_loader.fw)
+  * Sensoray S2250 stage 2 firmware (go7007/s2250-2.fw, s2250.fw)
+  * WISchip WinFast WalkieTV firmware (go7007/wis-startrek.fw)
+  * Intel OPA Gen1 DC firmware, version 1.27.0 (hfi1_dc8051.fw)
+  * Intel OPA Gen1 fabric firmware, version 0x1055 (hfi1_fabric.fw)
+  * Intel OPA Gen1 PCIe serdes firmware, version 0x4755 (hfi1_pcie.fw)
+  * Intel OPA Gen1 SBus firmware, version 0x10130001 (hfi1_sbus.fw)
+  * Freescale i.MX6 SDMA firmware, version 3.3 (imx/sdma/sdma-imx6q.bin)
+  * Freescale i.MX7 SDMA firmware, version 4.2 (imx/sdma/sdma-imx7d.bin)
+  * Intel "Broxton" DMC firmware, version 1.07
+    (i915/bxt_dmc_ver1_07.bin, i915/bxt_dmc_ver1.bin)
+  * Intel "Broxton" GuC firmware, version 8.7 (i915/bxt_guc_ver8_7.bin)
+  * Intel "Broxton" GuC firmware, version 9.29
+    (i915/bxt_guc_ver9_29.bin)
+  * Intel "Broxton" HuC firmware, version 1.07.1398
+    (i915/bxt_huc_ver01_07_1398.bin)
+  * Intel "Cannonlake" DMC firmware, version 1.07
+    (i915/cnl_dmc_ver1_07.bin)
+  * Intel "Geminilake" DMC firmware, version 1.04
+    (i915/glk_dmc_ver1_04.bin)
+  * Intel "Kabylake" DMC firmware, version 1.01
+    (i915/kbl_dmc_ver1_01.bin, i915/kbl_dmc_ver1.bin)
+  * Intel "Kabylake" DMC firmware, version 1.04
+    (i915/kbl_dmc_ver1_04.bin)
+  * Intel "Kabylake" GuC firmware, version 9.14
+    (i915/kbl_guc_ver9_14.bin)
+  * Intel "Kabylake" GuC firmware, version 9.39
+    (i915/kbl_guc_ver9_39.bin)
+  * Intel "Kabylake" HuC firmware, version 2.0.1810
+    (i915/kbl_huc_ver02_00_1810.bin)
+  * Intel "Skylake" DMC firmware, version 1.23
+    (i915/skl_dmc_ver1_23.bin)
+  * Intel "Skylake" DMC firmware, version 1.26
+    (i915/skl_dmc_ver1_26.bin, i915/skl_dmc_ver1.bin)
+  * Intel "Skylake" DMC firmware, version 1.27
+    (i915/skl_dmc_ver1_27.bin)
+  * Intel "Skylake" GuC firmware, version 1.1059 (i915/skl_guc_ver1.bin)
+  * Intel "Skylake" GuC firmware, version 4.3 (i915/skl_guc_ver4.bin)
+  * Intel "Skylake" GuC firmware, version 6.1 (i915/skl_guc_ver6_1.bin,
+    i915/skl_guc_ver6.bin)
+  * Intel "Skylake" GuC firmware, version 9.33
+    (i915/skl_guc_ver9_33.bin)
+  * Intel "Skylake" HuC firmware, version 1.07.1398
+    (i915/skl_huc_ver01_07_1398.bin)
+  * kaweth/new_code.bin
+  * kaweth/new_code_fix.bin
+  * kaweth/trigger_code.bin
+  * kaweth/trigger_code_fix.bin
+  * Matrox G200 WARP engine microcode (matrox/g200_warp.fw)
+  * Matrox G400/G550 WARP engine microcode (matrox/g400_warp.fw)
+  * MOXA UPort 1110 firmware (moxa/moxa-1110.fw)
+  * MOXA UPort 1130 firmware (moxa/moxa-1130.fw)
+  * MOXA UPort 1130I firmware (moxa/moxa-1131.fw)
+  * MOXA UPort 1150 firmware (moxa/moxa-1150.fw)
+  * MOXA UPort 1150I firmware (moxa/moxa-1151.fw)
+  * MOXA UPort 1250 firmware (moxa/moxa-1250.fw)
+  * MOXA UPort 1250I firmware (moxa/moxa-1251.fw)
+  * MOXA UPort 1410 firmware (moxa/moxa-1410.fw)
+  * MOXA UPort 1450 firmware (moxa/moxa-1450.fw)
+  * MOXA UPort 1450I firmware (moxa/moxa-1451.fw)
+  * MOXA UPort 1610-16 firmware (moxa/moxa-1613.fw)
+  * MOXA UPort 1610-8 firmware (moxa/moxa-1618.fw)
+  * MOXA UPort 1650-16 firmware (moxa/moxa-1653.fw)
+  * MOXA UPort 1650-8 firmware (moxa/moxa-1658.fw)
+  * MediaTek MT7601U firmware, version 34 (mt7601u.bin)
+  * MediaTek MT7630/MT7650 Bluetooth firmware (mt7650.bin)
+  * MediaTek MT76x2 firmware, version 1.9 (mt7662.bin)
+  * MediaTek MT76x2 ROM patch, version 0.0.2_P69 (mt7662_rom_patch.bin)
+  * Multi-Tech USB CDMA modem firmware (mts_cdma.fw)
+  * Multi-Tech USB EDGE modem firmware (mts_edge.fw)
+  * Multi-Tech USB GPRS modem firmware (mts_gsm.fw)
+  * Nvidia GK20A FECS firmware data (nvidia/gk20a/fecs_data.bin)
+  * Nvidia GK20A FECS firmware instructions (nvidia/gk20a/fecs_inst.bin)
+  * Nvidia GK20A GPCCS firmware data (nvidia/gk20a/gpccs_data.bin)
+  * Nvidia GK20A GPCCS firmware instructions
+    (nvidia/gk20a/gpccs_inst.bin)
+  * Nvidia GK20A bundle init data (nvidia/gk20a/sw_bundle_init.bin)
+  * Nvidia GK20A ctx init data (nvidia/gk20a/sw_ctx.bin)
+  * Nvidia GK20A method init data (nvidia/gk20a/sw_method_init.bin)
+  * Nvidia GK20A non-ctx init data (nvidia/gk20a/sw_nonctx.bin)
+  * nvidia/gm200/acr/bl.bin, nvidia/gm204/acr/bl.bin,
+    nvidia/gm206/acr/bl.bin
+  * nvidia/gm200/acr/ucode_load.bin, nvidia/gm204/acr/ucode_load.bin
+  * nvidia/gm200/acr/ucode_unload.bin, nvidia/gm204/acr/ucode_unload.bin
+  * nvidia/gm200/gr/fecs_bl.bin, nvidia/gm204/gr/fecs_bl.bin,
+    nvidia/gm206/gr/fecs_bl.bin, nvidia/gp100/gr/fecs_bl.bin,
+    nvidia/gp102/gr/fecs_bl.bin
+  * nvidia/gm200/gr/fecs_data.bin
+  * nvidia/gm200/gr/fecs_inst.bin, nvidia/gm204/gr/fecs_inst.bin,
+    nvidia/gm206/gr/fecs_inst.bin
+  * nvidia/gm200/gr/fecs_sig.bin
+  * nvidia/gm200/gr/gpccs_bl.bin, nvidia/gm204/gr/gpccs_bl.bin,
+    nvidia/gm206/gr/gpccs_bl.bin, nvidia/gp100/gr/gpccs_bl.bin,
+    nvidia/gp102/gr/gpccs_bl.bin
+  * nvidia/gm200/gr/gpccs_data.bin
+  * nvidia/gm200/gr/gpccs_inst.bin, nvidia/gm204/gr/gpccs_inst.bin,
+    nvidia/gm206/gr/gpccs_inst.bin
+  * nvidia/gm200/gr/gpccs_sig.bin
+  * nvidia/gm200/gr/sw_bundle_init.bin,
+    nvidia/gm204/gr/sw_bundle_init.bin,
+    nvidia/gm206/gr/sw_bundle_init.bin
+  * nvidia/gm200/gr/sw_ctx.bin, nvidia/gm204/gr/sw_ctx.bin,
+    nvidia/gm206/gr/sw_ctx.bin
+  * nvidia/gm200/gr/sw_method_init.bin,
+    nvidia/gm204/gr/sw_method_init.bin,
+    nvidia/gm206/gr/sw_method_init.bin,
+    nvidia/gm20b/gr/sw_method_init.bin
+  * nvidia/gm200/gr/sw_nonctx.bin, nvidia/gm204/gr/sw_nonctx.bin,
+    nvidia/gm206/gr/sw_nonctx.bin
+  * nvidia/gm204/gr/fecs_data.bin
+  * nvidia/gm204/gr/fecs_sig.bin
+  * nvidia/gm204/gr/gpccs_data.bin
+  * nvidia/gm204/gr/gpccs_sig.bin
+  * nvidia/gm206/acr/ucode_load.bin
+  * nvidia/gm206/acr/ucode_unload.bin
+  * nvidia/gm206/gr/fecs_data.bin
+  * nvidia/gm206/gr/fecs_sig.bin
+  * nvidia/gm206/gr/gpccs_data.bin
+  * nvidia/gm206/gr/gpccs_sig.bin
+  * nvidia/gm20b/acr/bl.bin
+  * nvidia/gm20b/acr/ucode_load.bin
+  * nvidia/gm20b/gr/fecs_bl.bin
+  * nvidia/gm20b/gr/fecs_data.bin
+  * nvidia/gm20b/gr/fecs_inst.bin
+  * nvidia/gm20b/gr/fecs_sig.bin
+  * nvidia/gm20b/gr/gpccs_data.bin
+  * nvidia/gm20b/gr/gpccs_inst.bin
+  * nvidia/gm20b/gr/sw_bundle_init.bin
+  * nvidia/gm20b/gr/sw_ctx.bin
+  * nvidia/gm20b/gr/sw_nonctx.bin
+  * nvidia/gm20b/pmu/desc.bin
+  * nvidia/gm20b/pmu/image.bin
+  * nvidia/gm20b/pmu/sig.bin
+  * nvidia/gp100/acr/bl.bin
+  * nvidia/gp100/acr/ucode_load.bin
+  * nvidia/gp100/acr/ucode_unload.bin
+  * nvidia/gp100/gr/fecs_data.bin
+  * nvidia/gp100/gr/fecs_inst.bin
+  * nvidia/gp100/gr/fecs_sig.bin
+  * nvidia/gp100/gr/gpccs_data.bin
+  * nvidia/gp100/gr/gpccs_inst.bin
+  * nvidia/gp100/gr/gpccs_sig.bin
+  * nvidia/gp100/gr/sw_bundle_init.bin
+  * nvidia/gp100/gr/sw_ctx.bin
+  * nvidia/gp100/gr/sw_method_init.bin
+  * nvidia/gp100/gr/sw_nonctx.bin
+  * nvidia/gp102/acr/bl.bin, nvidia/gp104/acr/bl.bin,
+    nvidia/gp106/acr/bl.bin, nvidia/gp107/acr/bl.bin,
+    nvidia/gp108/acr/bl.bin
+  * nvidia/gp102/acr/ucode_load.bin, nvidia/gp104/acr/ucode_load.bin,
+    nvidia/gp106/acr/ucode_load.bin, nvidia/gp107/acr/ucode_load.bin,
+    nvidia/gp108/acr/ucode_load.bin
+  * nvidia/gp102/acr/ucode_unload.bin,
+    nvidia/gp104/acr/ucode_unload.bin,
+    nvidia/gp106/acr/ucode_unload.bin,
+    nvidia/gp107/acr/ucode_unload.bin, nvidia/gp108/acr/ucode_unload.bin
+  * nvidia/gp102/acr/unload_bl.bin, nvidia/gp104/acr/unload_bl.bin,
+    nvidia/gp106/acr/unload_bl.bin, nvidia/gp107/acr/unload_bl.bin,
+    nvidia/gp108/acr/unload_bl.bin
+  * nvidia/gp102/gr/fecs_data.bin
+  * nvidia/gp102/gr/fecs_inst.bin, nvidia/gp106/gr/fecs_inst.bin
+  * nvidia/gp102/gr/fecs_sig.bin
+  * nvidia/gp102/gr/gpccs_data.bin
+  * nvidia/gp102/gr/gpccs_inst.bin, nvidia/gp106/gr/gpccs_inst.bin
+  * nvidia/gp102/gr/gpccs_sig.bin
+  * nvidia/gp102/gr/sw_bundle_init.bin,
+    nvidia/gp104/gr/sw_bundle_init.bin,
+    nvidia/gp106/gr/sw_bundle_init.bin,
+    nvidia/gp107/gr/sw_bundle_init.bin
+  * nvidia/gp102/gr/sw_ctx.bin, nvidia/gp104/gr/sw_ctx.bin,
+    nvidia/gp106/gr/sw_ctx.bin
+  * nvidia/gp102/gr/sw_method_init.bin,
+    nvidia/gp104/gr/sw_method_init.bin,
+    nvidia/gp106/gr/sw_method_init.bin,
+    nvidia/gp107/gr/sw_method_init.bin
+  * nvidia/gp102/gr/sw_nonctx.bin, nvidia/gp104/gr/sw_nonctx.bin,
+    nvidia/gp106/gr/sw_nonctx.bin
+  * nvidia/gp102/nvdec/scrubber.bin, nvidia/gp104/nvdec/scrubber.bin,
+    nvidia/gp106/nvdec/scrubber.bin, nvidia/gp107/nvdec/scrubber.bin,
+    nvidia/gp108/nvdec/scrubber.bin
+  * nvidia/gp102/sec2/desc.bin, nvidia/gp104/sec2/desc.bin,
+    nvidia/gp106/sec2/desc.bin, nvidia/gp107/sec2/desc.bin
+  * nvidia/gp102/sec2/image.bin, nvidia/gp104/sec2/image.bin,
+    nvidia/gp106/sec2/image.bin, nvidia/gp107/sec2/image.bin
+  * nvidia/gp102/sec2/sig.bin, nvidia/gp104/sec2/sig.bin,
+    nvidia/gp106/sec2/sig.bin, nvidia/gp107/sec2/sig.bin
+  * nvidia/gp104/gr/fecs_data.bin
+  * nvidia/gp104/gr/fecs_inst.bin
+  * nvidia/gp104/gr/fecs_sig.bin
+  * nvidia/gp104/gr/gpccs_data.bin
+  * nvidia/gp104/gr/gpccs_inst.bin
+  * nvidia/gp104/gr/gpccs_sig.bin
+  * nvidia/gp106/gr/fecs_data.bin
+  * nvidia/gp106/gr/fecs_sig.bin
+  * nvidia/gp106/gr/gpccs_data.bin
+  * nvidia/gp106/gr/gpccs_sig.bin
+  * nvidia/gp107/gr/fecs_bl.bin
+  * nvidia/gp107/gr/fecs_data.bin
+  * nvidia/gp107/gr/fecs_inst.bin
+  * nvidia/gp107/gr/fecs_sig.bin
+  * nvidia/gp107/gr/gpccs_bl.bin
+  * nvidia/gp107/gr/gpccs_data.bin
+  * nvidia/gp107/gr/gpccs_inst.bin
+  * nvidia/gp107/gr/gpccs_sig.bin
+  * nvidia/gp107/gr/sw_ctx.bin
+  * nvidia/gp107/gr/sw_nonctx.bin
+  * nvidia/gp108/gr/fecs_bl.bin
+  * nvidia/gp108/gr/fecs_data.bin
+  * nvidia/gp108/gr/fecs_inst.bin
+  * nvidia/gp108/gr/fecs_sig.bin
+  * nvidia/gp108/gr/gpccs_bl.bin
+  * nvidia/gp108/gr/gpccs_data.bin
+  * nvidia/gp108/gr/gpccs_inst.bin
+  * nvidia/gp108/gr/gpccs_sig.bin
+  * nvidia/gp108/gr/sw_bundle_init.bin
+  * nvidia/gp108/gr/sw_ctx.bin
+  * nvidia/gp108/gr/sw_method_init.bin
+  * nvidia/gp108/gr/sw_nonctx.bin
+  * nvidia/gp108/sec2/desc.bin
+  * nvidia/gp108/sec2/image.bin
+  * nvidia/gp108/sec2/sig.bin
+  * nvidia/gp10b/acr/bl.bin
+  * nvidia/gp10b/acr/ucode_load.bin
+  * nvidia/gp10b/gr/fecs_bl.bin
+  * nvidia/gp10b/gr/fecs_data.bin
+  * nvidia/gp10b/gr/fecs_inst.bin
+  * nvidia/gp10b/gr/fecs_sig.bin
+  * nvidia/gp10b/gr/gpccs_bl.bin
+  * nvidia/gp10b/gr/gpccs_data.bin
+  * nvidia/gp10b/gr/gpccs_inst.bin
+  * nvidia/gp10b/gr/gpccs_sig.bin
+  * nvidia/gp10b/gr/sw_bundle_init.bin
+  * nvidia/gp10b/gr/sw_ctx.bin
+  * nvidia/gp10b/gr/sw_method_init.bin
+  * nvidia/gp10b/gr/sw_nonctx.bin
+  * nvidia/gp10b/pmu/desc.bin
+  * nvidia/gp10b/pmu/image.bin
+  * nvidia/gp10b/pmu/sig.bin
+  * nvidia/tegra124/vic03_ucode.bin
+  * Nvidia Tegra 124 XHCI firmware, version 45.46
+    (nvidia/tegra124/xusb.bin)
+  * nvidia/tegra186/vic04_ucode.bin
+  * nvidia/tegra210/vic04_ucode.bin
+  * Nvidia Tegra 210 XHCI firmware, version 50.10
+    (nvidia/tegra210/xusb.bin)
+  * Intel QAT DH895xCC UOF firmware (qat_895xcc.bin)
+  * Intel QAT DH895xCC MMP firmware (qat_895xcc_mmp.bin, qat_mmp.bin)
+  * Intel QAT C3xxx UOF firmware (qat_c3xxx.bin)
+  * Intel QAT C3xxx MMP firmware (qat_c3xxx_mmp.bin)
+  * Intel QAT C62x UOF firmware (qat_c62x.bin)
+  * Intel QAT C62x MMP firmware (qat_c62x_mmp.bin)
+  * Rockchip cdn DisplayPort controller firmware, version 3.1
+    (rockchip/dptx.bin)
+  * Comtrol RocketPort 2 firmware (rp2.fw)
+  * Ralink RT2561 (RT2501/RT5201 chipset) firmware, version 1.2
+    (rt2561.bin)
+  * Ralink RT2561S (RT2501 Turbo/RT5201 Turbo chipset) firmware, version
+    1.2 (rt2561s.bin)
+  * Ralink RT2661 (RT2600/RT5600 chipset) firmware, version 1.2
+    (rt2661.bin)
+  * Ralink RT2760/RT2790/RT2860/RT2890/RT3090
+    (RT2700P[D]/RT2700E[D]/RT2800P[D]/RT2800E[D]/RT3000E[D] chipset)
+    firmware, version 0.40 (rt2860.bin, rt3090.bin)
+  * Ralink RT2870/RT3070/RT3071/RT3072 (RT2800U[D] chipset) firmware,
+    version 0.36 (rt2870.bin, rt3070.bin)
+  * Ralink RT3071/RT3072 firmware, version 29 (rt3071.bin)
+  * Ralink RT3290 firmware, version 1 (rt3290.bin)
+  * Ralink RT2571W/RT2671 (RT2501USB/RT5201USB chipset) firmware,
+    version 1.8 (rt73.bin)
+  * Tehuti network card firmware (tehuti/bdx.bin)
+  * Broadcom BCM5703/BCM5704 TSO firmware (tigon/tg3_tso.bin)
+  * Broadcom BCM5701A0 firmware (tigon/tg3.bin)
+  * Broadcom BCM5705 TSO firmware (tigon/tg3_tso5.bin)
+  * Broadcom BCM57766 firmware (tigon/tg357766.bin)
+  * ADI Eagle IV ADSL configuration, generic (ueagle-atm/CMV4p.bin.v2)
+  * ADI Eagle IV ADSL DSP firmware (ueagle-atm/DSP4p.bin)
+  * ADI Eagle IV firmware (ueagle-atm/eagleIV.fw)
+  * Conexant CX231xx core firmware (v4l-cx231xx-avcore-01.fw)
+  * Conexant CX23418 APU firmware (v4l-cx23418-apu.fw)
+  * Conexant CX23418 CPU firmware (v4l-cx23418-cpu.fw)
+  * Conexant CX23418 ADEC firmware (v4l-cx23418-dig.fw)
+  * Conexant CX25840 firmware (v4l-cx25840.fw)
+  * Conexant CX23885 core firmware (v4l-cx23885-avcore-01.fw)
+  * VIA VT6656 firmware (vntwusb.fw)
+
+Package: firmware-myricom
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 3676
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-myricom_20190114-1+bsos1_all.deb
+Size: 272372
+SHA256: 83eec71b9b355d16fb850729db296061e6b895aa9bf2f73e13b25494451097c9
+SHA1: 626737166484b8c2042568f488b656c524e0dc1e
+MD5sum: a9130258a677ec6b0241eb0a3a7c5c66
+Description: Binary firmware for Myri-10G Ethernet adapters
+ This package contains the binary firmware for Myricom Myri-10G Ethernet
+ adapters supported by the myri10ge driver.
+ .
+ Contents:
+  * Myri-10G firmware (aligned, big RX ring), version 1.4.57
+    (myri10ge_eth_big_z8e.dat)
+  * Myri-10G firmware (aligned), version 1.4.57 (myri10ge_eth_z8e.dat)
+  * Myri-10G firmware (unaligned, big RX ring), version 1.4.57
+    (myri10ge_ethp_big_z8e.dat)
+  * Myri-10G firmware (unaligned), version 1.4.57
+    (myri10ge_ethp_z8e.dat)
+  * Myri-10G firmware (aligned, RSS, big RX rings), version 1.4.57
+    (myri10ge_rss_eth_big_z8e.dat)
+  * Myri-10G firmware (aligned, RSS), version 1.4.57
+    (myri10ge_rss_eth_z8e.dat)
+  * Myri-10G firmware (unaligned, RSS, big RX rings), version 1.4.57
+    (myri10ge_rss_ethp_big_z8e.dat)
+  * Myri-10G firmware (unaligned, RSS), version 1.4.57
+    (myri10ge_rss_ethp_z8e.dat)
+
+Package: firmware-netronome
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 50688
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-netronome_20190114-1+bsos1_all.deb
+Size: 591876
+SHA256: 2619c3006a4eaee433e21f1faaa0aea4163751addc16f0ae2b7edb666cb8a216
+SHA1: 0a02fa43fa38946593abf5088392c72ec5d03122
+MD5sum: 341feb993988d1fb96a605795dea100b
+Description: Binary firmware for Netronome network adapters
+ This package contains the binary firmware for Netronome network adapters
+ supported by the nfp driver.
+ .
+ Contents:
+  * Agilio CX 2x10GbE flower firmware, version AOTC-2.10.A.13
+    (netronome/flower/nic_AMDA0096.nffw,
+    netronome/flower/nic_AMDA0096-0001_2x10.nffw)
+  * Agilio CX 1/2x40GbE flower firmware, version AOTC-2.10.A.13
+    (netronome/flower/nic_AMDA0097.nffw,
+    netronome/flower/nic_AMDA0081.nffw,
+    netronome/flower/nic_AMDA0097-0001_2x40.nffw,
+    netronome/flower/nic_AMDA0097-0001_4x10_1x40.nffw,
+    netronome/flower/nic_AMDA0097-0001_8x10.nffw)
+  * Agilio CX 2x25GbE flower firmware, version AOTC-2.10.A.13
+    (netronome/flower/nic_AMDA0099.nffw,
+    netronome/flower/nic_AMDA0099-0001_1x10_1x25.nffw,
+    netronome/flower/nic_AMDA0099-0001_2x10.nffw,
+    netronome/flower/nic_AMDA0099-0001_2x25.nffw)
+  * Agilio LX (rev 11) 2x40GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0058-0011_2x40.nffw)
+  * Agilio LX (rev 12) 2x40GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0058-0012_2x40.nffw)
+  * Agilio LX 1x100GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0078-0011_1x100.nffw)
+  * Agilio CX 1x40GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0081-0001_1x40.nffw,
+    netronome/nic_AMDA0081-0001_1x40.nffw)
+  * Agilio CX 1x40GbE firmware (4x10GbE mode), version 2.1.13
+    (netronome/nic/nic_AMDA0081-0001_4x10.nffw,
+    netronome/nic_AMDA0081-0001_4x10.nffw)
+  * Agilio CX 2x10GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0096-0001_2x10.nffw,
+    netronome/nic_AMDA0096-0001_2x10.nffw)
+  * Agilio CX 2x40GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0097-0001_2x40.nffw,
+    netronome/nic_AMDA0097-0001_2x40.nffw)
+  * Agilio CX 2x40GbE firmware (4x10GbE+1x40GbE mode), version 2.1.13
+    (netronome/nic/nic_AMDA0097-0001_4x10_1x40.nffw,
+    netronome/nic_AMDA0097-0001_4x10_1x40.nffw)
+  * Agilio CX 2x40GbE firmware (8x10GbE mode), version 2.1.13
+    (netronome/nic/nic_AMDA0097-0001_8x10.nffw,
+    netronome/nic_AMDA0097-0001_8x10.nffw)
+  * Agilio CX 2x25GbE firmware (1x10GbE+1x25GbE mode), version 2.1.13
+    (netronome/nic/nic_AMDA0099-0001_1x10_1x25.nffw)
+  * Agilio CX 2x25GbE firmware (2x10GbE mode), version 2.1.13
+    (netronome/nic/nic_AMDA0099-0001_2x10.nffw,
+    netronome/nic_AMDA0099-0001_2x10.nffw)
+  * Agilio CX 2x25GbE firmware, version 2.1.13
+    (netronome/nic/nic_AMDA0099-0001_2x25.nffw,
+    netronome/nic_AMDA0099-0001_2x25.nffw)
+
+Package: firmware-netxen
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1865
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-netxen_20190114-1+bsos1_all.deb
+Size: 1241762
+SHA256: 2ce874a82864876f3aae64ee21e280c32a23ebe892b9cc9f5a75185b24a5c551
+SHA1: 436046def1a927d054df2f9f485a6edc93a3b906
+MD5sum: e8b2f2536e0a18d77a821af52ff60d4c
+Description: Binary firmware for QLogic Intelligent Ethernet (3000 and 3100 Series)
+ This package contains the binary firmware for QLogic (formerly NetXen)
+ Intelligent network adapters supported by the netxen_nic and qlcnic
+ drivers.
+ .
+ Contents:
+  * phanfw.bin
+
+Package: firmware-qcom-media
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 2067
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-qcom-media_20190114-1+bsos1_all.deb
+Size: 701064
+SHA256: 4f57f05d89a62150d63b0f7e558dd8bf8217b41d3df9fb2a250981b8b2eaab08
+SHA1: b7e8c60bf532acea0e26580dd894cf12f2d9aff2
+MD5sum: b9c8aa06f0abb6e0b323afecc8ef2e4c
+Description: Binary firmware for Qualcomm graphics/video
+ This package contains the binary firmware for Qualcomm Adreno GPUs and
+ Venus video accelerators.
+ .
+ Contents:
+  * Qualcomm Adreno 300 PFP firmware (qcom/a300_pfp.fw)
+  * Qualcomm Adreno 300 PM4 firmware (qcom/a300_pm4.fw)
+  * Qualcomm Adreno 530 PFP firmware (qcom/a530_pfp.fw)
+  * Qualcomm Adreno 530 PM4 firmware (qcom/a530_pm4.fw)
+  * Qualcomm Adreno 530 Zap firmware part 0 (qcom/a530_zap.b00)
+  * Qualcomm Adreno 530 Zap firmware part 1 (qcom/a530_zap.b01)
+  * Qualcomm Adreno 530 Zap firmware part 2 (qcom/a530_zap.b02)
+  * Qualcomm Adreno 530 Zap firmware header (qcom/a530_zap.mdt)
+  * Qualcomm Adreno 530 v3 GPMU firmware (qcom/a530v3_gpmu.fw2)
+  * Qualcomm Venus 1.8 firmware part 0 (qcom/venus-1.8/venus.b00)
+  * Qualcomm Venus 1.8 firmware part 1 (qcom/venus-1.8/venus.b01)
+  * Qualcomm Venus 1.8 firmware part 2 (qcom/venus-1.8/venus.b02)
+  * Qualcomm Venus 1.8 firmware part 3 (qcom/venus-1.8/venus.b03)
+  * Qualcomm Venus 1.8 firmware part 4 (qcom/venus-1.8/venus.b04)
+  * Qualcomm Venus 1.8 firmware header (qcom/venus-1.8/venus.mdt)
+  * Qualcomm Venus 4.2 firmware part 0 (qcom/venus-4.2/venus.b00)
+  * Qualcomm Venus 4.2 firmware part 1 (qcom/venus-4.2/venus.b01)
+  * Qualcomm Venus 4.2 firmware part 2 (qcom/venus-4.2/venus.b02)
+  * Qualcomm Venus 4.2 firmware part 3 (qcom/venus-4.2/venus.b03)
+  * Qualcomm Venus 4.2 firmware part 4 (qcom/venus-4.2/venus.b04)
+  * Qualcomm Venus 4.2 firmware header (qcom/venus-4.2/venus.mdt)
+
+Package: firmware-qlogic
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 7387
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-qlogic_20190114-1+bsos1_all.deb
+Size: 3169072
+SHA256: de5d25d84540a72b0fe6c7aa5d24e8b29209e195bafeb448792eb316f987e0f5
+SHA1: 8168b8f8d612471208918b99438ae3195a301747
+MD5sum: 81663aa6030c78df4a4a742de3c59cf8
+Description: Binary firmware for QLogic HBAs
+ This package contains the binary firmware for QLogic Infiniband, SCSI,
+ Fibre Channel/FCoE adapters and Converged Network Adapters supported by
+ the bfa, bna, ip_iband, qed, qla1280 and qla2xxx drivers.
+ .
+ Contents:
+  * Brocade 425/825/42B/82B/415/815/41B/81B firmware, version 3.2.3.0
+    (cbfw-3.2.3.0.bin)
+  * Brocade 425/825/42B/82B/415/815/41B/81B firmware, version 3.2.5.1
+    (cbfw-3.2.5.1.bin)
+  * Brocade 1860/1867/1869 firmware, version 3.2.3.0 (ct2fw-3.2.3.0.bin)
+  * Brocade 1860/1867/1869 firmware, version 3.2.5.1 (ct2fw-3.2.5.1.bin)
+  * Brocade 1010/1020/1007/1741/804 firmware, version 3.2.3.0
+    (ctfw-3.2.3.0.bin)
+  * Brocade 1010/1020/1007/1741/804 firmware, version 3.2.5.1
+    (ctfw-3.2.5.1.bin)
+  * QLogic QL45000 series firmware, version 8.10.10.0
+    (qed/qed_init_values_zipped-8.10.10.0.bin)
+  * QLogic QL45000 series firmware, version 8.33.1.0
+    (qed/qed_init_values_zipped-8.33.1.0.bin)
+  * QLogic QL45000 series firmware, version 8.33.11.0
+    (qed/qed_init_values_zipped-8.33.11.0.bin)
+  * QLogic QL45000 series firmware, version 8.37.2.0
+    (qed/qed_init_values_zipped-8.37.2.0.bin)
+  * QLogic QLA1040 firmware, version 7.65.06 (qlogic/1040.bin)
+  * QLogic QLA1080, 1240, 1280 firmware, version 8.15.11
+    (qlogic/1280.bin)
+  * QLogic QLA10160, 12160 firmware, version 10.04.42 (qlogic/12160.bin)
+  * QLogic IBA7220 serdes firmware (qlogic/sd7220.fw)
+  * QLogic QLA2100 firmware, version 1.19.38 (ql2100_fw.bin)
+  * QLogic QLA2200 firmware, version 2.02.08 (ql2200_fw.bin)
+  * QLogic QLA2300, ISP2312, SP202 firmware, version 3.03.28
+    (ql2300_fw.bin)
+  * QLogic ISP2322, SP212 firmware, version 3.03.28 (ql2322_fw.bin)
+  * QLogic ISP2422, ISP2432[M], SP222, SP232 firmware, version 8.07.00
+    (ql2400_fw.bin)
+  * QLogic ISP2532 firmware, version 8.07.00 (ql2500_fw.bin)
+
+Package: firmware-ralink
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 41
+Depends: firmware-misc-nonfree
+Multi-Arch: foreign
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/f/firmware-nonfree/firmware-ralink_20190114-1+bsos1_all.deb
+Size: 17554
+SHA256: 530e686fd1e78aba081c83104b59312d14dd42e828ef54c28a9e0c8f8fd9a0e4
+SHA1: ea900c32e6dabd1279e9843774703b445a470007
+MD5sum: f3eb26d2c5643c04760e9be4f286bf9c
+Description: Binary firmware for Ralink wireless cards (dummmy package)
+ This is a dummy transitional package.  It can be safely removed.
+
+Package: firmware-realtek
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1553
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-realtek_20190114-1+bsos1_all.deb
+Size: 497060
+SHA256: a5cb46f524423e0499d8bbca7f9bccc08bf485e96b1b6cecd6571e9877affe4d
+SHA1: 70aad6060b7ac392870ccb7655692ba1c4bba91f
+MD5sum: a9abfc162f3b6dd15f2b8246faf22947
+Description: Binary firmware for Realtek wired/wifi/BT adapters
+ This package contains the binary firmware for Realtek Ethernet, wifi and
+ Bluetooth adapters supported by various drivers.
+ .
+ Contents:
+  * Realtek RTL8192E boot code (RTL8192E/boot.img)
+  * Realtek RTL8192E init data (RTL8192E/data.img)
+  * Realtek RTL8192E main code (RTL8192E/main.img)
+  * Realtek RTL8192EE Bluetooth firmware (rtl_bt/rtl8192ee_fw.bin)
+  * Realtek RTL8812AE Bluetooth firmware (rtl_bt/rtl8812ae_fw.bin)
+  * Realtek RTL8761A Bluetooth firmware (rtl_bt/rtl8761a_fw.bin)
+  * Realtek RTL8821A Bluetooth firmware (rtl_bt/rtl8821a_fw.bin)
+  * Realtek RTL8192EU Bluetooth firmware (rtl_bt/rtl8192eu_fw.bin)
+  * Realtek RTL8723AU rev A Bluetooth firmware (rtl_bt/rtl8723a_fw.bin)
+  * Realtek RTL8723BU rev B Bluetooth firmware (rtl_bt/rtl8723b_fw.bin)
+  * Realtek RTL8723D Bluetooth config (rtl_bt/rtl8723d_config.bin)
+  * Realtek RTL8723D Bluetooth firmware (rtl_bt/rtl8723d_fw.bin)
+  * Realtek RTL8821C Bluetooth config (rtl_bt/rtl8821c_config.bin)
+  * Realtek RTL8821C Bluetooth firmware (rtl_bt/rtl8821c_fw.bin)
+  * Realtek RTL8822B Bluetooth config (rtl_bt/rtl8822b_config.bin)
+  * Realtek RTL8822B Bluetooth firmware (rtl_bt/rtl8822b_fw.bin)
+  * Realtek RTL8105E-1 firmware (rtl_nic/rtl8105e-1.fw)
+  * Realtek RTL8106E-1 firmware, version 0.0.1 (rtl_nic/rtl8106e-1.fw)
+  * Realtek RTL8106E-2 firmware, version 0.0.1 (rtl_nic/rtl8106e-2.fw)
+  * Realtek RTL8107E-1 firmware, version 0.0.2 (rtl_nic/rtl8107e-1.fw)
+  * Realtek RTL8107E-2 firmware, version 0.0.2 (rtl_nic/rtl8107e-2.fw)
+  * Realtek RTL8111D-1/RTL8168D-1 firmware (rtl_nic/rtl8168d-1.fw)
+  * Realtek RTL8111D-2/RTL8168D-2 firmware (rtl_nic/rtl8168d-2.fw)
+  * Realtek RTL8168E-1 firmware (rtl_nic/rtl8168e-1.fw)
+  * Realtek RTL8168E-2 firmware (rtl_nic/rtl8168e-2.fw)
+  * Realtek RTL8168E-3 firmware, version 0.0.4 (rtl_nic/rtl8168e-3.fw)
+  * Realtek RTL8168F-1 firmware, version 0.0.5 (rtl_nic/rtl8168f-1.fw)
+  * Realtek RTL8168F-2 firmware, version 0.0.4 (rtl_nic/rtl8168f-2.fw)
+  * Realtek RTL8168G-1 firmware, version 0.0.3 (rtl_nic/rtl8168g-1.fw)
+  * Realtek RTL8168G-2 firmware, version 0.0.1 (rtl_nic/rtl8168g-2.fw)
+  * Realtek RTL8168G-3 firmware, version 0.0.1 (rtl_nic/rtl8168g-3.fw)
+  * Realtek RTL8168H-1 firmware, version 0.0.2 (rtl_nic/rtl8168h-1.fw)
+  * Realtek RTL8168H-2 firmware, version 0.0.2 (rtl_nic/rtl8168h-2.fw)
+  * Realtek RTL8402-1 firmware, version 0.0.1 (rtl_nic/rtl8402-1.fw)
+  * Realtek RTL8411-1 firmware, version 0.0.3 (rtl_nic/rtl8411-1.fw)
+  * Realtek RTL8411-2 firmware, version 0.0.1 (rtl_nic/rtl8411-2.fw)
+  * Realtek RTL8188EE firmware (rtlwifi/rtl8188efw.bin)
+  * Realtek RTL8188EU firmware (rtlwifi/rtl8188eufw.bin)
+  * Realtek RTL8192CE/RTL8188CE firmware (rtlwifi/rtl8192cfw.bin)
+  * Realtek RTL8192CE/RTL8188CE B-cut firmware
+    (rtlwifi/rtl8192cfwU_B.bin)
+  * Realtek RTL8188CE A-cut firmware, version 4.816.2011
+    (rtlwifi/rtl8192cfwU.bin)
+  * Realtek RTL8192CU/RTL8188CU UMC A-cut firmware
+    (rtlwifi/rtl8192cufw_A.bin)
+  * Realtek RTL8192CU/RTL8188CU UMC B-cut firmware
+    (rtlwifi/rtl8192cufw_B.bin)
+  * Realtek RTL8192CU/RTL8188CU TMSC firmware
+    (rtlwifi/rtl8192cufw_TMSC.bin)
+  * Realtek RTL8192CU/RTL8188CU fallback firmware
+    (rtlwifi/rtl8192cufw.bin)
+  * Realtek RTL8192DE firmware (rtlwifi/rtl8192defw.bin)
+  * Realtek RTL8192EE wifi firmware (rtlwifi/rtl8192eefw.bin)
+  * Realtek RTl8192EU non-WoWLAN firmware (rtlwifi/rtl8192eu_nic.bin)
+  * Realtek RTl8192EU WoWLAN firmware (rtlwifi/rtl8192eu_wowlan.bin)
+  * Realtek RTL8192SE/RTL8191SE firmware, version 4.816.2011
+    (rtlwifi/rtl8192sefw.bin)
+  * Realtek RTL8192SU/RTL8712U firmware (rtlwifi/rtl8712u.bin)
+  * Realtek RTL8723AU rev A wifi-with-BT firmware
+    (rtlwifi/rtl8723aufw_A.bin)
+  * Realtek RTL8723AU rev B wifi-with-BT firmware
+    (rtlwifi/rtl8723aufw_B.bin)
+  * Realtek RTL8723AU rev B wifi-only firmware
+    (rtlwifi/rtl8723aufw_B_NoBT.bin)
+  * Realtek RTL8723BE firmware, version 36 (rtlwifi/rtl8723befw_36.bin)
+  * Realtek RTL8723BE firmware (rtlwifi/rtl8723befw.bin)
+  * Realtek RTL8723BS BT firmware (rtlwifi/rtl8723bs_bt.bin)
+  * Realtek RTL8723BS wifi non-WoWLAN firmware
+    (rtlwifi/rtl8723bs_nic.bin)
+  * Realtek RTL8723BS wifi WoWLAN firmware
+    (rtlwifi/rtl8723bs_wowlan.bin)
+  * Realtek RTl8723BU non-WoWLAN firmware (rtlwifi/rtl8723bu_nic.bin)
+  * Realtek RTl8723BU WoWLAN firmware (rtlwifi/rtl8723bu_wowlan.bin)
+  * Realtek RTL8723DE firmware (rtlwifi/rtl8723defw.bin)
+  * Realtek RTL8723AE rev B firmware (rtlwifi/rtl8723fw_B.bin)
+  * Realtek RTL8723AE rev A firmware (rtlwifi/rtl8723fw.bin)
+  * Realtek RTL8821AE firmware, version 29 (rtlwifi/rtl8821aefw_29.bin)
+  * Realtek RTL8821AE firmware (rtlwifi/rtl8821aefw_wowlan.bin)
+  * Realtek RTL8821AE firmware (rtlwifi/rtl8821aefw.bin)
+  * Realtek RTL8822BE firmware (rtlwifi/rtl8822befw.bin)
+
+Package: firmware-samsung
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1775
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-samsung_20190114-1+bsos1_all.deb
+Size: 520114
+SHA256: 7698baadf1ba998ddfa398d29f8cbf6b76b09a4005386d29e0eae9eaef09f177
+SHA1: 472f54c930da45427b46255abbf3c8da7d818fdf
+MD5sum: f9a08fdd1bb949d47f6946b9ccd4ccff
+Description: Binary firmware for Samsung MFC video codecs
+ This package contains the binary firmware for Samsung MFC video codecs
+ used in Exynos SoCs and supported by the s5p-mfc driver.
+ .
+ Contents:
+  * MFCv5 firmware (s5p-mfc.fw)
+  * MFCv6 firmware, version 1 (s5p-mfc-v6.fw)
+  * MFCv6 firmware, version 2 (s5p-mfc-v6-v2.fw)
+  * MFCv7 firmware (s5p-mfc-v7.fw)
+  * MFCv8 firmware (s5p-mfc-v8.fw)
+
+Package: firmware-siano
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1053
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-siano_20190114-1+bsos1_all.deb
+Size: 322984
+SHA256: c1e8e397f1c627e0d49b3b6e90e63d7ddfbfd5dd86a5acebecb8e8ae26575f47
+SHA1: 4edbf2897039eaf680b26c5d4958ee0a80ba50da
+MD5sum: 785df3a7f7b5c5d043d4ea67b27d2f04
+Description: Binary firmware for Siano MDTV receivers
+ This package contains the binary firmware for Siano Mobile Digital TV
+ receivers supported by the smsmdtv driver.
+ .
+ Contents:
+  * cmmb_vega_12mhz.inp
+  * cmmb_venice_12mhz.inp
+  * dvb_nova_12mhz.inp
+  * dvb_nova_12mhz_b0.inp
+  * isdbt_nova_12mhz.inp
+  * isdbt_nova_12mhz_b0.inp
+  * isdbt_rio.inp
+  * sms1xxx-hcw-55xxx-dvbt-02.fw
+  * sms1xxx-hcw-55xxx-isdbt-02.fw
+  * sms1xxx-nova-a-dvbt-01.fw
+  * sms1xxx-nova-b-dvbt-01.fw
+  * sms1xxx-stellar-dvbt-01.fw
+  * tdmb_nova_12mhz.inp
+
+Package: firmware-ti-connectivity
+Source: firmware-nonfree
+Version: 20190114-1+bsos1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 4489
+Suggests: initramfs-tools
+Multi-Arch: foreign
+Homepage: https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: non-free/kernel
+Filename: pool/non-free/f/firmware-nonfree/firmware-ti-connectivity_20190114-1+bsos1_all.deb
+Size: 1036892
+SHA256: debd344c4dc9b92544ad369e2876561d8ab3276edf080797f2ed3b24fb244e3f
+SHA1: 4f6068d1b08421a594408ed434fb56d44a420376
+MD5sum: 34436d871cde87fc90ee46f4a8706009
+Description: Binary firmware for TI Connectivity wifi and BT/FM/GPS adapters
+ This package contains the binary firmware for Texas Instruments WL1251,
+ WL127x, WL128x and WL18xx wireless network chips supported by the wl1251,
+ wl12xx and wl18xx drivers and BT/FM/GPS chips supported by the st_drv
+ driver.
+ .
+ Contents:
+  * ti-connectivity/TIInit_6.2.31.bts
+  * ti-connectivity/TIInit_6.6.15.bts
+  * ti-connectivity/TIInit_7.2.31.bts
+  * TI WL1251 firmware (ti-connectivity/wl1251-fw.bin)
+  * TI WL1251 reference NVS (ti-connectivity/wl1251-nvs.bin)
+  * TI WL127x multi-role firmware, version 6.5.7.0.50
+    (ti-connectivity/wl127x-fw-5-mr.bin)
+  * TI WL127x PLT (calibration) firmware, version 6.3.10.0.142
+    (ti-connectivity/wl127x-fw-5-plt.bin)
+  * TI WL127x single-role firmware, version 6.3.10.0.142
+    (ti-connectivity/wl127x-fw-5-sr.bin)
+  * TI WL127x reference NVS (ti-connectivity/wl127x-nvs.bin,
+    ti-connectivity/wl1271-nvs.bin, ti-connectivity/wl12xx-nvs.bin)
+  * TI WL128x multi-role firmware, version 7.5.7.0.50
+    (ti-connectivity/wl128x-fw-5-mr.bin)
+  * TI WL128x PLT (calibration) firmware, version 7.3.10.2.142
+    (ti-connectivity/wl128x-fw-5-plt.bin)
+  * TI WL128x single-role firmware, version 7.3.10.0.142
+    (ti-connectivity/wl128x-fw-5-sr.bin)
+  * TI WL128x reference NVS (ti-connectivity/wl128x-nvs.bin)
+  * TI WL18xx firmware, ABI 2 (ti-connectivity/wl18xx-fw-2.bin)
+  * TI WL18xx firmware, ABI 3 (ti-connectivity/wl18xx-fw-3.bin)
+  * TI WL18xx firmware, ABI 4, version 8.9.0.0.79
+    (ti-connectivity/wl18xx-fw-4.bin)
+
+Package: libatiadlxx-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 54
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.7), libdrm-amdgpu-pro-amdgpu1, libdrm2-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libatiadlxx-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 9108
+SHA256: a8897fee98f39cbf23154e822e8b1760497116bbce53e79dd415fabb77b0a23c
+SHA1: 530ded0ab5282e3d671b90f4631e7d3a43c579fc
+MD5sum: ce3f2caa6a62a4e4431fe9d419d80326
+Description: ADL -- runtime
+
+Package: libatiadlxx-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 67
+Depends: libatiadlxx-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libatiadlxx-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 9588
+SHA256: d18093e1b419c5256813698cc443060ce741844a367cd8926e692e220efc1e3e
+SHA1: 86d8b2f64ca3cab41cfcd23f27b3314419f4c390
+MD5sum: 6ac73c70792ef68395b6986e76c53d24
+Description: ADL -- development files
+
+Package: libcuda1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 14268
+Pre-Depends: nvidia-legacy-check (>= 343)
+Depends: nvidia-support, nvidia-alternative (= 415.27-1+steamosb2+bsos1), libnvidia-fatbinaryloader (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Recommends: nvidia-kernel-dkms (= 415.27-1+steamosb2+bsos1) | nvidia-kernel-415.27, nvidia-smi, libnvidia-cfg1 (= 415.27-1+steamosb2+bsos1), nvidia-persistenced
+Suggests: nvidia-cuda-mps, nvidia-kernel-dkms (>= 415.27) | nvidia-kernel-source (>= 415.27)
+Provides: libcuda-5.0-1, libcuda-5.0-1-i386, libcuda-5.5-1, libcuda-5.5-1-i386, libcuda-6.0-1, libcuda-6.0-1-i386, libcuda-6.5-1, libcuda-6.5-1-i386, libcuda-7.0-1, libcuda-7.0-1-i386, libcuda-7.5-1, libcuda-7.5-1-i386, libcuda-8.0-1, libcuda-8.0-1-i386, libcuda-9.0-1, libcuda-9.0-1-i386, libcuda-9.1-1, libcuda-9.1-1-i386, libcuda-9.2-1, libcuda-9.2-1-i386, libcuda1-any
+Multi-Arch: same
+Homepage: https://www.nvidia.com/CUDA
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libcuda1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 1987788
+SHA256: 46969861db16daa72d9d5d91e9665033f04aa4e855bb0c5d0e9bf60f6d6bea0d
+SHA1: 80b86e16ac769f4582aab533ac95b7ea93b6d677
+MD5sum: da1fa183614b5e78d5ec76bd3ec9b19d
+Description: NVIDIA CUDA Driver Library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ This package contains the CUDA Driver API library for low-level CUDA
+ programming.
+ .
+ Supported NVIDIA devices include GPUs starting from GeForce 8 and Quadro FX
+ series, as well as the Tesla computing processors.
+ .
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-415.27.
+
+Package: libcuda1-i386
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libcuda1
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libcuda1-i386_415.27-1+steamosb2+bsos1_i386.deb
+Size: 200972
+SHA256: a969ad29280680ebce53c86938d8102616e3936c673df6ae242cb3ccce5f0a53
+SHA1: c3336ac5d044f3e40e7e2a4ec7e56ee7822fdeaf
+MD5sum: c6a79aa58dc51a65a195dff4798e3b99
+Description: NVIDIA CUDA 32-bit runtime library
+ This metapackage helps the automatic installation of the 32-bit NVIDIA CUDA
+ library when installing libcuda1 on amd64 with foreign
+ architecture i386 enabled.
+
+Package: libdrm-amdgpu-pro-amdgpu1
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 77
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.2), libdrm2-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libdrm-amdgpu-pro-amdgpu1_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 17252
+SHA256: 1da28815d1d2260c537d0d5819cee934e55bb6c56f84f36f73bfcdeed9bddfe6
+SHA1: d0827dc9315763f1833eccc208677196e4722a0f
+MD5sum: fb2518674a3474e2f7f373746f9929a9
+Description: Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the amdgpu-specific kernel
+ DRM services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI). The DRI is
+ currently used on Linux to provide hardware-accelerated OpenGL drivers.
+
+Package: libdrm-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 459
+Depends: libdrm2-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1), libdrm-amdgpu-pro-amdgpu1 (= 16.40.4-317586+steamos1+bsos1)
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libdrm-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 77262
+SHA256: a4d4effb1c7e23d471b0780afc69f7436560e3bb795b306217c1c8453e8e111c
+SHA1: 51ef658279123997f561c1a232d13ea551ed1ac5
+MD5sum: 3f785427b210e4bbbee16c86ab3ecae7
+Description: Userspace interface to kernel DRM services -- development files
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the development environment for libdrm.
+
+Package: libdrm2-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 92
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.2)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libdrm2-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 22776
+SHA256: c1594e56a777b0c5114495a68f3b5b2e3e9d4a2cfd1be30ad043e1c0a068b956
+SHA1: 125f1e05139097bb5f7efa9fb27b5fde3eea4f1c
+MD5sum: 9b6a3544cd2186436b052c224e3836e3
+Description: Userspace interface to kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the runtime environment for libdrm.
+
+Package: libegl-nvidia0
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1168
+Depends: nvidia-alternative (= 415.27-1+steamosb2+bsos1), libnvidia-eglcore (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libegl-nvidia0_415.27-1+steamosb2+bsos1_i386.deb
+Size: 402034
+SHA256: 2c342ebf8c02de88d9ff838d7cf982c9a869b4bc6a0940aee4e105cc1360edb8
+SHA1: 6dc38bc8ec1b7e0a301e9137d2e0a4918f42f09f
+MD5sum: 921283539b1a3277c22231aece80725e
+Description: NVIDIA binary EGL library
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+ .
+ This package contains the driver specific binary EGL implementation provided
+ by NVIDIA that is accessed via GLVND.
+
+Package: libegl1-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 57
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.1.1)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libegl1-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 8796
+SHA256: 8087fa58764fd7e6ee045fe4658784bd946b9d1ecbf548ebe707cc721013a4eb
+SHA1: 4117fe54b29a9a3d540cf8f8ef7f5899aac2a178
+MD5sum: 3d28a1ae395eaea7d4b64014735d97b3
+Description: implementation of the EGL API -- runtime
+
+Package: libegl1-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 47
+Depends: libegl1-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libegl1-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5766
+SHA256: 519107aee8ad5408411043f088f657a8c4f634c3a66ed5f5a669d180a425cb17
+SHA1: 44e31d673d7ebc93ceb7184dcc180e22b0fab363
+MD5sum: d4a5ec97e8f66997a035b1baa114abb8
+Description: implementation of the EGL API -- development files
+
+Package: libegl1-glvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 244
+Depends: libegl1 (>= 0.2.999+git20170802~)
+Conflicts: libegl1 (<< 0.2.999+git20170802~), libegl1-nvidia (<< 387.22-0~)
+Replaces: libegl1-nvidia (<= 415.27-1+steamosb2+bsos1~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libegl1-glvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201464
+SHA256: 5fc4504acefc7c75200a23c8deeeb25ff18229c8bbfeff7f5fa2921e904d2307
+SHA1: 47b524c1858921a08b0164f9ae90a51f0feab0a6
+MD5sum: 3cc54eccde75eb14c8559dfb1c628abb
+Description: Transitional package for GLVND dispatcher -- libEGL
+ This package used to contain the GLVND dispatcher for libEGL.so.1.
+ It now depends on the open-source equivalent.
+
+Package: libegl1-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libegl1 (>= 0.2.999+git20170802~), libegl-nvidia0
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libegl1-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201062
+SHA256: 6854a8bef9288a063cba7d0c0babd61478a249f1953a473cd21ac6d19870a235
+SHA1: 4c95f3cfded4a9e92e9d199c37354584172df71f
+MD5sum: 3e8c32b69346ff8a2b049c7b1805ea08
+Description: Transitional package deprecating NVIDIA binary EGL library (non-GLVND)
+ This package used to contain the non-GLVND libEGL.so.375.66 / libEGL.so.1.
+ It now depends on the libEGL.so.1 GLVND dispatcher, together with the
+ libEGL_nvidia.so.0 ICD that it can load.
+
+Package: libfglrx-amdxvba1
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: mesa-va-drivers
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/libfglrx-amdxvba1_0+steamos1+bsos1_i386.deb
+Size: 31052
+SHA256: f587de4f3e6e83d0bc4a9d9487dbb5c78baf1366623245a5ba7aa59a3a9f5ab0
+SHA1: 0967174ca630e56b5c0194b3dc3e793c31493372
+MD5sum: 7456fe0faea8ced4bd8354979acc793f
+Description: transitional package from non-free RadeonHD VA-API driver to Mesa
+ SteamOS no longer supports fglrx. This package pulls in Mesa's VA-API drivers
+ instead.
+
+Package: libgbm-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 35
+Depends: libgbm1-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libgbm-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5694
+SHA256: da8aa351da98a9f5c676bcdf1c9e50f73ce25077cba217737e3ae779ab804322
+SHA1: e62a01331eaea9ee8ee5459e44acb9f80b80ebef
+MD5sum: 78bebff46cb2486887fdedac2e472ca8
+Description: generic buffer management API -- development files
+
+Package: libgbm1-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 222
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.2), libdrm-amdgpu-pro-amdgpu1, libdrm2-amdgpu-pro, libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.1.1)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libgbm1-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 63196
+SHA256: 4acabb44fb37455588bc8d0b0d071cb0697ab816f3bffab258d81b592f566f7f
+SHA1: b8e87cd42d5870cc03c5f62d3cd9b62153fd23e3
+MD5sum: c9d97fdbbc1947f37dd7dcae88428786
+Description: generic buffer management API -- runtime
+
+Package: libgl1-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 47
+Depends: libgl1-amdgpu-pro-glx
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libgl1-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5772
+SHA256: 948699fce54f174816925b07fb102f324c3c665b2561b8f1c38291b1fbce2dae
+SHA1: d86ded3e9cfdfbbd4d8d0f5542dde7d0053357a8
+MD5sum: bfb2488089012e59964591b6826f864d
+Description: implementation of the OpenGL API -- GLX development files
+
+Package: libgl1-amdgpu-pro-dri
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 43525
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~), libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.1.1), libx11-6, libxext6
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libgl1-amdgpu-pro-dri_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 8200796
+SHA256: d076f711541b088ae8bf53e8caad9746bc667229670ea2c646a185d3b21626b9
+SHA1: 56327de505b687ea785fb23188f957f75f05f1c3
+MD5sum: cacd2fb2eb048b0c96c3bad7d91e7ac7
+Description: implementation of the OpenGL API -- DRI modules
+
+Package: libgl1-amdgpu-pro-glx
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 686
+Pre-Depends: multiarch-support
+Depends: libc6 (>= 2.3.6-6~), libdrm2-amdgpu-pro, libgcc1 (>= 1:4.1.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri2-0 (>= 1.8), libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-sync1, libxcb1 (>= 1.9.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxshmfence1, libxxf86vm1
+Recommends: libgl1-amdgpu-pro-dri (= 16.40.4-317586+steamos1+bsos1)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libgl1-amdgpu-pro-glx_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 118894
+SHA256: 365d5b3bfacdc2f4c973ca837303dec482177ba52b2bb85614cc830545815e2b
+SHA1: df449f7051f95f9ec3f6e26ac85361e8e711933d
+MD5sum: fdfe9f99b6801d9767f075a9a631b8ee
+Description: implementation of the OpenGL API -- GLX runtime
+
+Package: libgl1-fglrx-glx
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: glx-alternative-mesa, libgl1-mesa-glx, libgl1-mesa-dri
+Multi-Arch: same
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/libgl1-fglrx-glx_0+steamos1+bsos1_i386.deb
+Size: 31044
+SHA256: b27a0e650f1e1c563557e0bb06e4060a94a92fd5fbe595c899fb57699afb83af
+SHA1: d1bcfc02cb771ae8d901320f284070b31b71eda0
+MD5sum: 606022771b15a14d3daa32db24415b85
+Description: transitional package from non-free RadeonHD libGL to Mesa
+ SteamOS no longer supports fglrx. This package pulls in Mesa instead.
+
+Package: libgl1-fglrx-glx-i386
+Source: fglrx-driver
+Version: 2:0+steamos1+bsos1
+Architecture: i386
+Maintainer: Fglrx packaging team <pkg-fglrx-devel@lists.alioth.debian.org>
+Installed-Size: 54
+Depends: libgl1-fglrx-glx
+Multi-Arch: foreign
+Homepage: http://support.amd.com/en-us/download/desktop?os=Linux%20x86
+Priority: extra
+Section: non-free/oldlibs
+Filename: pool/non-free/f/fglrx-driver/libgl1-fglrx-glx-i386_0+steamos1+bsos1_i386.deb
+Size: 31042
+SHA256: 1c785af1dfd3f57337463a9d879a27b9631778b92a5aa7e13405e147d37a05a0
+SHA1: 0cc123464dfa9619475bd1aa13dbc6bcdd74e49f
+MD5sum: a3d6b6d0c4bea184957a45849e95d0e4
+Description: transitional package from non-free RadeonHD libGL to Mesa (32-bit)
+ SteamOS no longer supports fglrx. This package pulls in 32-bit Mesa instead.
+
+Package: libgl1-glvnd-nvidia-glx
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libgl1 (>= 0.2.999+git20170802~)
+Conflicts: libgl1 (<< 0.2.999+git20170802~), libgl1-nvidia-glx (<< 387.22-0~)
+Replaces: libgl1-nvidia-glx (<< 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgl1-glvnd-nvidia-glx_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201040
+SHA256: 2f3265bfa11687c5e6a8486721aa84bfc4a6c978f083368d0079045480b2ee8c
+SHA1: 2a362c640457ddabb9ff53ad274976cd758d9a3b
+MD5sum: 1c0e1cde73d87a2673b1411a4d317ecd
+Description: Transitional package for GLVND dispatcher -- libGL
+ This package used to contain the GLVND dispatcher for libGL.so.1.
+ In SteamOS, it now depends on the open-source equivalent.
+
+Package: libgl1-nvidia-glvnd-glx
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 389
+Depends: libgl1 (>= 0.2.999), libglx-nvidia0 (= 415.27-1+steamosb2+bsos1)
+Provides: libgl1-nvidia-glx-any
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgl1-nvidia-glvnd-glx_415.27-1+steamosb2+bsos1_i386.deb
+Size: 358120
+SHA256: ff67df120d83c988dac2024eb886a08e4202f2c8fc0fb3590e2a0ef46d89cf01
+SHA1: 65dd8af7b6383bd08ee9c7d309374d1bcda70980
+MD5sum: d01f43b108fa0972ca26ede47bfe1c58
+Description: NVIDIA binary OpenGL/GLX library (GLVND variant)
+ The NVIDIA binary driver provides optimized hardware acceleration of
+ OpenGL/GLX/EGL/GLES applications via a direct-rendering X Server
+ for graphics cards using NVIDIA chip sets.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glvnd-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+ .
+ This metapackage depends on the NVIDIA binary OpenGL/GLX implementation using
+ GLVND and the corresponding GLVND loader library.
+
+Package: libgl1-nvidia-glx
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 389
+Depends: libgl1 (>= 0.2.999+git20170802~), libglx-nvidia0
+Conflicts: libgl1-nvidia-glvnd-glx (<< 387.22-0~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgl1-nvidia-glx_415.27-1+steamosb2+bsos1_i386.deb
+Size: 358038
+SHA256: 86a247cdd29bb8c7492760e77ad7c4fe75faa6da03e77dca0abca3a518059295
+SHA1: bb20d894f9e12edab525f18019de28f395a184da
+MD5sum: 4049c25deff7bd0a8e5ef460e2e66188
+Description: Transitional package deprecating NVIDIA binary OpenGL/GLX library (non-GLVND)
+ This package used to contain the non-GLVND libGL.so.375.66 / libGL.so.1.
+ It now depends on the GLVND dispatcher libGL.so.1, and the NVIDIA ICD
+ libGLX_nvidia.so.0 that can be loaded by the dispatcher.
+
+Package: libgldispatch0-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libglvnd0 (>= 0.2.999+git20170802~)
+Conflicts: libglvnd0 (<= 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgldispatch0-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201034
+SHA256: 177e18ec1795c79e9525a9205b33cd7585bb6b595ed3bb4a56677a08e1067712
+SHA1: a5fbc73325f55b2bb206b770daaba17714fb3337
+MD5sum: b4e61783d7bbc81cc4c5cc0ec5f0d11b
+Description: Transitional package to help upgrades due to a package rename
+ In versions before 375.82-2, this package contained NVIDIA's binary
+ libGLdispatch.so.0. It is now a transitional package to install the
+ open source equivalent.
+
+Package: libgles-nvidia1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 310
+Depends: nvidia-alternative (= 415.27-1+steamosb2+bsos1), libgles1 (>= 0.2.999), libnvidia-eglcore (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles-nvidia1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 216948
+SHA256: 69108385ca2aa7f377cfab0ebec17b6b7df25377951b5207872d29762cc3bf27
+SHA1: d622582f967b0f2528ca9378a72572f400297eb5
+MD5sum: 20ef507fec90244480c20d469e67b194
+Description: NVIDIA binary OpenGL|ES 1.x library
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ .
+ OpenGL|ES 1.x provides an API for fixed-function hardware.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+ .
+ This package contains the driver specific binary OpenGL|ES 1.x implementation
+ by NVIDIA that is accessed via GLVND.
+
+Package: libgles-nvidia2
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 356
+Depends: nvidia-alternative (= 415.27-1+steamosb2+bsos1), libgles2 (>= 0.2.999), libnvidia-eglcore (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles-nvidia2_415.27-1+steamosb2+bsos1_i386.deb
+Size: 223798
+SHA256: e0d02e3a06467d59a4fce282002f85f20442323f81386740a0665e97cc96dbf1
+SHA1: 284768a0de71f1e9e47f9b94aba3d4b504aa5a1a
+MD5sum: c6fd8fe22415c8dc98406700e8eb64ee
+Description: NVIDIA binary OpenGL|ES 2.x library
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ .
+ OpenGL|ES 2.x provides an API for programmable hardware including vertex
+ and fragment shaders.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+ .
+ This package contains the driver specific binary OpenGL|ES 2.x implementation
+ by NVIDIA that is accessed via GLVND.
+
+Package: libgles1-glvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles1-glvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 200942
+SHA256: 16d7eb24f5e9d72e4cbb6c2cd4530b8d3bc6b85eac4fecc77d67ba755511a1e7
+SHA1: 580e38cd91ecb226ea99f6903d311573e61d333a
+MD5sum: 51ebd2b57aadd11a8d5662f46d97b203
+Description: Transitional package for GLVND dispatcher -- libGLESv1
+ This package used to contain the GLVND dispatcher for libGLESv1.so.2.
+
+Package: libgles2-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 94
+Pre-Depends: multiarch-support
+Depends: libegl1-amdgpu-pro (= 16.40.4-317586+steamos1+bsos1), libc6 (>= 2.1.3), libgcc1 (>= 1:4.1.1), libstdc++6 (>= 4.1.1)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libgles2-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 14616
+SHA256: 8e4d641579e486f8846a000867b7e66010486f88b8cd8bb51ccd2bf2a91a3ce0
+SHA1: 401c1ce92d3f7d23d3efaf149fbf1015cdbfcebe
+MD5sum: 63266aa378009324727a0e1497840da2
+Description: implementation of the OpenGL|ES 2.x API -- runtime
+
+Package: libgles2-amdgpu-pro-dev
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 47
+Depends: libgles2-amdgpu-pro
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/non-free/a/amdgpu-pro-installer/libgles2-amdgpu-pro-dev_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5782
+SHA256: bf480f2e007eeaca6a75ee392aefcbaf290496e234502c54b98268987b981fbe
+SHA1: 84b46bad5e5f1d8e040d8bc4c340036557015607
+MD5sum: f9a4332a36ba934300e331cc8234de06
+Description: implementation of the OpenGL|ES 2.x API -- development files
+
+Package: libgles2-glvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libgles2 (>= 0.2.999+git20170802~)
+Conflicts: libgles2 (<< 0.2.999+git20170802~)
+Breaks: libgles2-nvidia (<< 361)
+Replaces: libgles2-nvidia (<< 361)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libgles2-glvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201040
+SHA256: 51f78f880dfb784c19899342736b269f662a492efff74799e7e97101330675da
+SHA1: 074767c922a61469ab7d13c9dde8cbe99cfc796e
+MD5sum: 5ebf05e537b85a9b6317b73087a0094e
+Description: Transitional package for GLVND dispatcher -- libGLESv2
+ This package used to contain the GLVND dispatcher for libGLESv2.so.2.
+ It now depends on the open-source equivalent.
+
+Package: libglvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libglvnd0 (>= 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libglvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201052
+SHA256: b10a91bcf6d219de689ae302c13c5a73762f3b21d53038c5a488588f2bb4467c
+SHA1: be128265a3f6fe20b102c8d84cf57d1fc1447459
+MD5sum: 9f855772d60751634fb25e68e08e8ce4
+Description: Transitional package to assist in the move to GLVND
+ In versions before 355.11-3, this package contained NVIDIA's
+ libGLdispatch.so.0 and libOpenGL.so.0. It now depends on
+ the transitional package for NVIDIA's libGLdispatch.so.0, which
+ itself depends on the open-source equivalent.
+
+Package: libglvnd0-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libglvnd0 (>= 0.2.999+git20170802~)
+Conflicts: libgldispatch0, libglvnd0 (<< 0.2.999+git20170802~)
+Breaks: libgldispatch0-nvidia (<< 415.27-1+steamosb2+bsos1~), libglvnd-nvidia (<< 415.27-1+steamosb2+bsos1~)
+Replaces: libgldispatch0, libgldispatch0-nvidia (<< 415.27-1+steamosb2+bsos1~), libglvnd-nvidia (<< 415.27-1+steamosb2+bsos1~)
+Provides: glvnd-nvidia-abi-375.20
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libglvnd0-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201100
+SHA256: 959f8d25f283926b7079da6576c47064428ae14482a0c258a07175c170824dbf
+SHA1: 6d40009c9f15bc4b6de80051453da01834d9592b
+MD5sum: a0668544ef2102e0b57f88476f8cce7f
+Description: Transitional package for GLVND -- libGLdispatch
+ This package used to contain the GLVND dispatcher helper library
+ libGLdispatch.so.0. In SteamOS, it now depends on the open-source
+ equivalent.
+
+Package: libglx-nvidia0
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1458
+Depends: nvidia-alternative (= 415.27-1+steamosb2+bsos1), libglx0, libnvidia-glcore (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.1.3), libx11-6, libxext6
+Breaks: libglx0-nvidia (<< 415.27-1+steamosb2+bsos1~)
+Replaces: libglx0-nvidia (<< 415.27-1+steamosb2+bsos1~)
+Provides: libglx-vendor
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libglx-nvidia0_415.27-1+steamosb2+bsos1_i386.deb
+Size: 450904
+SHA256: 98feffb70d8a127336d28a53c15af9a3c77388a2bd2fde12e8eec96879e40bb4
+SHA1: 131fc90a072c40862374ab39d18e046a2facb903
+MD5sum: b52d72660a1d2d4c631ae7d6423a6c52
+Description: NVIDIA binary GLX library
+ GLX ("OpenGL Extension to the X Window System") provides an interface between
+ OpenGL and the X Window System as well as extensions to OpenGL itself.
+ .
+ See the description of the nvidia-driver package
+ or /usr/share/doc/libgl1-nvidia-glx/README.txt.gz
+ for a complete list of supported GPUs and PCI IDs.
+ .
+ This package contains the driver specific binary GLX implementation by NVIDIA
+ that is accessed via GLVND.
+
+Package: libglx0-glvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libglx0 (>= 0.2.999+git20170802~), nvidia-alternative (= 415.27-1+steamosb2+bsos1)
+Conflicts: libglx0 (<< 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libglx0-glvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201046
+SHA256: e1fe9df90e39419588152a9ff0daeb3a2b97a5c6e5ff5bfd94df0d0b6f4aa914
+SHA1: 0980fef9f03e8f74e35db58173f2ddf3506fab57
+MD5sum: f9b3384b122705a382e5d0c0abd9ec6a
+Description: Transitional package for GLVND -- libGLX
+ This package used to contain the GLVND dispatcher for libGLX.so.0.
+ In SteamOS, it now depends on the open-source equivalent.
+
+Package: libglx0-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libglx-nvidia0 (>= 415.27-1+steamosb2+bsos1~), libglx0 (>= 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libglx0-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201058
+SHA256: 4ee7986010d14b2f90f4763a717d106c65f79cfa3219234fedf66eaba08cfca7
+SHA1: 863f764e12007eef1a8d596f2bafceb624216b74
+MD5sum: ae5d1dd2eec018c4b0f0c5fda535c42b
+Description: Transitional package to assist in the move to GLVND
+ In versions before 361.45.18-1, this package contained NVIDIA's
+ binary GLVND dispatcher for libGLX.so.0. It now depends on the
+ open-source GLVND dispatcher, and the libGLX_nvidia.so.0 ICD.
+
+Package: libnvcuvid1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 3274
+Depends: libcuda1 (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.1.3)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvcuvid1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 914704
+SHA256: 92132e56e46580d21fa7b2288f2abeabc4d229a75b59ed057ceb49158d9a9940
+SHA1: d66b1702207f4e2bf82533e9ca14b82d796b86c2
+MD5sum: 582dacf10030a1449d6ba20262624701
+Description: NVIDIA CUDA Video Decoder runtime library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ The NVIDIA CUDA Video Decoder (NVCUVID) library provides an interface to
+ hardware video decoding capabilities on NVIDIA GPUs with CUDA.
+ .
+ This package contains the nvcuvid runtime library.
+
+Package: libnvidia-cfg1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 244
+Breaks: libgl1-nvidia-glx (<< 355.11-5)
+Replaces: libgl1-nvidia-glx (<< 355.11-5)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-cfg1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201384
+SHA256: 0bf4104a067d63595312df05b5ed489ecfd3a59938628a9e5fc7148ba165850a
+SHA1: 16353259cddfe41400532c68d0412c35dd865bba
+MD5sum: f816eac16b45590f93395731797e71df
+Description: NVIDIA binary OpenGL/GLX configuration library
+ The NVIDIA binary driver provides optimized hardware acceleration of
+ OpenGL/GLX/EGL/GLES applications via a direct-rendering X Server
+ for graphics cards using NVIDIA chip sets.
+ .
+ This package contains the libnvidia-cfg.so.1 runtime library.
+ On i386, the libnvidia-cfg.so.1 library is no longer provided and this
+ package is empty.
+
+Package: libnvidia-compiler
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 49507
+Depends: libc6 (>= 2.3.6-6~)
+Conflicts: libnvidia-compiler-415.27
+Provides: libnvidia-compiler-415.27
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-compiler_415.27-1+steamosb2+bsos1_i386.deb
+Size: 12861988
+SHA256: 399c981722bb65a921619aa3f9b180ad615c66d19f29c6fc3d679056bb6f2323
+SHA1: b84ba484f27a41c053dca735a68aa9d7f4e2960b
+MD5sum: e02573f330c1061bd60d6e76e8b9f3d7
+Description: NVIDIA runtime compiler library
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ This package contains the runtime compiler library.
+
+Package: libnvidia-egl-wayland1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 260
+Breaks: libnvidia-egl-wayland (<< 415.27-1+steamosb2+bsos1~)
+Replaces: libnvidia-egl-wayland (<< 415.27-1+steamosb2+bsos1~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-egl-wayland1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201444
+SHA256: ca25c4f8fdd24ed6fd65824235ebc80cda73c3b63af41605c65fdab81e9263c8
+SHA1: 67e421ce9f14bfc22730bfc1eafbf7b3ae268516
+MD5sum: 692e3d9902f5d4b2c7466b8ce36c17f0
+Description: NVIDIA binary Wayland EGL external platform library
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package contains the private libraries used by the NVIDIA implementation
+ of Wayland as an EGL external platform.
+ .
+ On i386, this library is no longer available and this package is empty.
+
+Package: libnvidia-eglcore
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 25149
+Depends: libc6 (>= 2.3.6-6~)
+Conflicts: libnvidia-eglcore-415.27
+Provides: libnvidia-eglcore-415.27
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-eglcore_415.27-1+steamosb2+bsos1_i386.deb
+Size: 6118572
+SHA256: 2d444086357f088d07bc4e7cbd7f533ec063ef0f68c21db631a562da7b8a3594
+SHA1: 07902ff23548037f49c65085beb616e1f10a07e9
+MD5sum: 383b0557089fc1dd10a308b473ae7285
+Description: NVIDIA binary EGL core libraries
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ OpenGL|ES is a cross-platform API for full-function 2D and 3D graphics on
+ embedded systems - including consoles, phones, appliances and vehicles.
+ It contains a subset of OpenGL plus a number of extensions for the
+ special needs of embedded systems.
+ .
+ This package contains the private core libraries used by the NVIDIA
+ implementation of EGL and OpenGL|ES.
+
+Package: libnvidia-encode1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 392
+Depends: libcuda1 (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.1.3), libnvcuvid1 (>= 260)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-encode1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 242364
+SHA256: a462b4dd64b14bab4ead317cfe23b6390417ac69cf2a6e4bcc55dd811a9bd923
+SHA1: e4c14be33462c3e5cb3c85ae1a81b1c0ba10d67e
+MD5sum: e21179a58a82c50f6b4141915b712cea
+Description: NVENC Video Encoding runtime library
+ The NVENC Video Encoding library provides an interface to video encoder
+ hardware on supported NVIDIA GPUs.
+ .
+ This package contains the nvidia-encode runtime library.
+
+Package: libnvidia-fatbinaryloader
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 559
+Depends: libnvidia-ptxjitcompiler (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Conflicts: libnvidia-fatbinaryloader-415.27
+Provides: libnvidia-fatbinaryloader-415.27
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-fatbinaryloader_415.27-1+steamosb2+bsos1_i386.deb
+Size: 327608
+SHA256: f807d3e7edf040bf193d9d65998f1846bd84ce1b5bc70f81aed5912d1be8e5fc
+SHA1: 54ace856c2ed70ec632f96cebb78fde1db27ca85
+MD5sum: d8624bc9c1f304cd45b29b37da0382c7
+Description: NVIDIA FAT binary loader
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ This package contains the FAT multiarchitecture binary loader.
+
+Package: libnvidia-fbc1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 367
+Depends: libcuda1 (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~), libgl1, libx11-6, libxext6
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-fbc1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 235596
+SHA256: 0e3e0d8d0ad47a447dc19172c1bcc96ad41eaf08c6e280828e758585d4c9e1b8
+SHA1: aff715b32e58f5f51bbf09a1de9d8a44a1521b5d
+MD5sum: 7a7497bbfe21dbcce6b4b8a4d5ff52cb
+Description: NVIDIA OpenGL-based Framebuffer Capture runtime library
+ The NVIDIA OpenGL-based Framebuffer Capture (NvFBCOpenGL) library provides
+ a high performance, low latency interface to capture and optionally encode an
+ OpenGL framebuffer. NvFBCOpenGL is a private API that is only available to
+ approved partners for use in remote graphics scenarios.
+ .
+ This package contains the NvFBCOpenGL runtime library.
+
+Package: libnvidia-glcore
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 27589
+Depends: libc6 (>= 2.1.3)
+Conflicts: libgl1-nvidia-glx-415.27, libnvidia-glcore-415.27
+Breaks: libgl1-nvidia-glx (<< 355.11-5)
+Replaces: libgl1-nvidia-glx (<< 355.11-5)
+Provides: libnvidia-glcore-415.27
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-glcore_415.27-1+steamosb2+bsos1_i386.deb
+Size: 6218754
+SHA256: 18d7e813a2e622e4c0fc8f29960115b1f6ce025d7cb0dd4bd4a3c1111a36620d
+SHA1: 380e6c2fd1777af935241cb5b4988da105797c71
+MD5sum: 2285de492f8e0feeebef23dcd21f7192
+Description: NVIDIA binary OpenGL/GLX core libraries
+ The NVIDIA binary driver provides optimized hardware acceleration of
+ OpenGL/GLX/EGL/GLES applications via a direct-rendering X Server
+ for graphics cards using NVIDIA chip sets.
+ .
+ This package contains the private core libraries used by the NVIDIA
+ implementation of OpenGL and GLX.
+
+Package: libnvidia-glvkspirv
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 14666
+Depends: libc6 (>= 2.3.6-6~)
+Conflicts: libnvidia-glvkspirv-415.27
+Provides: libnvidia-glvkspirv-415.27
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-glvkspirv_415.27-1+steamosb2+bsos1_i386.deb
+Size: 4722342
+SHA256: 5fe60c1d5b70e458d87bb4e5dfc2093d05022a02257f21adfd954296eb71cfbd
+SHA1: 1e2ffe1047b40870a199a122e989ea7a447d6862
+MD5sum: 198eccdd660a24b815da6b9588abc3cc
+Description: NVIDIA binary Vulkan Spir-V compiler library
+ Vulkan is a multivendor open standard by the Khronos Group for 3D graphics.
+ .
+ This library provides a NVIDIA Vulkan Spir-V compiler which reduces shader
+ compilation time and shader system memory consumption.
+ .
+ This package contains the private Spir-V compiler libraries used by the
+ NVIDIA implementation of Vulkan.
+
+Package: libnvidia-ifr1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 447
+Depends: libcuda1 (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~), libgl1, libx11-6
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-ifr1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 255398
+SHA256: 671ee509467d66b9a6c306b39cb05f56d77026ad390aa515781b2fdeadbddac7
+SHA1: dd0a9cc061521a83528288caac75d96a61144f1d
+MD5sum: 3208abb0de9421bf36cfa178c5c4821f
+Description: NVIDIA OpenGL-based Inband Frame Readback runtime library
+ The NVIDIA OpenGL-based Inband Frame Readback (NvIFROpenGL) library provides
+ a high performance, low latency interface to capture and optionally encode an
+ OpenGL framebuffer. NvIFROpenGL is a private API that is only available to
+ approved partners for use in remote graphics scenarios.
+ .
+ This package contains the NvIFROpenGL runtime library.
+
+Package: libnvidia-ml1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1650
+Depends: nvidia-alternative (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~)
+Breaks: nvidia-smi (<< 415.27)
+Multi-Arch: same
+Homepage: https://developer.nvidia.com/nvidia-management-library-NVML
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-ml1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 584060
+SHA256: b7081bc5b7b07b7b1c99d64706e193a82710b2dbb01591874c65003a1c9cb3eb
+SHA1: b038a95e8eb30b332c03c956038d711f430ceaac
+MD5sum: f025afa8bfa53d52538d13e78e5aa18e
+Description: NVIDIA Management Library (NVML) runtime library
+ The NVIDIA Management Library (NVML) provides a monitoring and management API.
+ It provides a direct access to the queries and commands exposed via nvidia-smi.
+ .
+ This package contains the nvidia-ml runtime library.
+
+Package: libnvidia-ptxjitcompiler
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 12811
+Depends: libc6 (>= 2.3.6-6~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libnvidia-ptxjitcompiler_415.27-1+steamosb2+bsos1_i386.deb
+Size: 4897896
+SHA256: 8fdad50eab54b3613d6b2cef1a88a97cacd7ae8fbfee3f1a466615f97f12cfbe
+SHA1: 03916e25f1c57cc6ae4eaa6dccda0107d2c3d267
+MD5sum: d6ef5d31571ddad63debfce2f32063d7
+Description: NVIDIA PTX JIT Compiler
+ The Compute Unified Device Architecture (CUDA) enables NVIDIA
+ graphics processing units (GPUs) to be used for massively parallel
+ general purpose computation.
+ .
+ This package contains the runtime PTX JIT compiler library.
+
+Package: libopengl0-glvnd-nvidia
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: libopengl0 (>= 0.2.999+git20170802~)
+Conflicts: libopengl0 (<< 0.2.999+git20170802~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/oldlibs
+Filename: pool/non-free/n/nvidia-graphics-drivers/libopengl0-glvnd-nvidia_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201028
+SHA256: d35dafe707852c6e4850bdd5e3a6108b91a235a7b523bd93cd7dafa228ae687b
+SHA1: 29156c3a1e3014d026d379919666979223c6f23a
+MD5sum: 8865f7371c699089d9624896c2cedb1e
+Description: Transitional package for GLVND -- libOpenGL
+ This package used to contain the GLVND dispatcher for libOpenGL.so.0.
+ In SteamOS, it now depends on the open-source equivalent.
+
+Package: libvdpau-amdgpu-pro
+Source: amdgpu-pro-installer
+Version: 16.40.4-317586+steamos1+bsos1
+Architecture: i386
+Maintainer: Advanced Micro Devices (AMD) <Qiang.Yu@amd.com>
+Installed-Size: 19900
+Depends: libc6 (>= 2.15), libdrm-amdgpu-pro-amdgpu1, libdrm-radeon1 (>= 2.4.31), libdrm2-amdgpu-pro, libelf1 (>= 0.142), libgcc1 (>= 1:4.1.1), libssl1.0.0 (>= 1.0.0), libstdc++6 (>= 4.8), libx11-6, libx11-xcb1, libxcb-dri2-0 (>= 1.8), libxcb1, zlib1g (>= 1:1.2.0)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/non-free/a/amdgpu-pro-installer/libvdpau-amdgpu-pro_16.40.4-317586+steamos1+bsos1_i386.deb
+Size: 5278248
+SHA256: 23cc9cb368d0af843b2a9589071758d880e17f01b27fa0bfd624375890b853e1
+SHA1: 913747b4f85656444c7efa92dd5dfc4af77d2ed8
+MD5sum: 8a7f86a3d87ff1c5d470e9f94d3946a9
+Description: AMDGPU Pro VDPAU driver
+
+Package: nvidia-alternative
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 302
+Pre-Depends: dpkg (>= 1.17.21), nvidia-legacy-check (>= 343)
+Depends: glx-alternative-nvidia (>= 0.9)
+Breaks: libcuda1 (<< 352.63), libegl1-glvnd-nvidia (<< 415.27-1+steamosb2+bsos1), libgl1-glvnd-nvidia-glx (<< 415.27-1+steamosb2+bsos1), libgldispatch0-nvidia (<< 415.27-1+steamosb2+bsos1), libgles1-glvnd-nvidia (<< 415.27-1+steamosb2+bsos1), libgles2-glvnd-nvidia (<< 415.27-1+steamosb2+bsos1), libglvnd0-nvidia (<< 415.27-1+steamosb2+bsos1), libglx0-glvnd-nvidia (<< 415.27-1+steamosb2+bsos1), libnvcuvid1 (<< 340.46-2~), libnvidia-encode1 (<< 340.46-2~), libnvidia-fbc1 (<< 340.46-2~), libnvidia-ifr1 (<< 340.46-2~), libnvidia-ml1 (<< 340.46-2~), libopengl0-glvnd-nvidia (<< 415.27-1+steamosb2+bsos1), nvidia-driver (<< 343.22-2~), nvidia-opencl-icd (<< 340.46-2~), nvidia-settings (<< 319.49), nvidia-smi (<< 340.46-2~), nvidia-vdpau-driver (<< 340.46-2~)
+Provides: nvidia-alternative--kmod-alias
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-alternative_415.27-1+steamosb2+bsos1_i386.deb
+Size: 203388
+SHA256: a3a7b438dc05ff6bdf36be5bb9005d8e7c6d0292072f54c4027af999bdf72f02
+SHA1: 3c4bcaac72b9c34f479a3535ba2c51ef586724ab
+MD5sum: aecd9e8d5f18aa38b60c8b5e20b825e0
+Description: allows the selection of NVIDIA as GLX provider
+ In setups with several NVIDIA driver versions installed (e.g. current and
+ legacy) this metapackage registers an alternative to allow easy switching
+ between the different versions.
+ .
+ Use 'update-glx --config nvidia' to select a version.
+ .
+ This package does not depend on the corresponding NVIDIA libraries.
+ In order to install the NVIDIA driver and libraries, install the
+ nvidia-driver package instead.
+
+Package: nvidia-driver-libs
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 243
+Depends: libgl1-nvidia-glvnd-glx (= 415.27-1+steamosb2+bsos1), nvidia-egl-icd (= 415.27-1+steamosb2+bsos1), libopengl0, libglx-nvidia0 (= 415.27-1+steamosb2+bsos1), libgles-nvidia1 (= 415.27-1+steamosb2+bsos1), libgles-nvidia2 (= 415.27-1+steamosb2+bsos1), nvidia-vulkan-icd (= 415.27-1+steamosb2+bsos1), libgl1-mesa-glx (>= 17.2.4-1~)
+Conflicts: libegl1-glvnd-nvidia (<< 387.22-0~), libgl1-glvnd-nvidia-glx (<< 387.22-0~), libgles2-glvnd-nvidia (<< 387.22-0~), libglvnd-nvidia (<< 387.22-0~), libglvnd0-nvidia (<< 387.22-0~), libglx0-glvnd-nvidia (<< 387.22-0~), libopengl0-glvnd-nvidia (<< 387.22-0~)
+Breaks: libegl1-nvidia (<< 387.22-0~), libgl1-nvidia-glx (<< 387.22-0~), nvidia-driver-libs-nonglvnd, nvidia-nonglvnd-vulkan-icd (<< 387.22-0~)
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-driver-libs_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201276
+SHA256: 3a81fa6d0531acc6763c39385150a09c07398d8d0acb7180b4873e5871529aa2
+SHA1: b4c203e9b652645e4a09d592dc85db74fdbda354
+MD5sum: 8d33bc21cf46b4229c65a22d03c02350
+Description: NVIDIA metapackage (OpenGL/GLX/EGL/GLES libraries)
+ This metapackage depends on the NVIDIA binary libraries
+ that provide optimized hardware acceleration of
+ OpenGL/GLX/EGL/GLES applications via a direct-rendering X Server.
+
+Package: nvidia-driver-libs-i386
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: nvidia-driver-libs
+Conflicts: libgl1-nvidia-glx-i386
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-driver-libs-i386_415.27-1+steamosb2+bsos1_i386.deb
+Size: 200996
+SHA256: a32a5c24722da3b4a7733e7e2fa18ded7136311ad9585827854dfb9d71347ebb
+SHA1: 4a48f345f1de0608c647d34c90391f1c044703f5
+MD5sum: 6bc459bf16046d7710b06bb851e64854
+Description: NVIDIA metapackage (OpenGL/GLX/EGL/GLES 32-bit libraries)
+ This metapackage helps the automatic installation of the 32-bit NVIDIA
+ OpenGL/GLX/EGL/GLES libraries when installing nvidia-driver-libs
+ on amd64 with foreign architecture i386 enabled.
+
+Package: nvidia-egl-common
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 252
+Suggests: libegl-nvidia0
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-egl-common_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201410
+SHA256: 65ae338227e5077a6ae2d36cc48f1c650b70ba4eb7aa4769528fb06ccea2de22
+SHA1: cdd68af7723774213974e9be5bf5b5eba03862e0
+MD5sum: 25f94e78309c4b63ce7e41d7b52ec68b
+Description: NVIDIA binary EGL driver - common files
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package provides the common files for the NVIDIA installable client
+ driver (ICD) for EGL via GLVND.
+
+Package: nvidia-egl-icd
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: nvidia-egl-common, libegl1 (>= 0.2.999), libegl-nvidia0 (= 415.27-1+steamosb2+bsos1)
+Enhances: libegl1
+Provides: egl-icd, libegl-vendor
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-egl-icd_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201086
+SHA256: 32a1b7432a93dcb6b652a8e5d3347bfb58de58b17f3105023255cdb43e09308f
+SHA1: a09a2d1d19c7d9160e8247ce06516cb3d4cf3087
+MD5sum: 1f7013765632c8aeb61e4575318c80b1
+Description: NVIDIA EGL installable client driver (ICD)
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This metapackage provides the NVIDIA installable client driver (ICD) for
+ EGL via GLVND which supports NVIDIA GPUs.
+
+Package: nvidia-egl-wayland-common
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 252
+Recommends: libnvidia-egl-wayland1
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-egl-wayland-common_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201404
+SHA256: c306f8cd71a9c4b2468c1cffc5fc5e9807dd36ac4df1e9caa5c18b9e8be8d076
+SHA1: fbb741f6bc425f755c5503cd32d9c3c2ed96454a
+MD5sum: 584cb2ce82794e9d543325f1b7a7564d
+Description: NVIDIA binary Wayland EGL external platform - common files
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package provides the common files for the NVIDIA implementation
+ of Wayland as an EGL external platform.
+
+Package: nvidia-egl-wayland-icd
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: nvidia-egl-wayland-common, libegl-nvidia0 (= 415.27-1+steamosb2+bsos1)
+Provides: egl-wayland-icd
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-egl-wayland-icd_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201052
+SHA256: f1ba2c8c74fd805efc3ab16cc4845f633f2eec8ca711a81fd19d543a49f3c5b5
+SHA1: 41a255c6329b9b812bff6234fa46ab7735179370
+MD5sum: d163727fe6dcefef68f557590b20afee
+Description: NVIDIA Wayland EGL external platform library (ICD)
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This metapackage provides the NVIDIA implementation of Wayland as an EGL
+ external platform.
+
+Package: nvidia-legacy-check
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 257
+Pre-Depends: debconf | debconf-2.0, pciutils, nvidia-installer-cleanup (>= 20151021)
+Depends: debconf (>= 0.5) | debconf-2.0
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-legacy-check_415.27-1+steamosb2+bsos1_i386.deb
+Size: 207182
+SHA256: 99c4789904e6e905a2b9ebad1302644104caf432cf551bdd17f7c155e58cd0a8
+SHA1: e5ad813b65cb05dd426990a44b28ee5521e14e07
+MD5sum: 38ead79d9b01f8d66d6d603fd3a65f19
+Description: check for NVIDIA GPUs requiring a legacy driver
+ This package checks whether the system contains NVIDIA GPUs that are no longer
+ supported by the main driver line and require a legacy driver.
+ .
+ If such hardware is present, a (preseedable) debconf question will be asked to
+ confirm the installation of the current driver line.
+
+Package: nvidia-libopencl1
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 287
+Depends: libc6 (>= 2.3.6-6~)
+Recommends: nvidia-opencl-icd | opencl-icd
+Conflicts: libopencl1
+Replaces: libopencl1
+Provides: libopencl-1.1-1, libopencl-1.2-1, libopencl-2.0-1, libopencl1
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-libopencl1_415.27-1+steamosb2+bsos1_i386.deb
+Size: 211458
+SHA256: ddb3189e90adc23aa6c4d37a1dbe1746a575edc4a658e51aaee75b50ae172f75
+SHA1: 0f35e3c328debdd204a9ec7b19d67e0afbee5a35
+MD5sum: ddb1132da10418d5645969308115405f
+Description: NVIDIA OpenCL ICD Loader library
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ The OpenCL installable client driver loader (ICD Loader) acts as a dispatcher
+ between an OpenCL application and one (or more) installable client drivers
+ (ICD) that can be from any vendor. At least one ICD (and the corresponding
+ hardware) is required to run OpenCL applications.
+ .
+ This package contains the ICD Loader library provided by NVIDIA. This library
+ supports OpenCL 1.x and 2.0 only.
+
+Package: nvidia-opencl-common
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 255
+Suggests: nvidia-opencl-icd
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-opencl-common_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201368
+SHA256: b508a4dbea67b3ac9bf5a67eccf16f8fcbe3000bbf0d5b029bb08178ec200114
+SHA1: 3fb11f4287abdb631f64910fb85fa7056f287d8b
+MD5sum: 535c2073416125604b577e9a222b4e06
+Description: NVIDIA OpenCL driver - common files
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This package provides the common files for the NVIDIA installable client
+ driver (ICD) for OpenCL.
+
+Package: nvidia-opencl-icd
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 24747
+Depends: nvidia-opencl-common, ocl-icd-libopencl1 | nvidia-libopencl1 | libopencl1, nvidia-alternative (= 415.27-1+steamosb2+bsos1), libcuda1 (= 415.27-1+steamosb2+bsos1), libnvidia-compiler (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.3.6-6~), libnvidia-fatbinaryloader (>= 367.44)
+Enhances: libopencl1
+Provides: opencl-icd
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-opencl-icd_415.27-1+steamosb2+bsos1_i386.deb
+Size: 2016970
+SHA256: 1fdd2795ae2af89c4926fafbc657027d039459de6683ed12f6381a9877bfd379
+SHA1: 54087c6784cc33457f279686277576dfdb676098
+MD5sum: 435b7768e0a54f27281333f58fb00549
+Description: NVIDIA OpenCL installable client driver (ICD)
+ OpenCL (Open Computing Language) is a multivendor open standard for
+ general-purpose parallel programming of heterogeneous systems that include
+ CPUs, GPUs and other processors.
+ .
+ This package provides the NVIDIA installable client driver (ICD) for OpenCL
+ which supports NVIDIA GPUs. This ICD supports OpenCL 1.x only.
+
+Package: nvidia-vdpau-driver
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1327
+Pre-Depends: nvidia-installer-cleanup, nvidia-legacy-check (>= 343)
+Depends: libvdpau1 (>= 0.9), nvidia-alternative (= 415.27-1+steamosb2+bsos1), libc6 (>= 2.1), libx11-6, libxext6
+Recommends: nvidia-kernel-dkms (= 415.27-1+steamosb2+bsos1) | nvidia-kernel-415.27
+Suggests: nvidia-kernel-dkms (>= 415.27) | nvidia-kernel-source (>= 415.27)
+Enhances: libvdpau1
+Provides: vdpau-driver
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/video
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-vdpau-driver_415.27-1+steamosb2+bsos1_i386.deb
+Size: 893178
+SHA256: ef1d572db419d7853564e351a758eb9c1c627daad0995e364be91c0a3b24b131
+SHA1: 1f3ff04e0152f2c7635ee8d60c8b00809ee21e3a
+MD5sum: 3441a4436750a16965417334a4dd7b24
+Description: Video Decode and Presentation API for Unix - NVIDIA driver
+ These libraries provide the Video Decode and Presentation API for Unix.
+ They provide accelerated video playback (incl. H.264) for the supported
+ graphics cards.
+ .
+ This package contains the NVIDIA VDPAU driver.
+ .
+ See /usr/share/doc/nvidia-vdpau-driver/README.txt.gz
+ for more information.
+ .
+ Please see the nvidia-kernel-dkms or
+ nvidia-kernel-source packages
+ for building the kernel module required by this package.
+ This will provide nvidia-kernel-415.27.
+
+Package: nvidia-vulkan-common
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 252
+Suggests: nvidia-vulkan-icd
+Conflicts: libgl1-nvidia-glx (<< 387.22-0~), libgl1-nvidia-legacy-390xx-glx, nvidia-nonglvnd-vulkan-common
+Multi-Arch: foreign
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-vulkan-common_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201398
+SHA256: dd39d68ae5e1db6b7496972728f75078254061863dc364cac0a8fa6c6f9d3589
+SHA1: 3d340f841300ca81007ae0799cfed8d47df36dfc
+MD5sum: 992a77ab5b164dd8c9a0c1c96fff4c87
+Description: NVIDIA Vulkan driver - common files
+ Vulkan is a multivendor open standard by the Khronos Group for 3D graphics.
+ .
+ This package provides the common files for the NVIDIA installable client
+ driver (ICD) for Vulkan (GLVND variant).
+
+Package: nvidia-vulkan-icd
+Source: nvidia-graphics-drivers
+Version: 415.27-1+steamosb2+bsos1
+Architecture: i386
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 235
+Depends: nvidia-vulkan-common, libvulkan1 (>= 1.0.42), libglx-nvidia0 (= 415.27-1+steamosb2+bsos1), libnvidia-glvkspirv (= 415.27-1+steamosb2+bsos1)
+Suggests: vulkan-utils
+Enhances: libvulkan1
+Conflicts: nvidia-nonglvnd-vulkan-icd
+Provides: vulkan-icd
+Multi-Arch: same
+Homepage: https://www.nvidia.com
+Priority: optional
+Section: non-free/libs
+Filename: pool/non-free/n/nvidia-graphics-drivers/nvidia-vulkan-icd_415.27-1+steamosb2+bsos1_i386.deb
+Size: 201102
+SHA256: 4619c187af0589994e526cc3ea06e6d30f347bcc1398ab68e273066f640990a1
+SHA1: 591231ac88d458509e2e365389a83d993d87cf90
+MD5sum: c20f2825cd1544562554faef6b5240f1
+Description: NVIDIA Vulkan installable client driver (ICD)
+ Vulkan is a multivendor open standard by the Khronos Group for 3D graphics.
+ .
+ This metapackage provides the NVIDIA installable client driver (ICD) for
+ Vulkan (GLVND variant) which supports NVIDIA GPUs.
+
+Package: steam
+Version: 1.0.0.61
+Architecture: i386
+Maintainer: Valve Corporation <linux@steampowered.com>
+Installed-Size: 29
+Depends: steam-launcher (>= 1.0.0.61)
+Homepage: http://www.steampowered.com/
+Priority: extra
+Section: oldlibs
+Filename: pool/non-free/s/steam/steam_1.0.0.61_i386.deb
+Size: 5258
+SHA256: d16617ba66f2d52f345abd67e62c8f2fb9856a7d804462f108a7310e295ef346
+SHA1: b39065071ee1fe3199d4b60322b1d1289fc5d62a
+MD5sum: 0e421bc3a1f364d6f6a769d5839614d9
+Description: Launcher for the Steam software distribution service
+ This is a transitional package that can be safely removed once steam-launcher is installed.
+
+Package: steam-launcher
+Source: steam
+Version: 1.0.0.61
+Architecture: all
+Maintainer: Valve Corporation <linux@steampowered.com>
+Installed-Size: 2959
+Depends: python, curl, libc6 (>= 2.15), python-apt, xterm | gnome-terminal | konsole, xz-utils, zenity
+Recommends: jockey-common
+Breaks: steam64
+Replaces: steam, steam64
+Multi-Arch: foreign
+Homepage: http://www.steampowered.com/
+Priority: optional
+Section: games
+Filename: pool/non-free/s/steam/steam-launcher_1.0.0.61_all.deb
+Size: 2878572
+SHA256: 5e7d3f1cb1de847f31152998bdc8137855a1a0f7b0dc099db6a7f4d7e33fd911
+SHA1: cb97d32fd5a995a5d0713eba3d6e9c58f5748cac
+MD5sum: 6be0e7d86e4b2a5c7e2b43ed56b74463
+Description: Launcher for the Steam software distribution service
+ Steam is a software distribution service with an online store, automated
+ installation, automatic updates, achievements, SteamCloud synchronized
+ savegame and screenshot functionality, and many social features.
+

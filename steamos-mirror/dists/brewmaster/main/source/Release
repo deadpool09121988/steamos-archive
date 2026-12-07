@@ -1,0 +1,6 @@
+Archive: testing
+Component: main
+Origin: Valve Software LLC
+Label: SteamOS
+Architecture: source
+Description: SteamOS 2.0 distribution based on Debian 8.1 Jessie

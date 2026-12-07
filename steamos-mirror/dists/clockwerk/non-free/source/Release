@@ -1,0 +1,6 @@
+Archive: testing
+Component: non-free
+Origin: Valve Software LLC
+Label: SteamOS
+Architecture: source
+Description: SteamOS 3.0 distribution based on Debian 9.x Stretch

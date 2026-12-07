@@ -1,0 +1,265 @@
+Package: glx-alternative-fglrx
+Source: glx-alternatives
+Version: 0.4.1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 90
+Depends: glx-diversions (= 0.4.1+bsos1), glx-alternative-mesa
+Suggests: fglrx-driver
+Breaks: fglrx-driver (<< 1:11-7-4), libgl1-nvidia-alternatives (<< 275.09.07-2), libgl1-nvidia-glx (<< 275.09.07-2), libgl1-nvidia-legacy-173xx-glx (<< 173.14.30-2), libgl1-nvidia-legacy-71xx-glx (<< 71.86.14-3), libgl1-nvidia-legacy-96xx-glx (<< 96.43.19-2), libglx-nvidia-alternatives (<< 275.09.07-2), nvidia-glx (<< 275.09.07-2), nvidia-glx-legacy-173xx (<< 173.14.30-2), nvidia-glx-legacy-71xx (<< 71.86.14-3), nvidia-glx-legacy-96xx (<< 96.43.19-2)
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/libs
+Filename: pool/contrib/g/glx-alternatives/glx-alternative-fglrx_0.4.1+bsos1_amd64.deb
+Size: 3672
+SHA256: 54e60474fa54094e516e4fe168ee3f09809cd04019c134b24c42d9be8fb9b7d4
+SHA1: 25819638d4a530cb2020484bee5c355cf7062a7a
+MD5sum: a51fbcb0ed15e9997e056ccf303e8e9b
+Description: allows the selection of FGLRX as GLX provider
+ In setups with several GLX providers (e.g. the free MESA implementation and
+ proprietary graphics hardware vendor implementations) this metapackage
+ allows one to switch to the non-free FGLRX driver and libraries.
+ .
+ Use 'update-alternatives --config glx' to select an implementation.
+ .
+ This package does not depend on the corresponding FGLRX libraries.
+ In order to install the FGLRX driver and libraries, install the fglrx-glx and
+ fglrx-driver packages instead.
+
+Package: glx-alternative-mesa
+Source: glx-alternatives
+Version: 0.4.1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 49
+Depends: glx-diversions (= 0.4.1+bsos1)
+Suggests: libgl1-mesa-glx | libgl1
+Breaks: libgl1-nvidia-alternatives (<< 275.09.07-2), libgl1-nvidia-glx (<< 275.09.07-2), libgl1-nvidia-legacy-173xx-glx (<< 173.14.30-2), libgl1-nvidia-legacy-71xx-glx (<< 71.86.14-3), libgl1-nvidia-legacy-96xx-glx (<< 96.43.19-2), libglx-nvidia-alternatives (<< 275.09.07-2), nvidia-glx (<< 275.09.07-2), nvidia-glx-legacy-173xx (<< 173.14.30-2), nvidia-glx-legacy-71xx (<< 71.86.14-3), nvidia-glx-legacy-96xx (<< 96.43.19-2)
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/libs
+Filename: pool/contrib/g/glx-alternatives/glx-alternative-mesa_0.4.1+bsos1_amd64.deb
+Size: 2798
+SHA256: 67802fdf38866c8863fd0350c399beaa4a181b17a564851a09fa86e04e53e53e
+SHA1: 731e645ef026285609b4f00e24115e2129a8ceec
+MD5sum: 2cc90ca57c79d249f314d0c61fa56367
+Description: allows the selection of MESA as GLX provider
+ In setups with several GLX providers (e.g. the free MESA implementation and
+ proprietary graphics hardware vendor implementations) this metapackage
+ allows one to switch back to MESA.
+ .
+ Use 'update-alternatives --config glx' to select an implementation.
+ .
+ This package does not depend on the corresponding MESA libraries.
+ In order to install the MESA libraries, install the libgl1-mesa-glx package
+ instead.
+
+Package: glx-alternative-nvidia
+Source: glx-alternatives
+Version: 0.4.1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 81
+Depends: glx-diversions (= 0.4.1+bsos1), glx-alternative-mesa
+Suggests: nvidia-driver
+Breaks: libgl1-nvidia-alternatives (<< 275.09.07-2), libgl1-nvidia-glx (<< 275.09.07-2), libgl1-nvidia-legacy-173xx-glx (<< 173.14.30-2), libgl1-nvidia-legacy-71xx-glx (<< 71.86.14-3), libgl1-nvidia-legacy-96xx-glx (<< 96.43.19-2), libglx-nvidia-alternatives (<< 275.09.07-2), nvidia-glx (<< 275.09.07-2), nvidia-glx-legacy-173xx (<< 173.14.30-2), nvidia-glx-legacy-71xx (<< 71.86.14-3), nvidia-glx-legacy-96xx (<< 96.43.19-2)
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/libs
+Filename: pool/contrib/g/glx-alternatives/glx-alternative-nvidia_0.4.1+bsos1_amd64.deb
+Size: 3402
+SHA256: a502e87b8c65e7bc700e36dbedc1b737cda64712db1f74c932b1dbe84ffc3c1c
+SHA1: 313851ef37836b3a30b40101b10135c249892ad6
+MD5sum: 7675588fc676a8c4fb57d45894928e3c
+Description: allows the selection of NVIDIA as GLX provider
+ In setups with several GLX providers (e.g. the free MESA implementation and
+ proprietary graphics hardware vendor implementations) this metapackage
+ allows one to switch to the non-free NVIDIA driver and libraries.
+ .
+ Use 'update-alternatives --config glx' to select an implementation.
+ .
+ This package does not depend on the corresponding NVIDIA libraries.
+ In order to install the NVIDIA driver and libraries, install the
+ nvidia-driver package instead.
+
+Package: glx-diversions
+Source: glx-alternatives
+Version: 0.4.1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 71
+Pre-Depends: nvidia-installer-cleanup
+Depends: dpkg (>= 1.15)
+Recommends: glx-alternative-mesa
+Conflicts: libgl1-mesa-swx11
+Breaks: fglrx-driver (<< 1:11-6-~), fglrx-glx (<< 1:11-6-~), libgl1-nvidia-alternatives (<< 275.09.07-2), libgl1-nvidia-glx (<< 195.36.31-2), libglx-nvidia-alternatives (<< 275.09.07-2), nvidia-glx (<< 195.36.31-3), nvidia-glx-dev (<< 195.36.31-2), nvidia-glx-legacy-173xx (<< 173.14.27), nvidia-glx-legacy-173xx-dev (<< 173.14.27), nvidia-glx-legacy-71xx (<< 71.86.14), nvidia-glx-legacy-71xx-dev (<< 71.86.14), nvidia-glx-legacy-96xx (<< 96.43.18), nvidia-glx-legacy-96xx-dev (<< 96.43.18)
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/libs
+Filename: pool/contrib/g/glx-alternatives/glx-diversions_0.4.1+bsos1_amd64.deb
+Size: 9104
+SHA256: dd1ff2d059a3ba0247f97ab216e9cc703daee70cd927067f73223c544d243f43
+SHA1: 91952c6ba1a9ecc31e14879b0383c9c6224c9484
+MD5sum: a14219647841df8d34f980d80a8ae7ca
+Description: prepare for using accelerated GLX implementations from GPU vendors
+ Diverts the free libGL.so implementation (MESA) and the xserver module
+ libglx.so (Xorg), preparing the system for plugging in accelerated
+ implementations from GPU vendors via alternatives, see the
+ glx-alternative-* packages.
+
+Package: libxnvctrl-dev
+Source: nvidia-settings
+Version: 337.19-1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 489
+Depends: libxnvctrl0 (= 337.19-1+bsos1)
+Breaks: nvidia-settings (<< 260.19.44)
+Replaces: nvidia-settings (<< 260.19.44)
+Homepage: ftp://download.nvidia.com/XFree86/nvidia-settings/
+Priority: optional
+Section: contrib/libdevel
+Filename: pool/contrib/n/nvidia-settings/libxnvctrl-dev_337.19-1+bsos1_amd64.deb
+Size: 105588
+SHA256: 9d271f3a7f4490437772b8d1b981b5aa6ac3f9c9c3fb9602b1566d836d47f0a3
+SHA1: 7da035c5a3b4f5b1b60a4e26d0d4712c01b03c4c
+MD5sum: 30d61ea83232c041ee501d1985ca5b54
+Description: NV-CONTROL X extension (development files)
+ The NV-CONTROL X extension provides a mechanism for X clients to
+ query and set configuration parameters of the NVIDIA X driver.
+ State set by the NV-CONTROL X extension is assumed to be persistent
+ only for the current server generation.
+
+Package: libxnvctrl0
+Source: nvidia-settings
+Version: 337.19-1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 75
+Depends: libc6 (>= 2.14), libx11-6 (>= 2:1.4.99.1), libxext6
+Homepage: ftp://download.nvidia.com/XFree86/nvidia-settings/
+Priority: optional
+Section: contrib/libs
+Filename: pool/contrib/n/nvidia-settings/libxnvctrl0_337.19-1+bsos1_amd64.deb
+Size: 21796
+SHA256: 176ce6ae8dae739861425508730f1af6a13f7540a8c27bea45435aa5cef4995e
+SHA1: a889bd66aaa7d8466b2b257882b5d9fa27a7af84
+MD5sum: eefe818bc5d2017588b0ede1070983d5
+Description: NV-CONTROL X extension (runtime library)
+ The NV-CONTROL X extension provides a mechanism for X clients to
+ query and set configuration parameters of the NVIDIA X driver.
+ State set by the NV-CONTROL X extension is assumed to be persistent
+ only for the current server generation.
+ .
+ This package contains the shared library.
+
+Package: nvidia-installer-cleanup
+Source: nvidia-support
+Version: 20130816+1+bsos12
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 72
+Depends: debconf (>= 0.5) | debconf-2.0
+Conflicts: cuda-repo-ubuntu1204, nvidia-current, nvidia-current-updates, nvidia-driver-binary
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/misc
+Filename: pool/contrib/n/nvidia-support/nvidia-installer-cleanup_20130816+1+bsos12_amd64.deb
+Size: 17788
+SHA256: 97d84c0306e5e26b613186e3fb6b2b43715bff7b48e8c82a953d22a757507351
+SHA1: 6daabe42cc13210ceb42c1db85f2f86e0bcdcfdc
+MD5sum: 616a51e81c105fcc95385c901e4b1082
+Description: cleanup after driver installation with the nvidia-installer
+ This package ensures that no remnants of the non-free NVIDIA graphics
+ drivers that were installed with the nvidia-installer remain on the
+ system. Such an installation conflicts with the packaged drivers.
+ .
+ Furthermore using the nvidia-installer to install a new version of the
+ drivers is prevented as long as this package is installed.
+
+Package: nvidia-kernel-common
+Source: nvidia-support
+Version: 20130816+1+bsos12
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 81
+Pre-Depends: dpkg (>= 1.15.7.2)
+Depends: kmod, glx-alternative-nvidia (>= 0.3)
+Priority: optional
+Section: contrib/kernel
+Filename: pool/contrib/n/nvidia-support/nvidia-kernel-common_20130816+1+bsos12_amd64.deb
+Size: 11160
+SHA256: 0ba137f3b9aa8b266a736e7a22b3b7193f36e4e2dad8a7dc3c2eb3a4054dd9f2
+SHA1: 2b442f61c56f748417a3450b5f71ff186121686f
+MD5sum: e3d17353d8baa752bf57d0e9ad57b3cc
+Description: NVIDIA binary kernel module support files
+ This package contains support files used for any version of the NVIDIA
+ kernel module. It sets up udev and ConsoleKit rules, ensures the NVIDIA
+ control device is created, associates the NVIDIA card with the correct
+ kernel module, and performs any other tasks required for the module to
+ work properly.
+
+Package: nvidia-modprobe
+Version: 334.16-1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 74
+Depends: libc6 (>= 2.14)
+Homepage: ftp://download.nvidia.com/XFree86/nvidia-modprobe/
+Priority: optional
+Section: contrib/utils
+Filename: pool/contrib/n/nvidia-modprobe/nvidia-modprobe_334.16-1+bsos1_amd64.deb
+Size: 16296
+SHA256: dbbee8333e0d1b5bbb7b0ce43aa2de08cda6dbe441d08b6095bc5d8cdebcf02b
+SHA1: d3fd718d8e830ecf8e6ded4cbfe07718f6e33935
+MD5sum: 6511e08978ab5bcc1fd3f84bb62df9e3
+Description: utility to load NVIDIA kernel modules and create device nodes
+ This setuid program is used to create NVIDIA Linux device files and load the
+ NVIDIA kernel module, on behalf of NVIDIA Linux driver components which may
+ not have sufficient privileges to perform these actions on their own.
+
+Package: nvidia-settings
+Version: 337.19-1+bsos1
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 1909
+Pre-Depends: nvidia-installer-cleanup
+Depends: pkg-config, nvidia-alternative, libc6 (>= 2.14), libgdk-pixbuf2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libpango1.0-0 (>= 1.14.0), libx11-6, libxnvctrl0, libxxf86vm1
+Recommends: libgl1-nvidia-glx
+Breaks: nvidia-alternative (<< 313.30-2), nvidia-alternative-legacy-173xx (<< 173.14.37), nvidia-alternative-legacy-96xx (<< 96.43.23-4)
+Homepage: ftp://download.nvidia.com/XFree86/nvidia-settings/
+Priority: optional
+Section: contrib/x11
+Filename: pool/contrib/n/nvidia-settings/nvidia-settings_337.19-1+bsos1_amd64.deb
+Size: 901472
+SHA256: 62eda89d760be4be4b24c26c77e6a25c13e7871a5be7798dff2022625feb337b
+SHA1: e04937ced1152cd3c00152415465fda0742a6d25
+MD5sum: 7d0736ff9aa5f54af1c5d93526f99be9
+Description: tool for configuring the NVIDIA graphics driver
+ The nvidia-settings utility is a tool for configuring the NVIDIA
+ Linux graphics driver.  It operates by communicating with the NVIDIA
+ X driver, querying and updating state as appropriate.  This
+ communication is done with the NV-CONTROL X extension.
+ Values such as brightness and gamma, XVideo attributes, temperature,
+ and OpenGL settings can be queried and configured via nvidia-settings.
+
+Package: nvidia-support
+Version: 20130816+1+bsos12
+Architecture: amd64
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 84
+Depends: debconf (>= 0.5) | debconf-2.0
+Multi-Arch: foreign
+Priority: optional
+Section: contrib/misc
+Filename: pool/contrib/n/nvidia-support/nvidia-support_20130816+1+bsos12_amd64.deb
+Size: 19900
+SHA256: 4d7fae922645df813c06b84d543b55194fcf1663460d31a824bd5f778b11c563
+SHA1: b0f004bb4226de1eebc29733abfe91b6e70da54f
+MD5sum: 37b191a2a3ae217b4b4f947714296f05
+Description: NVIDIA binary graphics driver support files
+ This package contains support files needed for all current and legacy
+ versions of the non-free NVIDIA graphics drivers. These include scripts
+ used for warning about a mismatching version of the kernel module or for
+ creating a minimal xorg.conf to enable the NVIDIA driver.
+

@@ -1,0 +1,6 @@
+Archive: testing
+Component: non-free
+Origin: Valve Software LLC
+Label: SteamOS
+Architecture: i386
+Description: SteamOS 1.0 distribution based on Debian 7.1 Wheezy
